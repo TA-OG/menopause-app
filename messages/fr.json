@@ -35,7 +35,7 @@
     "subtitle": "Votre programme de bien-être personnalisé vous attend.",
     "referralBanner": "Vous avez été invitée — vous recevrez toutes les deux un mois gratuit",
     "beforeYouContinue": "Avant de continuer",
-    "agreeToTerms": "J'accepte les {terms} et la {privacy}.",
+    "agreeToTerms": "J'accepte les <terms>Conditions d'utilisation</terms> et la <privacy>Politique de confidentialité</privacy>.",
     "termsOfService": "Conditions d'utilisation",
     "privacyPolicy": "Politique de confidentialité",
     "dataConsent": "Je consens à ce que mes données de bien-être soient traitées pour personnaliser mon expérience.",

@@ -35,7 +35,7 @@
     "subtitle": "Tu plan de bienestar personalizado te está esperando.",
     "referralBanner": "Te han invitado — ambas recibiréis un mes gratis",
     "beforeYouContinue": "Antes de continuar",
-    "agreeToTerms": "Acepto los {terms} y la {privacy}.",
+    "agreeToTerms": "Acepto los <terms>Términos del servicio</terms> y la <privacy>Política de privacidad</privacy>.",
     "termsOfService": "Términos del servicio",
     "privacyPolicy": "Política de privacidad",
     "dataConsent": "Doy mi consentimiento para que se traten mis datos de bienestar con el fin de personalizar mi experiencia.",
