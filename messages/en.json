@@ -35,7 +35,7 @@
     "subtitle": "Your personalised wellness plan is waiting.",
     "referralBanner": "You've been invited — you'll both get a free month",
     "beforeYouContinue": "Before you continue",
-    "agreeToTerms": "I agree to the {terms} and {privacy}.",
+    "agreeToTerms": "I agree to the <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>.",
     "termsOfService": "Terms of Service",
     "privacyPolicy": "Privacy Policy",
     "dataConsent": "I consent to my wellness data being processed to personalise my experience.",
