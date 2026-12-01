@@ -941,8 +941,8 @@
     "doneTitle": "Du stehst auf der Liste",
     "priorityBadge": "✨ Bevorzugter Frühzugang",
     "doneBody": "Wir schreiben dir, sobald wir starten, {name}. Schau in dein Postfach — dort wartet deine Willkommens-E-Mail.",
-    "rewardTitle": "99 p Rabatt pro Einladung — für immer",
-    "rewardBody": "Jede Frau, die du einlädst, bekommt bevorzugten Frühzugang. Du bekommst <strong>jeden Monat 99 p Rabatt auf dein Abo, lebenslang.</strong> Lade 8 Frauen ein, und dein Abo ist komplett kostenlos.",
+    "rewardTitle": "Lade Freundinnen ein und sammle Gratismonate",
+    "rewardBody": "Jede Frau, die du einlädst, bekommt bevorzugten Frühzugang. Sobald du in der App bist, kannst du auch dort Freundinnen einladen: Wenn eine Freundin ein Abo abschließt, bekommt ihr <strong>beide</strong> einen Gratismonat, bis zu 6 Gratismonate.",
     "linkLabel": "Dein persönlicher Einladungslink",
     "copied": "✓ Kopiert!",
     "copy": "Einladungslink kopieren",
@@ -983,7 +983,7 @@
     "joining": "Wird eingetragen...",
     "submitReferred": "Eintragen — bevorzugter Zugang →",
     "submit": "Auf die Warteliste →",
-    "noSpam": "Kein Spam. Wir schreiben dir nur zum Start. Nur allgemeine Wellness-Hinweise — kein medizinischer Rat.",
+    "noSpam": "Kein Spam. Wir schreiben dir zum Start und gelegentlich mit einem Wellness-Tipp; du kannst dich jederzeit abmelden. Nur allgemeine Wellness-Hinweise — kein medizinischer Rat.",
     "expectTitle": "Was dich erwartet",
     "expect": {
       "plan": "Ein persönlicher Wellness-Plan, abgestimmt auf deine Symptome",
@@ -992,8 +992,8 @@
       "articles": "Evidenzbasierte Artikel — echte Informationen, ohne Geschwafel",
       "gp": "Das nötige Rüstzeug für bessere Gespräche mit deiner Hausärztin oder deinem Hausarzt"
     },
-    "referTitle": "Lade eine Freundin ein, spar für immer 99 p",
-    "referBody": "Sobald du dich eingetragen hast, bekommst du deinen eigenen Einladungslink. Jede Frau, die du einlädst, bekommt bevorzugten Frühzugang. Du bekommst für jede Einladung 99 p Rabatt auf dein Monatsabo — dauerhaft. Lade 8 Frauen ein, und dein Abo ist komplett kostenlos.",
+    "referTitle": "Lade eine Freundin ein und sammle Gratismonate",
+    "referBody": "Sobald du dich eingetragen hast, bekommst du deinen eigenen Einladungslink. Jede Frau, die du einlädst, bekommt bevorzugten Frühzugang. Sobald du in der App bist, kannst du auch dort Freundinnen einladen: Wenn eine Freundin ein Abo abschließt, bekommt ihr beide einen Gratismonat, bis zu 6 Gratismonate.",
     "loading": "Wird geladen..."
   },
   "WaitlistPartner": {

@@ -941,8 +941,8 @@
     "doneTitle": "Ya estás en la lista",
     "priorityBadge": "✨ Acceso anticipado prioritario",
     "doneBody": "Te escribiremos en cuanto lancemos la app, {name}. Revisa tu bandeja de entrada: te hemos enviado un correo de bienvenida.",
-    "rewardTitle": "99 p de descuento por invitación — para siempre",
-    "rewardBody": "Cada mujer a la que invites tendrá acceso anticipado prioritario. Tú tendrás <strong>99 p de descuento en tu suscripción cada mes, de por vida.</strong> Invita a 8 mujeres y tu suscripción será totalmente gratis.",
+    "rewardTitle": "Invita a tus amigas y gana meses gratis",
+    "rewardBody": "Cada mujer a la que invites tendrá acceso anticipado prioritario. Cuando estés dentro de la app, también podrás invitar a tus amigas: cuando una amiga se suscriba, <strong>las dos</strong> recibiréis un mes gratis, hasta 6 meses gratis.",
     "linkLabel": "Tu enlace de invitación personal",
     "copied": "✓ ¡Copiado!",
     "copy": "Copiar tu enlace de invitación",
@@ -983,7 +983,7 @@
     "joining": "Apuntándote...",
     "submitReferred": "Apuntarme — acceso prioritario →",
     "submit": "Únete a la lista de espera →",
-    "noSpam": "Sin spam. Solo te escribiremos sobre el lanzamiento. Orientación general de bienestar únicamente — no es un consejo médico.",
+    "noSpam": "Sin spam. Te escribiremos sobre el lanzamiento y, de vez en cuando, con algún consejo de bienestar; puedes darte de baja cuando quieras. Orientación general de bienestar únicamente — no es un consejo médico.",
     "expectTitle": "Qué vas a tener",
     "expect": {
       "plan": "Un plan de bienestar personalizado, creado en torno a tus síntomas",
@@ -992,8 +992,8 @@
       "articles": "Artículos basados en la evidencia — información real, sin rodeos",
       "gp": "Herramientas para tener mejores conversaciones con tu médico de cabecera"
     },
-    "referTitle": "Invita a una amiga y ahorra 99 p para siempre",
-    "referBody": "Cuando te apuntes, tendrás tu propio enlace de invitación. Cada mujer a la que invites tendrá acceso anticipado prioritario. Tú tendrás 99 p de descuento en tu suscripción mensual — para siempre — por cada invitación. Invita a 8 mujeres y tu suscripción será totalmente gratis.",
+    "referTitle": "Invita a una amiga y gana meses gratis",
+    "referBody": "Cuando te apuntes, tendrás tu propio enlace de invitación. Cada mujer a la que invites tendrá acceso anticipado prioritario. Cuando estés dentro de la app, también podrás invitar a tus amigas: cuando una amiga se suscriba, las dos recibiréis un mes gratis, hasta 6 meses gratis.",
     "loading": "Cargando..."
   },
   "WaitlistPartner": {
