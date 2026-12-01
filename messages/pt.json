@@ -941,8 +941,8 @@
     "doneTitle": "Já está na lista",
     "priorityBadge": "✨ Acesso antecipado prioritário",
     "doneBody": "Enviamos-lhe um e-mail assim que lançarmos a app, {name}. Veja a sua caixa de entrada: enviámos-lhe um e-mail de boas-vindas.",
-    "rewardTitle": "99 p de desconto por convite — para sempre",
-    "rewardBody": "Cada mulher que convidar tem acesso antecipado prioritário. Recebe <strong>99 p de desconto na sua subscrição todos os meses, para sempre.</strong> Convide 8 mulheres e a sua subscrição fica totalmente gratuita.",
+    "rewardTitle": "Convide amigas e ganhe meses grátis",
+    "rewardBody": "Cada mulher que convidar tem acesso antecipado prioritário. Quando estiver na aplicação, também pode convidar amigas: quando uma amiga subscreve, recebem <strong>ambas</strong> um mês grátis, até 6 meses grátis.",
     "linkLabel": "O seu link de convite pessoal",
     "copied": "✓ Copiado!",
     "copy": "Copiar o seu link de convite",
@@ -983,7 +983,7 @@
     "joining": "A inscrever...",
     "submitReferred": "Inscrever-me — acesso prioritário →",
     "submit": "Juntar-me à lista de espera →",
-    "noSpam": "Sem spam. Só lhe enviamos e-mails sobre o lançamento. Apenas orientação geral de bem-estar — não é aconselhamento médico.",
+    "noSpam": "Sem spam. Enviamos-lhe e-mails sobre o lançamento e, de vez em quando, uma dica de bem-estar; pode cancelar a subscrição a qualquer momento. Apenas orientação geral de bem-estar — não é aconselhamento médico.",
     "expectTitle": "O que vai ter",
     "expect": {
       "plan": "Um plano de bem-estar personalizado, criado à volta dos seus sintomas",
@@ -992,8 +992,8 @@
       "articles": "Artigos baseados em evidência — informação real, sem rodeios",
       "gp": "Ferramentas para ter conversas melhores com o seu médico de família"
     },
-    "referTitle": "Convide uma amiga e poupe 99 p para sempre",
-    "referBody": "Depois de se inscrever, recebe o seu próprio link de convite. Cada mulher que convidar tem acesso antecipado prioritário. Recebe 99 p de desconto na sua subscrição mensal — para sempre — por cada convite. Convide 8 mulheres e a sua subscrição fica totalmente gratuita.",
+    "referTitle": "Convide uma amiga e ganhe meses grátis",
+    "referBody": "Depois de se inscrever, recebe o seu próprio link de convite. Cada mulher que convidar tem acesso antecipado prioritário. Quando estiver na aplicação, também pode convidar amigas: quando uma amiga subscreve, recebem ambas um mês grátis, até 6 meses grátis.",
     "loading": "A carregar..."
   },
   "WaitlistPartner": {

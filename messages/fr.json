@@ -941,8 +941,8 @@
     "doneTitle": "Vous êtes sur la liste",
     "priorityBadge": "✨ Accès anticipé prioritaire",
     "doneBody": "Nous vous écrirons dès le lancement, {name}. Surveillez votre boîte de réception pour votre e-mail de bienvenue.",
-    "rewardTitle": "99 p de réduction par parrainage — à vie",
-    "rewardBody": "Chaque femme que vous parrainez obtient un accès anticipé prioritaire. Vous bénéficiez de <strong>99 p de réduction sur votre abonnement chaque mois, à vie.</strong> Parrainez 8 femmes et votre abonnement devient entièrement gratuit.",
+    "rewardTitle": "Invitez vos amies, gagnez des mois gratuits",
+    "rewardBody": "Chaque femme que vous parrainez obtient un accès anticipé prioritaire. Une fois dans l’application, vous pourrez aussi inviter vos amies : quand une amie s’abonne, vous recevez <strong>toutes les deux</strong> un mois gratuit, jusqu’à 6 mois gratuits.",
     "linkLabel": "Votre lien de parrainage personnel",
     "copied": "✓ Copié !",
     "copy": "Copier votre lien de parrainage",
@@ -983,7 +983,7 @@
     "joining": "Inscription...",
     "submitReferred": "M’inscrire — accès prioritaire →",
     "submit": "Rejoindre la liste d’attente →",
-    "noSpam": "Pas de spam. Nous vous écrirons uniquement au sujet du lancement. Conseils de bien-être généraux uniquement — ceci n’est pas un avis médical.",
+    "noSpam": "Pas de spam. Nous vous écrirons au sujet du lancement et, de temps en temps, avec un conseil bien-être ; vous pouvez vous désinscrire à tout moment. Conseils de bien-être généraux uniquement — ceci n’est pas un avis médical.",
     "expectTitle": "Ce que vous obtiendrez",
     "expect": {
       "plan": "Un programme de bien-être personnalisé, construit autour de vos symptômes",
@@ -992,8 +992,8 @@
       "articles": "Des articles fondés sur des données probantes — de vraies informations, sans blabla",
       "gp": "Les moyens d’avoir de meilleurs échanges avec votre médecin généraliste"
     },
-    "referTitle": "Parrainez une amie, 99 p de réduction à vie",
-    "referBody": "Une fois inscrite, vous recevrez votre propre lien de parrainage. Chaque femme que vous parrainez obtient un accès anticipé prioritaire. Vous bénéficiez de 99 p de réduction sur votre abonnement mensuel — définitivement — pour chaque parrainage. Parrainez 8 femmes et votre abonnement devient entièrement gratuit.",
+    "referTitle": "Parrainez une amie, gagnez des mois gratuits",
+    "referBody": "Une fois inscrite, vous recevrez votre propre lien de parrainage. Chaque femme que vous parrainez obtient un accès anticipé prioritaire. Une fois dans l’application, vous pourrez aussi inviter vos amies : quand une amie s’abonne, vous recevez toutes les deux un mois gratuit, jusqu’à 6 mois gratuits.",
     "loading": "Chargement..."
   },
   "WaitlistPartner": {

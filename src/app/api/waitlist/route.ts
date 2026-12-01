@@ -234,7 +234,7 @@ async function sendWelcomeEmail(
             ? `<p style="font-size: 16px;">Because someone referred you, you'll get <strong>priority early access</strong> when we launch. You're ahead of the queue.</p>`
             : `<p style="font-size: 16px;">For eons, the secrets of menopause have been shared between women who already knew. Aunty Mel is bringing that wisdom home — personalised wellness guidance to help you understand your body and get real results.</p><p style="font-size: 16px;">You'll be among the first to know when we launch.</p>`
           }
-          <p style="font-size: 16px;">In the meantime — every woman you refer gets priority early access, and <strong>you get 99p off your subscription every month, for life, for every referral.</strong> Refer 8 women and your subscription is free. Forever.</p>
+          <p style="font-size: 16px;">In the meantime, every woman you refer gets priority early access. Once you’re in the app, you can invite friends from your account too: when a friend subscribes, you <strong>both</strong> get one month free, up to 6 free months.</p>
 
           <div style="background: white; border-radius: 12px; padding: 20px; margin: 24px 0; text-align: center;">
             <p style="font-size: 13px; color: #666; margin: 0 0 8px;">Your personal referral link</p>
@@ -268,7 +268,7 @@ async function notifyReferrer(
   // Implementation: look up their email and send a nudge
   // Kept simple for MVP — expand to include their updated discount amount
   console.log(
-    `Referrer ${firstName} now has ${newCount} referral(s) — 99p × ${newCount} = £${(newCount * 0.99).toFixed(2)} off/month`
+    `Referrer ${firstName} now has ${newCount} waitlist referral(s)`
   )
 }
 

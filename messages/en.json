@@ -941,8 +941,8 @@
     "doneTitle": "You’re on the list",
     "priorityBadge": "✨ Priority early access",
     "doneBody": "We’ll email you the moment we launch, {name}. Check your inbox for your welcome email.",
-    "rewardTitle": "Earn 99p off per referral — forever",
-    "rewardBody": "Every woman you refer gets priority early access. You get <strong>99p off your subscription every month, for life.</strong> Refer 8 women and your subscription is completely free.",
+    "rewardTitle": "Invite friends, earn free months",
+    "rewardBody": "Every woman you refer gets priority early access. Once you’re in the app, you can invite friends from your account too: when a friend subscribes, you <strong>both</strong> get one month free, up to 6 free months.",
     "linkLabel": "Your personal referral link",
     "copied": "✓ Copied!",
     "copy": "Copy your referral link",
@@ -983,7 +983,7 @@
     "joining": "Joining...",
     "submitReferred": "Join — get priority access →",
     "submit": "Join the waitlist →",
-    "noSpam": "No spam. We’ll only email you about the launch. General wellness guidance only — not medical advice.",
+    "noSpam": "No spam. We’ll email you about the launch and the occasional wellness tip, and you can unsubscribe any time. General wellness guidance only — not medical advice.",
     "expectTitle": "What you’ll get",
     "expect": {
       "plan": "A personalised wellness plan built around your symptoms",
@@ -992,8 +992,8 @@
       "articles": "Evidence-informed articles — real information, no fluff",
       "gp": "Empowerment to have better conversations with your GP"
     },
-    "referTitle": "Refer a friend, get 99p off forever",
-    "referBody": "Once you join, you’ll get your own referral link. Every woman you refer gets priority early access. You get 99p off your monthly subscription — permanently — for every referral. Refer 8 women and your subscription is completely free.",
+    "referTitle": "Refer a friend, earn free months",
+    "referBody": "Once you join, you’ll get your own referral link. Every woman you refer gets priority early access. Once you’re in the app, you can invite friends from your account too: when a friend subscribes, you both get one month free, up to 6 free months.",
     "loading": "Loading..."
   },
   "WaitlistPartner": {
