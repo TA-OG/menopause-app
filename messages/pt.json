@@ -35,7 +35,7 @@
     "subtitle": "O seu plano de bem-estar personalizado está à sua espera.",
     "referralBanner": "Foi convidada — ambas recebem um mês grátis",
     "beforeYouContinue": "Antes de continuar",
-    "agreeToTerms": "Concordo com os {terms} e a {privacy}.",
+    "agreeToTerms": "Concordo com os <terms>Termos de Serviço</terms> e a <privacy>Política de Privacidade</privacy>.",
     "termsOfService": "Termos de Serviço",
     "privacyPolicy": "Política de Privacidade",
     "dataConsent": "Consinto que os meus dados de bem-estar sejam processados para personalizar a minha experiência.",
@@ -54,6 +54,13 @@
     "tryAgain": "Tentar novamente",
     "consentRequired": "Aceite os termos obrigatórios antes de continuar.",
     "loading": "A carregar..."
+  },
+  "ConsentBanner": {
+    "title": "Os nossos termos foram atualizados",
+    "body": "Atualizámos os nossos Termos de Serviço e a nossa Política de Privacidade. Leia e aceite para continuar a usar a Aunty Mel.",
+    "accept": "Concordo",
+    "saving": "A guardar...",
+    "failed": "Não foi possível guardar o seu acordo. Tente novamente."
   },
   "Dashboard": {
     "logSymptoms": "Registe os sintomas de hoje",

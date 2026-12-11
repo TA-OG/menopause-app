@@ -35,7 +35,7 @@
     "subtitle": "Dein persönlicher Wellness-Plan wartet auf dich.",
     "referralBanner": "Du wurdest eingeladen — ihr bekommt beide einen Gratismonat",
     "beforeYouContinue": "Bevor du fortfährst",
-    "agreeToTerms": "Ich stimme den {terms} und der {privacy} zu.",
+    "agreeToTerms": "Ich stimme den <terms>Nutzungsbedingungen</terms> und der <privacy>Datenschutzerklärung</privacy> zu.",
     "termsOfService": "Nutzungsbedingungen",
     "privacyPolicy": "Datenschutzerklärung",
     "dataConsent": "Ich stimme zu, dass meine Wellness-Daten verarbeitet werden, um mein Erlebnis zu personalisieren.",
@@ -54,6 +54,13 @@
     "tryAgain": "Erneut versuchen",
     "consentRequired": "Bitte akzeptiere die erforderlichen Bedingungen, bevor du fortfährst.",
     "loading": "Wird geladen..."
+  },
+  "ConsentBanner": {
+    "title": "Unsere Bedingungen wurden aktualisiert",
+    "body": "Wir haben unsere Nutzungsbedingungen und unsere Datenschutzerklärung aktualisiert. Bitte lies und akzeptiere sie, um Aunty Mel weiter zu nutzen.",
+    "accept": "Ich stimme zu",
+    "saving": "Wird gespeichert...",
+    "failed": "Deine Zustimmung konnte nicht gespeichert werden. Bitte versuche es erneut."
   },
   "Dashboard": {
     "logSymptoms": "Heutige Symptome erfassen",

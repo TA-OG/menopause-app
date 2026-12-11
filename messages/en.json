@@ -35,7 +35,7 @@
     "subtitle": "Your personalised wellness plan is waiting.",
     "referralBanner": "You've been invited — you'll both get a free month",
     "beforeYouContinue": "Before you continue",
-    "agreeToTerms": "I agree to the {terms} and {privacy}.",
+    "agreeToTerms": "I agree to the <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>.",
     "termsOfService": "Terms of Service",
     "privacyPolicy": "Privacy Policy",
     "dataConsent": "I consent to my wellness data being processed to personalise my experience.",
@@ -54,6 +54,13 @@
     "tryAgain": "Try again",
     "consentRequired": "Please accept the required terms before continuing.",
     "loading": "Loading..."
+  },
+  "ConsentBanner": {
+    "title": "Our terms have been updated",
+    "body": "We've updated our Terms of Service and Privacy Policy. Please read and agree to continue using Aunty Mel.",
+    "accept": "I agree",
+    "saving": "Saving...",
+    "failed": "We couldn't save your agreement. Please try again."
   },
   "Dashboard": {
     "logSymptoms": "Log today's symptoms",
