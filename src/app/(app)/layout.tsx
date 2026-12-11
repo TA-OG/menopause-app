@@ -6,6 +6,8 @@ import NavBar from '@/components/layout/NavBar'
 import ReferralRewardBanner from '@/components/referral/ReferralRewardBanner'
 import ConsentUpdateBanner from '@/components/legal/ConsentUpdateBanner'
 import { hasCurrentConsent } from '@/lib/consent'
+import DailyOpen from '@/components/gamification/DailyOpen'
+import RewardToaster from '@/components/gamification/RewardToaster'
 import { getTranslations } from 'next-intl/server'
 
 export default async function AppLayout({
@@ -72,6 +74,8 @@ export default async function AppLayout({
         <ReferralRewardBanner />
         {children}
       </main>
+      <DailyOpen />
+      <RewardToaster />
       <NavBar />
     </div>
   )
