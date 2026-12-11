@@ -3,6 +3,8 @@
 import { useState, useEffect, useCallback } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import type { JournalEntry, SymptomKey } from '@/types/database'
+import { localCalendarDate } from '@/lib/checkin-schema'
+import { announceReward } from '@/lib/reward-bus'
 
 // Symptom labels come from the shared Symptoms messages; effect labels from
 // Journal.effects. Keys are the stored values — never translate those.
@@ -60,7 +62,9 @@ export default function JournalPage() {
     try {
       const res = await fetch('/api/journal', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        // Her own calendar day, for the daily journal reward. A header, not the
+        // body: the body is inserted into the table.
+        headers: { 'Content-Type': 'application/json', 'X-Local-Date': localCalendarDate() },
         body: JSON.stringify({
           content: content.trim(),
           symptom_focus: symptomFocus || null,
@@ -78,6 +82,9 @@ export default function JournalPage() {
         setSaveError(t('errorSave'))
         return
       }
+
+      const saved = await res.json().catch(() => null)
+      announceReward(saved?.reward)
 
       setContent('')
       setSymptomFocus('')
