@@ -55,6 +55,13 @@
     "consentRequired": "Bitte akzeptiere die erforderlichen Bedingungen, bevor du fortfährst.",
     "loading": "Wird geladen..."
   },
+  "ConsentBanner": {
+    "title": "Unsere Bedingungen wurden aktualisiert",
+    "body": "Wir haben unsere Nutzungsbedingungen und unsere Datenschutzerklärung aktualisiert. Bitte lies und akzeptiere sie, um Aunty Mel weiter zu nutzen.",
+    "accept": "Ich stimme zu",
+    "saving": "Wird gespeichert...",
+    "failed": "Deine Zustimmung konnte nicht gespeichert werden. Bitte versuche es erneut."
+  },
   "Dashboard": {
     "logSymptoms": "Heutige Symptome erfassen",
     "logSymptomsSubtitle": "Verfolge, wie es dir geht, und sieh deinen Fortschritt über die Zeit",

@@ -55,6 +55,13 @@
     "consentRequired": "Aceite os termos obrigatórios antes de continuar.",
     "loading": "A carregar..."
   },
+  "ConsentBanner": {
+    "title": "Os nossos termos foram atualizados",
+    "body": "Atualizámos os nossos Termos de Serviço e a nossa Política de Privacidade. Leia e aceite para continuar a usar a Aunty Mel.",
+    "accept": "Concordo",
+    "saving": "A guardar...",
+    "failed": "Não foi possível guardar o seu acordo. Tente novamente."
+  },
   "Dashboard": {
     "logSymptoms": "Registe os sintomas de hoje",
     "logSymptomsSubtitle": "Acompanhe como se sente e veja o seu progresso ao longo do tempo",

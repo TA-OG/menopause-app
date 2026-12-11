@@ -134,6 +134,53 @@ describe('completeSignIn', () => {
     expect(destination).toBe('/dashboard')
   })
 
+  describe('sign-up consent', () => {
+    const upsert = vi.fn(async () => ({ error: null }))
+    const consentAdmin = { from: vi.fn(() => ({ upsert })) } as unknown as Parameters<typeof completeSignIn>[1]
+    const metaConsent = {
+      consent_terms: true,
+      consent_data: true,
+      consent_marketing: false,
+      consent_version: '2026-08-07',
+    }
+
+    it('records the consent an email sign-up carried in metadata', async () => {
+      await completeSignIn(fakeSupabase({ onboarding_complete: true }), consentAdmin, fakeUser({ user_metadata: metaConsent }))
+
+      const rows = (upsert.mock.calls[0] as unknown as [Array<{ source: string; consent_type: string }>])[0]
+      expect(rows).toHaveLength(3)
+      expect(rows.every((r) => r.source === 'sign_up_email')).toBe(true)
+    })
+
+    it('prefers the Google cookie evidence when it is supplied', async () => {
+      await completeSignIn(fakeSupabase({ onboarding_complete: true }), consentAdmin, fakeUser(), {
+        consent: { terms: true, data: true, marketing: true, version: '2026-08-07', source: 'sign_up_google' },
+      })
+
+      const rows = (upsert.mock.calls[0] as unknown as [Array<{ source: string }>])[0]
+      expect(rows.every((r) => r.source === 'sign_up_google')).toBe(true)
+    })
+
+    it('records nothing on an ordinary sign-in', async () => {
+      await completeSignIn(fakeSupabase({ onboarding_complete: true }), consentAdmin, fakeUser())
+      expect(upsert).not.toHaveBeenCalled()
+    })
+
+    it('still lets her in when recording fails', async () => {
+      const log = vi.spyOn(console, 'error').mockImplementation(() => {})
+      upsert.mockRejectedValueOnce(new Error('db down'))
+
+      const destination = await completeSignIn(
+        fakeSupabase({ onboarding_complete: true }),
+        consentAdmin,
+        fakeUser({ user_metadata: metaConsent }),
+      )
+
+      expect(destination).toBe('/dashboard')
+      log.mockRestore()
+    })
+  })
+
   it('never returns an off-site destination', async () => {
     const supabase = fakeSupabase({ onboarding_complete: true })
 

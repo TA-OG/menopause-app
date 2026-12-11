@@ -4,6 +4,8 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { getGeoAccess } from '@/lib/geo'
 import NavBar from '@/components/layout/NavBar'
 import ReferralRewardBanner from '@/components/referral/ReferralRewardBanner'
+import ConsentUpdateBanner from '@/components/legal/ConsentUpdateBanner'
+import { hasCurrentConsent } from '@/lib/consent'
 import { getTranslations } from 'next-intl/server'
 
 export default async function AppLayout({
@@ -59,9 +61,14 @@ export default async function AppLayout({
     )
   }
 
+  // Terms updated (or never recorded for an account that predates 039):
+  // ask for agreement before anything else on the page.
+  const needsConsent = !(await hasCurrentConsent(supabase, user.id))
+
   return (
     <div className="min-h-screen bg-cream pb-20 pt-16">
       <main className="max-w-lg mx-auto px-4 pt-4">
+        {needsConsent && <ConsentUpdateBanner />}
         <ReferralRewardBanner />
         {children}
       </main>

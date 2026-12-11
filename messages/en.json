@@ -55,6 +55,13 @@
     "consentRequired": "Please accept the required terms before continuing.",
     "loading": "Loading..."
   },
+  "ConsentBanner": {
+    "title": "Our terms have been updated",
+    "body": "We've updated our Terms of Service and Privacy Policy. Please read and agree to continue using Aunty Mel.",
+    "accept": "I agree",
+    "saving": "Saving...",
+    "failed": "We couldn't save your agreement. Please try again."
+  },
   "Dashboard": {
     "logSymptoms": "Log today's symptoms",
     "logSymptomsSubtitle": "Track how you're doing and see your progress over time",
