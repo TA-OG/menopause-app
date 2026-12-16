@@ -16,6 +16,7 @@ import { getLocalToday } from '@/lib/local-today'
 import Greeting from '@/components/ui/Greeting'
 import CheckInHero from '@/components/gamification/CheckInHero'
 import FirstDaysStrip from '@/components/gamification/FirstDaysStrip'
+import ReturnPrompt from '@/components/gamification/ReturnPrompt'
 import { showFirstDays } from '@/lib/first-days'
 import { selectStartHere } from '@/lib/start-here'
 import { recAnchor } from '@/lib/plan-anchor'
@@ -144,6 +145,7 @@ export default async function DashboardPage({
       {/* The greeting asks "How are you feeling today?"; this is where she
           answers. First on the page, so the question is never left hanging. If
           gamification could not load, the plain check-in card below stands in. */}
+      {progress && <ReturnPrompt progress={progress} />}
       {progress ? (
         <CheckInHero progress={progress} />
       ) : (

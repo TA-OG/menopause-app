@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { CATEGORY_STYLES } from '@/lib/gamification'
+import LevelUpCelebration from './LevelUpCelebration'
 import {
   REWARD_EVENT,
   clearPendingReward,
@@ -29,6 +30,9 @@ const VISIBLE_MS = 4500
 export default function RewardToaster() {
   const t = useTranslations('Gamification')
   const [toasts, setToasts] = useState<Toast[]>([])
+  // A level-up is the one reward that gets a screen of its own, not a toast.
+  const [celebrateLevel, setCelebrateLevel] = useState<number | null>(null)
+  const closeCelebration = useCallback(() => setCelebrateLevel(null), [])
   const nextId = useRef(1)
 
   const show = useCallback(
@@ -65,7 +69,7 @@ export default function RewardToaster() {
           }),
         })
       }
-      if (reward.leveledUp) items.push({ emoji: '🎉', text: t('toast.levelUp', { level: reward.level }) })
+      if (reward.leveledUp) setCelebrateLevel(reward.level)
 
       const created = items.map((item) => ({ id: nextId.current++, ...item }))
       if (created.length === 0) return
@@ -94,6 +98,10 @@ export default function RewardToaster() {
   }, [show])
 
   return (
+    <>
+    {celebrateLevel !== null && (
+      <LevelUpCelebration level={celebrateLevel} onClose={closeCelebration} />
+    )}
     <div
       aria-live="polite"
       className="pointer-events-none fixed inset-x-0 top-16 z-[60] flex flex-col items-center gap-2 px-4"
@@ -116,5 +124,6 @@ export default function RewardToaster() {
         </div>
       ))}
     </div>
+    </>
   )
 }

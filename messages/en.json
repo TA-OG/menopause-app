@@ -1298,6 +1298,22 @@
         "try": "Try one thing from your plan",
         "read": "Read one short guide"
       }
+    },
+    "levelUp": {
+      "heading": "You reached level {level}",
+      "body": "That's what showing up looks like. Well done.",
+      "newTitle": "You've earned a new title: {title}.",
+      "cta": "Keep going"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Welcome back. Yesterday was day one.",
+        "body": "Today's check-in takes about a minute and moves you closer to level {level}."
+      },
+      "back": {
+        "title": "Good to see you.",
+        "body": "No need to do anything extra. One check-in and you're going again."
+      }
     }
   }
 }

@@ -1298,6 +1298,22 @@
         "try": "Essayez une chose de votre programme",
         "read": "Lisez un court guide"
       }
+    },
+    "levelUp": {
+      "heading": "Vous avez atteint le niveau {level}",
+      "body": "Voilà ce que c'est, être présente. Bravo.",
+      "newTitle": "Vous avez gagné un nouveau titre : {title}.",
+      "cta": "Continuer"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Bon retour. Hier, c'était le premier jour.",
+        "body": "Le suivi d'aujourd'hui prend environ une minute et vous rapproche du niveau {level}."
+      },
+      "back": {
+        "title": "Contente de vous revoir.",
+        "body": "Inutile de faire quoi que ce soit en plus. Un suivi, et c'est reparti."
+      }
     }
   }
 }

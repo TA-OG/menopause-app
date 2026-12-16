@@ -1298,6 +1298,22 @@
         "try": "Probiere eine Sache aus deinem Plan aus",
         "read": "Lies einen kurzen Ratgeber"
       }
+    },
+    "levelUp": {
+      "heading": "Du hast Level {level} erreicht",
+      "body": "So sieht Dranbleiben aus. Gut gemacht.",
+      "newTitle": "Du hast einen neuen Titel verdient: {title}.",
+      "cta": "Weiter so"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Willkommen zurück. Gestern war dein erster Tag.",
+        "body": "Der heutige Check-in dauert etwa eine Minute und bringt dich näher an Level {level}."
+      },
+      "back": {
+        "title": "Schön, dich zu sehen.",
+        "body": "Du musst nichts extra tun. Ein Check-in, und du bist wieder dabei."
+      }
     }
   }
 }

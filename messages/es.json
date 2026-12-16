@@ -1298,6 +1298,22 @@
         "try": "Prueba una cosa de tu plan",
         "read": "Lee una guía corta"
       }
+    },
+    "levelUp": {
+      "heading": "Has llegado al nivel {level}",
+      "body": "Así es presentarse cada día. Bien hecho.",
+      "newTitle": "Has ganado un nuevo título: {title}.",
+      "cta": "Seguir"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Bienvenida de nuevo. Ayer fue el primer día.",
+        "body": "El registro de hoy lleva alrededor de un minuto y te acerca al nivel {level}."
+      },
+      "back": {
+        "title": "Qué bueno verte.",
+        "body": "No hace falta hacer nada extra. Un registro y vuelves a estar en marcha."
+      }
     }
   }
 }
