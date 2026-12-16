@@ -1281,6 +1281,23 @@
           "belt": "Belt"
         }
       }
+    },
+    "hero": {
+      "xpChip": "+{xp} XP",
+      "toLevel": "{xp} XP to level {level}",
+      "ringLabel": "Level {level}. {percent}% of the way to level {next}."
+    },
+    "firstDays": {
+      "title": "Your first days",
+      "progress": "{done} of {total} done",
+      "done": "done",
+      "xp": "+{xp} XP",
+      "steps": {
+        "intake": "Tell us about you",
+        "checkin": "Log how you feel today",
+        "try": "Try one thing from your plan",
+        "read": "Read one short guide"
+      }
     }
   }
 }

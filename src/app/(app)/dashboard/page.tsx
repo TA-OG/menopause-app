@@ -6,7 +6,6 @@ import { syncSubscriptionFromStripe } from '@/lib/subscription-sync'
 import {
   applyTierGating,
   attachPersonalNotes,
-  selectFocus,
 } from '@/lib/wellness-engine'
 import { deriveUserSignals } from '@/lib/user-signals'
 import { getLocale, getTranslations } from 'next-intl/server'
@@ -15,6 +14,11 @@ import { redirect } from 'next/navigation'
 import { loadSummary } from '@/lib/gamification-server'
 import { getLocalToday } from '@/lib/local-today'
 import Greeting from '@/components/ui/Greeting'
+import CheckInHero from '@/components/gamification/CheckInHero'
+import FirstDaysStrip from '@/components/gamification/FirstDaysStrip'
+import { showFirstDays } from '@/lib/first-days'
+import { selectStartHere } from '@/lib/start-here'
+import { recAnchor } from '@/lib/plan-anchor'
 import RefreshSubscriptionButton from '@/components/ui/RefreshSubscriptionButton'
 import type { WellnessPlan } from '@/types/database'
 
@@ -122,8 +126,9 @@ export default async function DashboardPage({
 
       // Chosen on the English copy, then shown in her language.
       const locale = await getLocale()
+      // Supplements never lead (see start-here.ts for why); the full plan has them.
       focus = localizeRecs(
-        selectFocus(noted, signals, FOCUS_COUNT),
+        selectStartHere(noted, signals, FOCUS_COUNT),
         loadOverlay(locale),
         loadEnglishIndex(),
         locale
@@ -135,6 +140,33 @@ export default async function DashboardPage({
     <div className="space-y-5 py-4">
       {/* Greeting — client component so it uses the user's local device time */}
       <Greeting firstName={firstName} />
+
+      {/* The greeting asks "How are you feeling today?"; this is where she
+          answers. First on the page, so the question is never left hanging. If
+          gamification could not load, the plain check-in card below stands in. */}
+      {progress ? (
+        <CheckInHero progress={progress} />
+      ) : (
+        <a
+          href="/symptom-checkin"
+          className="block rounded-2xl bg-brand-900 p-5 text-white transition-colors hover:bg-brand-800"
+        >
+          <p className="text-lg font-semibold">{t('logSymptoms')}</p>
+          <p className="mt-1 text-base text-brand-200">
+            {t('logSymptomsSubtitle')}
+          </p>
+        </a>
+      )}
+      {/* Separate link: the card above is itself a link, and links can't nest. */}
+      <a
+        href="/symptom-checkin/history"
+        className="-mt-3 flex min-h-11 items-center justify-end text-sm font-medium text-brand-700"
+      >
+        {t('pastCheckins')}
+      </a>
+
+      {/* A short, fixed path for week one. Retires itself (showFirstDays). */}
+      {progress && showFirstDays(progress) && <FirstDaysStrip progress={progress} />}
 
       {/* ── Start here ──────────────────────────────────────────────────── */}
       {focus.length > 0 && (
@@ -152,7 +184,7 @@ export default async function DashboardPage({
             {focus.map((rec, i) => (
               <li key={rec.id}>
                 <a
-                  href={`/my-plan?tab=${CATEGORY_TAB[rec.category]}`}
+                  href={`/my-plan?tab=${CATEGORY_TAB[rec.category]}#${recAnchor(rec.id)}`}
                   className="flex min-h-11 gap-3 rounded-2xl border border-gray-200 bg-white p-4 transition-colors hover:border-brand-300"
                 >
                   <span
@@ -195,26 +227,10 @@ export default async function DashboardPage({
         </div>
       )}
 
-      {/* Daily check-in prompt */}
-      <a
-        href="/symptom-checkin"
-        className="block rounded-2xl bg-brand-900 p-5 text-white transition-colors hover:bg-brand-800"
-      >
-        <p className="text-lg font-semibold">{t('logSymptoms')}</p>
-        <p className="mt-1 text-base text-brand-200">
-          {t('logSymptomsSubtitle')}
-        </p>
-      </a>
-      {/* Separate link: the card above is itself a link, and links can't nest. */}
-      <a
-        href="/symptom-checkin/history"
-        className="-mt-3 flex min-h-11 items-center justify-end text-sm font-medium text-brand-700"
-      >
-        {t('pastCheckins')}
-      </a>
-
-      {/* Progress: streak + level. Nothing is shown if it cannot be loaded. */}
-      {progress && (
+      {/* Progress: streak + level. Nothing is shown if it cannot be loaded, and
+          not for a brand-new account: the hero above already carries her streak
+          and level, and "0 days" twice is noise, not encouragement. */}
+      {progress && !showFirstDays(progress) && (
         <a
           href="/progress"
           className="flex min-h-11 items-center gap-4 rounded-2xl border border-orange-200 bg-orange-50 p-4 transition-colors hover:bg-orange-100"

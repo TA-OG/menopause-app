@@ -1281,6 +1281,23 @@
           "belt": "Gürtel"
         }
       }
+    },
+    "hero": {
+      "xpChip": "+{xp} XP",
+      "toLevel": "{xp} XP bis Level {level}",
+      "ringLabel": "Level {level}. {percent} % des Weges zu Level {next}."
+    },
+    "firstDays": {
+      "title": "Deine ersten Tage",
+      "progress": "{done} von {total} erledigt",
+      "done": "erledigt",
+      "xp": "+{xp} XP",
+      "steps": {
+        "intake": "Erzähl uns von dir",
+        "checkin": "Erfasse, wie du dich heute fühlst",
+        "try": "Probiere eine Sache aus deinem Plan aus",
+        "read": "Lies einen kurzen Ratgeber"
+      }
     }
   }
 }

@@ -1,8 +1,9 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import PlanCard from './PlanCard'
+import { recAnchor } from '@/lib/plan-anchor'
 import type { WellnessRecommendation } from '@/types/database'
 
 /**
@@ -64,6 +65,16 @@ export default function PlanTabs({
   const [active, setActive] = useState<TabKey>(requested ?? tabs[0]?.key ?? 'diet')
   const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({})
 
+  // A deep link (#rec-<id>) opens that one card. Read after mount, not during
+  // render, so the server and first client render agree.
+  const [targetId, setTargetId] = useState<string | null>(null)
+  useEffect(() => {
+    const hash = decodeURIComponent(window.location.hash.replace(/^#/, ''))
+    const all = [...diet, ...lifestyle, ...mindset, ...supplements]
+    const hit = all.find((r) => recAnchor(r.id) === hash)
+    if (hit) setTargetId(hit.id)
+  }, [diet, lifestyle, mindset, supplements])
+
   if (tabs.length === 0) return null
 
   function select(key: TabKey) {
@@ -71,6 +82,7 @@ export default function PlanTabs({
     // Keep the URL honest without re-rendering from the server.
     const url = new URL(window.location.href)
     url.searchParams.set('tab', key)
+    url.hash = '' // a card link belongs to the tab it came from
     window.history.replaceState(null, '', url)
   }
 
@@ -142,7 +154,7 @@ export default function PlanTabs({
         className="mt-3 flex flex-col gap-3 focus:outline-none"
       >
         {activeCards.map((rec) => (
-          <PlanCard key={rec.id} rec={rec} />
+          <PlanCard key={rec.id} rec={rec} autoOpen={rec.id === targetId} />
         ))}
       </div>
     </div>

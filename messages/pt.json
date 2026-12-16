@@ -1281,6 +1281,23 @@
           "belt": "Cinto"
         }
       }
+    },
+    "hero": {
+      "xpChip": "+{xp} XP",
+      "toLevel": "{xp} XP para o nível {level}",
+      "ringLabel": "Nível {level}. {percent} % do caminho para o nível {next}."
+    },
+    "firstDays": {
+      "title": "Os seus primeiros dias",
+      "progress": "{done} de {total} concluídos",
+      "done": "concluído",
+      "xp": "+{xp} XP",
+      "steps": {
+        "intake": "Conte-nos sobre si",
+        "checkin": "Registe como se sente hoje",
+        "try": "Experimente uma coisa do seu plano",
+        "read": "Leia um guia curto"
+      }
     }
   }
 }

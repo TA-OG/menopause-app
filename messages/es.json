@@ -1281,6 +1281,23 @@
           "belt": "Cinturón"
         }
       }
+    },
+    "hero": {
+      "xpChip": "+{xp} XP",
+      "toLevel": "{xp} XP para el nivel {level}",
+      "ringLabel": "Nivel {level}. {percent} % del camino al nivel {next}."
+    },
+    "firstDays": {
+      "title": "Tus primeros días",
+      "progress": "{done} de {total} hechos",
+      "done": "hecho",
+      "xp": "+{xp} XP",
+      "steps": {
+        "intake": "Cuéntanos sobre ti",
+        "checkin": "Registra cómo te sientes hoy",
+        "try": "Prueba una cosa de tu plan",
+        "read": "Lee una guía corta"
+      }
     }
   }
 }

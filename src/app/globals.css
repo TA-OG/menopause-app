@@ -57,3 +57,20 @@
     animation: none;
   }
 }
+
+/* Dashboard check-in ring (components/gamification/CheckInHero.tsx). A slow
+   "breathe" on the ring only while today's check-in is still to do — an
+   invitation, not an alarm. Off for anyone who prefers reduced motion. */
+@keyframes am-ring-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+.am-ring-breathe {
+  animation: am-ring-breathe 3.2s ease-in-out infinite;
+  transform-origin: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .am-ring-breathe {
+    animation: none;
+  }
+}
