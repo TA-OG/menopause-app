@@ -2,6 +2,7 @@ import type { SupabaseClient, User } from '@supabase/supabase-js'
 import { claimReferral } from '@/lib/referral-rewards'
 import { activatePendingComplimentaryPremium } from '@/lib/complimentary-premium'
 import { safeNext } from '@/lib/safe-redirect'
+import { consentFromMetadata, recordConsent, type ConsentEvidence } from '@/lib/consent'
 
 /**
  * The work that must run every time someone completes a sign-in, whichever
@@ -40,8 +41,13 @@ export async function completeSignIn(
   supabase: SupabaseClient,
   admin: SupabaseClient,
   user: User,
-  opts: { next?: string | null; refCode?: string | null } = {},
+  opts: { next?: string | null; refCode?: string | null; consent?: ConsentEvidence | null } = {},
 ): Promise<string> {
+  // Sign-up consent: from the Google round-trip cookie if present, otherwise
+  // from the metadata an email sign-up carried. No-op when neither exists
+  // (an ordinary sign-in) and idempotent when it does.
+  await recordConsent(admin, user.id, opts.consent ?? consentFromMetadata(user))
+
   const referralCodeUsed =
     opts.refCode ?? (user.user_metadata?.referral_code as string | undefined) ?? null
 

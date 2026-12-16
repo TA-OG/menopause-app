@@ -12,6 +12,8 @@ import { deriveUserSignals } from '@/lib/user-signals'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { loadOverlay, loadEnglishIndex, localizeRecs } from '@/lib/plan-content-i18n'
 import { redirect } from 'next/navigation'
+import { loadSummary } from '@/lib/gamification-server'
+import { getLocalToday } from '@/lib/local-today'
 import Greeting from '@/components/ui/Greeting'
 import RefreshSubscriptionButton from '@/components/ui/RefreshSubscriptionButton'
 import type { WellnessPlan } from '@/types/database'
@@ -67,6 +69,10 @@ export default async function DashboardPage({
   }
 
   const { tier, isPremium } = await getUserAccess(supabase, user.id)
+
+  // Never lets a gamification problem break the home page.
+  const gt = await getTranslations('Gamification')
+  const progress = await loadSummary(createAdminClient(), user.id, getLocalToday()).catch(() => null)
 
   // Same jurisdiction gate the plan page enforces — in 'info_only' regions no
   // personalised recommendation may be surfaced, including here.
@@ -206,6 +212,25 @@ export default async function DashboardPage({
       >
         {t('pastCheckins')}
       </a>
+
+      {/* Progress: streak + level. Nothing is shown if it cannot be loaded. */}
+      {progress && (
+        <a
+          href="/progress"
+          className="flex min-h-11 items-center gap-4 rounded-2xl border border-orange-200 bg-orange-50 p-4 transition-colors hover:bg-orange-100"
+        >
+          <span aria-hidden="true" className="text-3xl">🔥</span>
+          <span className="flex flex-col">
+            <span className="font-semibold text-orange-950">
+              {gt('streakDays', { count: progress.streak.current })}
+            </span>
+            <span className="text-sm text-orange-900">
+              {gt('level', { level: progress.level.level })} · {gt('xpTotal', { xp: progress.totalXp })}
+            </span>
+            <span className="text-sm font-medium text-orange-900">{gt('dash.cta')}</span>
+          </span>
+        </a>
+      )}
 
       {/* Journal shortcut */}
       <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
