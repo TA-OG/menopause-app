@@ -1071,9 +1071,9 @@
       "radiant": "Strahlend",
       "luminary": "Leuchtfeuer"
     },
-    "xpToNext": "{xp} XP bis Level {level}",
-    "xpTotal": "{xp} XP",
-    "xpWeek": "{xp} XP diese Woche",
+    "xpToNext": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}} bis Level {level}",
+    "xpTotal": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+    "xpWeek": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}} diese Woche",
     "streakHeading": "Tägliche Serie",
     "streakDays": "{count, plural, one {# Tag} other {# Tage}}",
     "streakNone": "Mach heute eine Sache, um deine Serie zu starten.",
@@ -1099,7 +1099,7 @@
     "challengesResets": "Jeden Montag neue Challenges.",
     "challengeProgress": "{progress} / {target}",
     "challengeDone": "Geschafft",
-    "challengeReward": "+{xp} XP",
+    "challengeReward": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
     "challenges": {
       "checkin_3": {
         "title": "An 3 Tagen einchecken",
@@ -1169,7 +1169,7 @@
     "lbEmpty": "Noch niemand in der Rangliste. Sei die Erste!",
     "lbYou": "Du",
     "lbJoinTitle": "Der Rangliste beitreten",
-    "lbJoinBody": "Aus, solange du sie nicht einschaltest. Andere sehen nur deinen Spitznamen und deine XP, niemals deinen Namen, deine Symptome oder etwas zu deiner Gesundheit.",
+    "lbJoinBody": "Aus, solange du sie nicht einschaltest. Andere sehen nur deinen Spitznamen und deine Blütenblätter, niemals deinen Namen, deine Symptome oder etwas zu deiner Gesundheit.",
     "lbNickname": "Spitzname",
     "lbPlaceholder": "z. B. Sonnenrose",
     "lbNicknameHelp": "3 bis 20 Buchstaben, Zahlen, Leerzeichen, - oder _",
@@ -1183,23 +1183,23 @@
       "nickname_required": "Wähle zuerst einen Spitznamen.",
       "generic": "Konnte nicht gespeichert werden. Bitte versuche es erneut."
     },
-    "howTitle": "So sammelst du XP",
+    "howTitle": "So sammelst du Blütenblätter",
     "howOpen": "Die App jeden Tag öffnen",
     "howCheckin": "Täglicher Check-in",
-    "howTick": "Eine Plankarte abhaken (bis zu {cap} XP pro Tag und Kategorie)",
+    "howTick": "Eine Plankarte abhaken (bis zu {cap, plural, one {# Blütenblatt} other {# Blütenblätter}} pro Tag und Kategorie)",
     "howFullCircle": "Bonus „Voller Kreis“",
     "howJournal": "Einen Tagebucheintrag schreiben",
     "howArticle": "Einen Artikel zu Ende lesen",
     "howChallenge": "Eine Wochen-Challenge abschließen",
-    "howReferral": "Eine Freundin tritt bei ({joined} XP) und abonniert ({subscribed} XP)",
-    "howFeelings": "Ein Check-in bringt an einem schweren Tag genauso viele XP wie an einem guten.",
-    "referralNote": "Deine Gratismonate durch Empfehlungen funktionieren genau wie bisher. XP kommen on top.",
+    "howReferral": "Eine Freundin tritt bei ({joined, plural, one {# Blütenblatt} other {# Blütenblätter}}) und abonniert ({subscribed, plural, one {# Blütenblatt} other {# Blütenblätter}})",
+    "howFeelings": "Ein Check-in bringt an einem schweren Tag genauso viele Blütenblätter wie an einem guten.",
+    "referralNote": "Deine Gratismonate durch Empfehlungen funktionieren genau wie bisher. Blütenblätter kommen on top.",
     "toast": {
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
       "levelUp": "Level-up! Du bist jetzt Level {level}",
       "badge": "Neues Abzeichen: {badge} ({tier})",
       "challenge": "Challenge geschafft: {title}",
-      "milestone": "{days} Tage in Folge! Bonus-XP",
+      "milestone": "{days} Tage in Folge! Bonus-Blütenblätter",
       "restDay": "Ein Ruhetag hat deine Serie gerettet. Schön, dass du wieder da bist.",
       "dismiss": "Schließen",
       "points": {
@@ -1283,15 +1283,15 @@
       }
     },
     "hero": {
-      "xpChip": "+{xp} XP",
-      "toLevel": "{xp} XP bis Level {level}",
+      "xpChip": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+      "toLevel": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}} bis Level {level}",
       "ringLabel": "Level {level}. {percent} % des Weges zu Level {next}."
     },
     "firstDays": {
       "title": "Deine ersten Tage",
       "progress": "{done} von {total} erledigt",
       "done": "erledigt",
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
       "steps": {
         "intake": "Erzähl uns von dir",
         "checkin": "Erfasse, wie du dich heute fühlst",

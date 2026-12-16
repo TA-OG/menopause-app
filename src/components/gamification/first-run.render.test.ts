@@ -34,10 +34,12 @@ const doneToday = summarise({ ...EMPTY_SNAPSHOT, total_xp: 15, dates: [TODAY] },
 
 describe('CheckInHero', () => {
   for (const [locale, messages] of Object.entries(locales)) {
-    it(`${locale}: leads to the check-in, shows the 15 XP, leaks no raw key`, () => {
+    it(`${locale}: leads to the check-in, shows the +15 reward, leaks no raw key`, () => {
       const html = render(locale, messages as typeof en, createElement(CheckInHero, { progress: fresh }))
       expect(html).toContain('href="/symptom-checkin"')
-      expect(html).toContain('+15 XP')
+      // The unit word is the locale's own ("petals", "pétales", ...), so match
+      // the shape — a +15 followed by a word — not the English noun.
+      expect(html).toMatch(/\+15 [^<\s]+/)
       expect(html).toContain('am-ring-breathe') // invitation while today is still to do
       expect(html).not.toContain('Gamification.')
       expect(html).not.toContain('Dashboard.')
@@ -47,13 +49,21 @@ describe('CheckInHero', () => {
   it('stops breathing and drops the XP chip once she has checked in today', () => {
     const html = render('en', en, createElement(CheckInHero, { progress: doneToday }))
     expect(html).not.toContain('am-ring-breathe')
-    expect(html).not.toContain('+15 XP')
+    expect(html).not.toContain('+15 petals')
     expect(html).toContain(en.Gamification.streakSafe)
+  })
+
+  it('says "petal" for exactly one, and "petals" otherwise', () => {
+    const one = render('en', en, createElement(CheckInHero, {
+      progress: summarise({ ...EMPTY_SNAPSHOT, total_xp: 39 }, TODAY),
+    }))
+    expect(one).toContain('1 petal to level 2')
+    expect(one).not.toContain('1 petals')
   })
 
   it('says how far level 2 is, in plain numbers', () => {
     const html = render('en', en, createElement(CheckInHero, { progress: fresh }))
-    expect(html).toContain('40 XP to level 2')
+    expect(html).toContain('40 petals to level 2')
   })
 })
 

@@ -1071,9 +1071,9 @@
       "radiant": "Radiant",
       "luminary": "Luminary"
     },
-    "xpToNext": "{xp} XP to level {level}",
-    "xpTotal": "{xp} XP",
-    "xpWeek": "{xp} XP this week",
+    "xpToNext": "{xp, plural, one {# petal} other {# petals}} to level {level}",
+    "xpTotal": "{xp, plural, one {# petal} other {# petals}}",
+    "xpWeek": "{xp, plural, one {# petal} other {# petals}} this week",
     "streakHeading": "Daily streak",
     "streakDays": "{count, plural, one {# day} other {# days}}",
     "streakNone": "Do one thing today to start your streak.",
@@ -1099,7 +1099,7 @@
     "challengesResets": "New challenges every Monday.",
     "challengeProgress": "{progress} / {target}",
     "challengeDone": "Done",
-    "challengeReward": "+{xp} XP",
+    "challengeReward": "+{xp, plural, one {# petal} other {# petals}}",
     "challenges": {
       "checkin_3": {
         "title": "Check in 3 days",
@@ -1169,7 +1169,7 @@
     "lbEmpty": "No one is on this board yet. Be the first!",
     "lbYou": "You",
     "lbJoinTitle": "Join the leaderboard",
-    "lbJoinBody": "Off unless you turn it on. Others see only your nickname and XP, never your name, symptoms or anything about your health.",
+    "lbJoinBody": "Off unless you turn it on. Others see only your nickname and petals, never your name, symptoms or anything about your health.",
     "lbNickname": "Nickname",
     "lbPlaceholder": "e.g. Sunny Rose",
     "lbNicknameHelp": "3 to 20 letters, numbers, spaces, - or _",
@@ -1183,23 +1183,23 @@
       "nickname_required": "Choose a nickname first.",
       "generic": "Couldn't save. Please try again."
     },
-    "howTitle": "How you earn XP",
+    "howTitle": "How you earn petals",
     "howOpen": "Open the app each day",
     "howCheckin": "Daily check-in",
-    "howTick": "Tick a plan card (up to {cap} XP a day per category)",
+    "howTick": "Tick a plan card (up to {cap, plural, one {# petal} other {# petals}} a day per category)",
     "howFullCircle": "Full Circle bonus",
     "howJournal": "Write a journal entry",
     "howArticle": "Finish a Learn article",
     "howChallenge": "Complete a weekly challenge",
-    "howReferral": "A friend joins ({joined} XP) and subscribes ({subscribed} XP)",
-    "howFeelings": "A check-in earns the same XP on a hard day as on a good one.",
-    "referralNote": "Your free months from referrals work exactly as before. XP is on top.",
+    "howReferral": "A friend joins ({joined, plural, one {# petal} other {# petals}}) and subscribes ({subscribed, plural, one {# petal} other {# petals}})",
+    "howFeelings": "A check-in earns the same number of petals on a hard day as on a good one.",
+    "referralNote": "Your free months from referrals work exactly as before. Petals are on top.",
     "toast": {
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# petal} other {# petals}}",
       "levelUp": "Level up! You're now level {level}",
       "badge": "New badge: {badge} ({tier})",
       "challenge": "Challenge complete: {title}",
-      "milestone": "{days}-day streak! Bonus XP",
+      "milestone": "{days}-day streak! Bonus petals",
       "restDay": "A rest day kept your streak going. Welcome back.",
       "dismiss": "Dismiss",
       "points": {
@@ -1283,15 +1283,15 @@
       }
     },
     "hero": {
-      "xpChip": "+{xp} XP",
-      "toLevel": "{xp} XP to level {level}",
+      "xpChip": "+{xp, plural, one {# petal} other {# petals}}",
+      "toLevel": "{xp, plural, one {# petal} other {# petals}} to level {level}",
       "ringLabel": "Level {level}. {percent}% of the way to level {next}."
     },
     "firstDays": {
       "title": "Your first days",
       "progress": "{done} of {total} done",
       "done": "done",
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# petal} other {# petals}}",
       "steps": {
         "intake": "Tell us about you",
         "checkin": "Log how you feel today",

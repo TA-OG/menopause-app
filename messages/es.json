@@ -1071,9 +1071,9 @@
       "radiant": "Radiante",
       "luminary": "Luminaria"
     },
-    "xpToNext": "{xp} XP para el nivel {level}",
-    "xpTotal": "{xp} XP",
-    "xpWeek": "{xp} XP esta semana",
+    "xpToNext": "{xp, plural, one {# pétalo} other {# pétalos}} para el nivel {level}",
+    "xpTotal": "{xp, plural, one {# pétalo} other {# pétalos}}",
+    "xpWeek": "{xp, plural, one {# pétalo} other {# pétalos}} esta semana",
     "streakHeading": "Racha diaria",
     "streakDays": "{count, plural, one {# día} other {# días}}",
     "streakNone": "Haz una cosa hoy para empezar tu racha.",
@@ -1099,7 +1099,7 @@
     "challengesResets": "Retos nuevos cada lunes.",
     "challengeProgress": "{progress} / {target}",
     "challengeDone": "Hecho",
-    "challengeReward": "+{xp} XP",
+    "challengeReward": "+{xp, plural, one {# pétalo} other {# pétalos}}",
     "challenges": {
       "checkin_3": {
         "title": "Registro en 3 días",
@@ -1169,7 +1169,7 @@
     "lbEmpty": "Todavía no hay nadie en la clasificación. ¡Sé la primera!",
     "lbYou": "Tú",
     "lbJoinTitle": "Únete a la clasificación",
-    "lbJoinBody": "Está desactivada hasta que la actives. Los demás solo ven tu apodo y tus XP, nunca tu nombre, tus síntomas ni nada sobre tu salud.",
+    "lbJoinBody": "Está desactivada hasta que la actives. Los demás solo ven tu apodo y tus pétalos, nunca tu nombre, tus síntomas ni nada sobre tu salud.",
     "lbNickname": "Apodo",
     "lbPlaceholder": "p. ej. Rosa Sol",
     "lbNicknameHelp": "3 a 20 letras, números, espacios, - o _",
@@ -1183,23 +1183,23 @@
       "nickname_required": "Elige primero un apodo.",
       "generic": "No se pudo guardar. Inténtalo de nuevo."
     },
-    "howTitle": "Cómo ganar XP",
+    "howTitle": "Cómo ganar pétalos",
     "howOpen": "Abrir la aplicación cada día",
     "howCheckin": "Registro diario",
-    "howTick": "Marcar una ficha del plan (hasta {cap} XP al día por categoría)",
+    "howTick": "Marcar una ficha del plan (hasta {cap, plural, one {# pétalo} other {# pétalos}} al día por categoría)",
     "howFullCircle": "Bonus Círculo completo",
     "howJournal": "Escribir en tu diario",
     "howArticle": "Terminar un artículo",
     "howChallenge": "Completar un reto semanal",
-    "howReferral": "Una amiga se une ({joined} XP) y se suscribe ({subscribed} XP)",
-    "howFeelings": "Un registro da los mismos XP en un día difícil que en uno bueno.",
-    "referralNote": "Tus meses gratis por invitar funcionan exactamente igual que antes. Los XP se suman aparte.",
+    "howReferral": "Una amiga se une ({joined, plural, one {# pétalo} other {# pétalos}}) y se suscribe ({subscribed, plural, one {# pétalo} other {# pétalos}})",
+    "howFeelings": "Un registro da los mismos pétalos en un día difícil que en uno bueno.",
+    "referralNote": "Tus meses gratis por invitar funcionan exactamente igual que antes. Los pétalos se suman aparte.",
     "toast": {
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# pétalo} other {# pétalos}}",
       "levelUp": "¡Subes de nivel! Ahora eres nivel {level}",
       "badge": "Nueva insignia: {badge} ({tier})",
       "challenge": "Reto completado: {title}",
-      "milestone": "¡Racha de {days} días! XP extra",
+      "milestone": "¡Racha de {days} días! Pétalos extra",
       "restDay": "Un día de descanso mantuvo tu racha. ¡Bienvenida de nuevo!",
       "dismiss": "Cerrar",
       "points": {
@@ -1283,15 +1283,15 @@
       }
     },
     "hero": {
-      "xpChip": "+{xp} XP",
-      "toLevel": "{xp} XP para el nivel {level}",
+      "xpChip": "+{xp, plural, one {# pétalo} other {# pétalos}}",
+      "toLevel": "{xp, plural, one {# pétalo} other {# pétalos}} para el nivel {level}",
       "ringLabel": "Nivel {level}. {percent} % del camino al nivel {next}."
     },
     "firstDays": {
       "title": "Tus primeros días",
       "progress": "{done} de {total} hechos",
       "done": "hecho",
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# pétalo} other {# pétalos}}",
       "steps": {
         "intake": "Cuéntanos sobre ti",
         "checkin": "Registra cómo te sientes hoy",

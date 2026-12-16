@@ -1071,9 +1071,9 @@
       "radiant": "Rayonnante",
       "luminary": "Lumineuse"
     },
-    "xpToNext": "{xp} XP avant le niveau {level}",
-    "xpTotal": "{xp} XP",
-    "xpWeek": "{xp} XP cette semaine",
+    "xpToNext": "{xp, plural, one {# pétale} other {# pétales}} avant le niveau {level}",
+    "xpTotal": "{xp, plural, one {# pétale} other {# pétales}}",
+    "xpWeek": "{xp, plural, one {# pétale} other {# pétales}} cette semaine",
     "streakHeading": "Série quotidienne",
     "streakDays": "{count, plural, one {# jour} other {# jours}}",
     "streakNone": "Faites une chose aujourd'hui pour lancer votre série.",
@@ -1099,7 +1099,7 @@
     "challengesResets": "De nouveaux défis chaque lundi.",
     "challengeProgress": "{progress} / {target}",
     "challengeDone": "Fait",
-    "challengeReward": "+{xp} XP",
+    "challengeReward": "+{xp, plural, one {# pétale} other {# pétales}}",
     "challenges": {
       "checkin_3": {
         "title": "Suivi sur 3 jours",
@@ -1169,7 +1169,7 @@
     "lbEmpty": "Personne n'est encore au classement. Soyez la première !",
     "lbYou": "Vous",
     "lbJoinTitle": "Rejoindre le classement",
-    "lbJoinBody": "Désactivé tant que vous ne l'activez pas. Les autres ne voient que votre pseudo et vos XP, jamais votre nom, vos symptômes ni rien sur votre santé.",
+    "lbJoinBody": "Désactivé tant que vous ne l'activez pas. Les autres ne voient que votre pseudo et vos pétales, jamais votre nom, vos symptômes ni rien sur votre santé.",
     "lbNickname": "Pseudo",
     "lbPlaceholder": "ex. Rose Soleil",
     "lbNicknameHelp": "3 à 20 lettres, chiffres, espaces, - ou _",
@@ -1183,23 +1183,23 @@
       "nickname_required": "Choisissez d'abord un pseudo.",
       "generic": "Impossible d'enregistrer. Veuillez réessayer."
     },
-    "howTitle": "Comment gagner des XP",
+    "howTitle": "Comment gagner des pétales",
     "howOpen": "Ouvrir l'application chaque jour",
     "howCheckin": "Suivi quotidien",
-    "howTick": "Cocher une fiche du programme (jusqu'à {cap} XP par jour et par catégorie)",
+    "howTick": "Cocher une fiche du programme (jusqu'à {cap, plural, one {# pétale} other {# pétales}} par jour et par catégorie)",
     "howFullCircle": "Bonus Cercle complet",
     "howJournal": "Écrire dans votre journal",
     "howArticle": "Terminer un article",
     "howChallenge": "Réussir un défi de la semaine",
-    "howReferral": "Une amie s'inscrit ({joined} XP) et s'abonne ({subscribed} XP)",
-    "howFeelings": "Un suivi rapporte les mêmes XP un jour difficile qu’un bon jour.",
-    "referralNote": "Vos mois offerts grâce au parrainage fonctionnent exactement comme avant. Les XP s’y ajoutent.",
+    "howReferral": "Une amie s'inscrit ({joined, plural, one {# pétale} other {# pétales}}) et s'abonne ({subscribed, plural, one {# pétale} other {# pétales}})",
+    "howFeelings": "Un suivi rapporte autant de pétales un jour difficile qu’un bon jour.",
+    "referralNote": "Vos mois offerts grâce au parrainage fonctionnent exactement comme avant. Les pétales s’y ajoutent.",
     "toast": {
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# pétale} other {# pétales}}",
       "levelUp": "Niveau supérieur ! Vous êtes maintenant niveau {level}",
       "badge": "Nouveau badge : {badge} ({tier})",
       "challenge": "Défi réussi : {title}",
-      "milestone": "Série de {days} jours ! XP bonus",
+      "milestone": "Série de {days} jours ! Pétales bonus",
       "restDay": "Un jour de repos a préservé votre série. Bon retour !",
       "dismiss": "Fermer",
       "points": {
@@ -1283,15 +1283,15 @@
       }
     },
     "hero": {
-      "xpChip": "+{xp} XP",
-      "toLevel": "{xp} XP pour le niveau {level}",
+      "xpChip": "+{xp, plural, one {# pétale} other {# pétales}}",
+      "toLevel": "{xp, plural, one {# pétale} other {# pétales}} pour le niveau {level}",
       "ringLabel": "Niveau {level}. {percent} % du chemin vers le niveau {next}."
     },
     "firstDays": {
       "title": "Vos premiers jours",
       "progress": "{done} sur {total} faits",
       "done": "fait",
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# pétale} other {# pétales}}",
       "steps": {
         "intake": "Parlez-nous de vous",
         "checkin": "Notez comment vous vous sentez aujourd'hui",

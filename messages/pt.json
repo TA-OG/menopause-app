@@ -1071,9 +1071,9 @@
       "radiant": "Radiante",
       "luminary": "Luminária"
     },
-    "xpToNext": "{xp} XP para o nível {level}",
-    "xpTotal": "{xp} XP",
-    "xpWeek": "{xp} XP esta semana",
+    "xpToNext": "{xp, plural, one {# pétala} other {# pétalas}} para o nível {level}",
+    "xpTotal": "{xp, plural, one {# pétala} other {# pétalas}}",
+    "xpWeek": "{xp, plural, one {# pétala} other {# pétalas}} esta semana",
     "streakHeading": "Sequência diária",
     "streakDays": "{count, plural, one {# dia} other {# dias}}",
     "streakNone": "Faça uma coisa hoje para começar a sua sequência.",
@@ -1099,7 +1099,7 @@
     "challengesResets": "Novos desafios todas as segundas-feiras.",
     "challengeProgress": "{progress} / {target}",
     "challengeDone": "Feito",
-    "challengeReward": "+{xp} XP",
+    "challengeReward": "+{xp, plural, one {# pétala} other {# pétalas}}",
     "challenges": {
       "checkin_3": {
         "title": "Registo em 3 dias",
@@ -1169,7 +1169,7 @@
     "lbEmpty": "Ainda não há ninguém na classificação. Seja a primeira!",
     "lbYou": "Você",
     "lbJoinTitle": "Entrar na classificação",
-    "lbJoinBody": "Desligada até a ativar. Os outros veem apenas o seu apelido e os seus XP, nunca o seu nome, os seus sintomas nem nada sobre a sua saúde.",
+    "lbJoinBody": "Desligada até a ativar. Os outros veem apenas o seu apelido e as suas pétalas, nunca o seu nome, os seus sintomas nem nada sobre a sua saúde.",
     "lbNickname": "Apelido",
     "lbPlaceholder": "ex. Rosa Sol",
     "lbNicknameHelp": "3 a 20 letras, números, espaços, - ou _",
@@ -1183,23 +1183,23 @@
       "nickname_required": "Escolha primeiro um apelido.",
       "generic": "Não foi possível guardar. Tente novamente."
     },
-    "howTitle": "Como ganhar XP",
+    "howTitle": "Como ganhar pétalas",
     "howOpen": "Abrir a aplicação todos os dias",
     "howCheckin": "Registo diário",
-    "howTick": "Assinalar uma ficha do plano (até {cap} XP por dia e por categoria)",
+    "howTick": "Assinalar uma ficha do plano (até {cap, plural, one {# pétala} other {# pétalas}} por dia e por categoria)",
     "howFullCircle": "Bónus Círculo completo",
     "howJournal": "Escrever no seu diário",
     "howArticle": "Terminar um artigo",
     "howChallenge": "Concluir um desafio semanal",
-    "howReferral": "Uma amiga junta-se ({joined} XP) e subscreve ({subscribed} XP)",
-    "howFeelings": "Um registo dá os mesmos XP num dia difícil e num dia bom.",
-    "referralNote": "Os seus meses grátis por convites funcionam exatamente como antes. Os XP somam-se à parte.",
+    "howReferral": "Uma amiga junta-se ({joined, plural, one {# pétala} other {# pétalas}}) e subscreve ({subscribed, plural, one {# pétala} other {# pétalas}})",
+    "howFeelings": "Um registo dá as mesmas pétalas num dia difícil e num dia bom.",
+    "referralNote": "Os seus meses grátis por convites funcionam exatamente como antes. As pétalas somam-se à parte.",
     "toast": {
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# pétala} other {# pétalas}}",
       "levelUp": "Subiu de nível! Agora é nível {level}",
       "badge": "Nova medalha: {badge} ({tier})",
       "challenge": "Desafio concluído: {title}",
-      "milestone": "Sequência de {days} dias! XP extra",
+      "milestone": "Sequência de {days} dias! Pétalas extra",
       "restDay": "Um dia de descanso manteve a sua sequência. Bem-vinda de volta!",
       "dismiss": "Fechar",
       "points": {
@@ -1283,15 +1283,15 @@
       }
     },
     "hero": {
-      "xpChip": "+{xp} XP",
-      "toLevel": "{xp} XP para o nível {level}",
+      "xpChip": "+{xp, plural, one {# pétala} other {# pétalas}}",
+      "toLevel": "{xp, plural, one {# pétala} other {# pétalas}} para o nível {level}",
       "ringLabel": "Nível {level}. {percent} % do caminho para o nível {next}."
     },
     "firstDays": {
       "title": "Os seus primeiros dias",
       "progress": "{done} de {total} concluídos",
       "done": "concluído",
-      "xp": "+{xp} XP",
+      "xp": "+{xp, plural, one {# pétala} other {# pétalas}}",
       "steps": {
         "intake": "Conte-nos sobre si",
         "checkin": "Registe como se sente hoje",
