@@ -21,6 +21,11 @@ const IntlProvider = NextIntlClientProvider as unknown as ComponentType<
   Omit<ComponentProps<typeof NextIntlClientProvider>, 'children'>
 >
 const locales = { en, fr, es, de, pt }
+
+/** Emoji (astral surrogate pairs) and the Misc Symbols / Dingbats blocks. The
+ *  \p{Extended_Pictographic} flag is unavailable at this tsconfig target. */
+const hasEmoji = (html: string) => /[\uD83C-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27BF]/.test(html)
+
 const TODAY = '2026-12-10'
 
 function render(locale: string, messages: typeof en, node: ReturnType<typeof createElement>) {
@@ -43,8 +48,11 @@ describe('LevelUpCelebration', () => {
       expect(html).toContain('aria-labelledby="levelup-title"')
       expect(html).toContain('<button')
       expect(html).not.toContain('Gamification.')
-      // Confetti is decorative.
-      expect(html).toMatch(/aria-hidden="true"[^>]*class="pointer-events-none/)
+      // The flower is decorative; the words carry the meaning.
+      expect(html).toMatch(/<svg[^>]*aria-hidden="true"/)
+      // No emoji and no confetti: the flower is the celebration.
+      expect(hasEmoji(html)).toBe(false)
+      expect(html).not.toContain('am-confetti')
     })
   }
 
@@ -69,6 +77,7 @@ describe('ReturnPrompt', () => {
         const html = render(locale, messages as typeof en, createElement(ReturnPrompt, { progress }))
         expect(html).toContain('role="note"')
         expect(html).not.toContain('Gamification.')
+        expect(hasEmoji(html)).toBe(false)
       }
     })
   }

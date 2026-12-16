@@ -21,6 +21,11 @@ const IntlProvider = NextIntlClientProvider as unknown as ComponentType<
   Omit<ComponentProps<typeof NextIntlClientProvider>, 'children'>
 >
 const locales = { en, fr, es, de, pt }
+
+/** Emoji (astral surrogate pairs) and the Misc Symbols / Dingbats blocks. The
+ *  \p{Extended_Pictographic} flag is unavailable at this tsconfig target. */
+const hasEmoji = (html: string) => /[\uD83C-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27BF]/.test(html)
+
 const TODAY = '2026-12-10'
 
 function render(locale: string, messages: typeof en, node: ReturnType<typeof createElement>) {
@@ -43,6 +48,9 @@ describe('CheckInHero', () => {
       expect(html).toContain('am-ring-breathe') // invitation while today is still to do
       expect(html).not.toContain('Gamification.')
       expect(html).not.toContain('Dashboard.')
+      // Drawn, not stock emoji: the flower is the icon.
+      expect(hasEmoji(html)).toBe(false)
+      expect(html).toContain('<svg')
     })
   }
 
@@ -76,6 +84,7 @@ describe('FirstDaysStrip', () => {
       expect(html).toContain('href="/symptom-checkin"')
       expect(html).not.toContain('Gamification.')
       expect(html.toLowerCase()).not.toContain('supplement')
+      expect(hasEmoji(html)).toBe(false)
       expect(html).not.toContain('/my-plan?tab=supplements')
     })
   }
