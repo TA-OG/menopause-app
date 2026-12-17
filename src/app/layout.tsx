@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter, Fraunces } from 'next/font/google'
+import { Inter } from 'next/font/google'
 import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getMessages, getTranslations } from 'next-intl/server'
 import './globals.css'
@@ -10,15 +10,6 @@ import { localeExplicitlyChosen } from '@/lib/translate-guard'
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
-  display: 'swap',
-})
-
-// A warm, slightly soft serif for the few moments that should feel like a
-// person wrote them (greeting-level headings, the level-up). Everything else
-// stays Inter. All five app languages are Latin script, so 'latin' covers them.
-const fraunces = Fraunces({
-  subsets: ['latin'],
-  variable: '--font-display',
   display: 'swap',
 })
 
@@ -72,7 +63,7 @@ export default async function RootLayout({
   const noTranslate = localeExplicitlyChosen(cookies())
 
   return (
-    <html lang={locale} className={`${inter.variable} ${fraunces.variable}`} translate={noTranslate ? 'no' : undefined}>
+    <html lang={locale} className={inter.variable} translate={noTranslate ? 'no' : undefined}>
       <head>
         {noTranslate && <meta name="google" content="notranslate" />}
         <link rel="icon" href="/icons/icon-192x192.png" type="image/png" />

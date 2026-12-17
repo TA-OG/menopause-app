@@ -1,9 +1,9 @@
-'use client'
+"use client";
 
-import { useState } from 'react'
-import { useTranslations } from 'next-intl'
-import { localCalendarDate } from '@/lib/checkin-schema'
-import { announceReward } from '@/lib/reward-bus'
+import { useState } from "react";
+import { useTranslations } from "next-intl";
+import { localCalendarDate } from "@/lib/checkin-schema";
+import { announceReward } from "@/lib/reward-bus";
 
 /**
  * "I've finished this article". An honest button rather than scroll-tracking:
@@ -11,28 +11,38 @@ import { announceReward } from '@/lib/reward-bus'
  * press twice, because the server pays once per article for life.
  */
 export default function ArticleCompleteButton({ slug }: { slug: string }) {
-  const t = useTranslations('Gamification')
-  const [state, setState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle')
+  const t = useTranslations("Gamification");
+  const [state, setState] = useState<"idle" | "saving" | "saved" | "error">(
+    "idle",
+  );
 
   async function complete() {
-    setState('saving')
+    setState("saving");
     try {
-      const res = await fetch('/api/gamification/activity', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ type: 'article_complete', slug, localDate: localCalendarDate() }),
-      })
-      if (!res.ok) throw new Error(String(res.status))
-      const { data } = await res.json()
-      announceReward(data?.reward)
-      setState('saved')
+      const res = await fetch("/api/gamification/activity", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          type: "article_complete",
+          slug,
+          localDate: localCalendarDate(),
+        }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      const { data } = await res.json();
+      announceReward(data?.reward);
+      setState("saved");
     } catch {
-      setState('error')
+      setState("error");
     }
   }
 
-  if (state === 'saved') {
-    return <p className="text-sm font-medium text-emerald-800">✓ {t('article.saved')}</p>
+  if (state === "saved") {
+    return (
+      <p className="text-sm font-medium text-emerald-800">
+        ✓ {t("article.saved")}
+      </p>
+    );
   }
 
   return (
@@ -40,14 +50,16 @@ export default function ArticleCompleteButton({ slug }: { slug: string }) {
       <button
         type="button"
         onClick={complete}
-        disabled={state === 'saving'}
+        disabled={state === "saving"}
         className="min-h-11 rounded-xl border border-brand-300 bg-white px-4 text-sm font-semibold text-brand-900 hover:bg-brand-50 disabled:opacity-60"
       >
-        {t('article.markRead')}
+        {t("article.markRead")}
       </button>
-      {state === 'error' && (
-        <p role="alert" className="text-sm font-medium text-blush-700">{t('lbErrors.generic')}</p>
+      {state === "error" && (
+        <p role="alert" className="text-sm font-medium text-blush-700">
+          {t("lbErrors.generic")}
+        </p>
       )}
     </div>
-  )
+  );
 }
