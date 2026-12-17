@@ -141,7 +141,7 @@ describe('completeSignIn', () => {
       consent_terms: true,
       consent_data: true,
       consent_marketing: false,
-      consent_version: '2026-08-07',
+      consent_version: '2026-12-17',
     }
 
     it('records the consent an email sign-up carried in metadata', async () => {
@@ -154,7 +154,7 @@ describe('completeSignIn', () => {
 
     it('prefers the Google cookie evidence when it is supplied', async () => {
       await completeSignIn(fakeSupabase({ onboarding_complete: true }), consentAdmin, fakeUser(), {
-        consent: { terms: true, data: true, marketing: true, version: '2026-08-07', source: 'sign_up_google' },
+        consent: { terms: true, data: true, marketing: true, version: '2026-12-17', source: 'sign_up_google' },
       })
 
       const rows = (upsert.mock.calls[0] as unknown as [Array<{ source: string }>])[0]

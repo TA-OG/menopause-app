@@ -4,7 +4,7 @@ import type { LegalSet } from './index'
 
 const privacy = `# Política de Privacidade
 
-Última atualização: 7 de agosto de 2026 · Em vigor desde: 7 de agosto de 2026
+Última atualização: 17 de dezembro de 2026 · Em vigor desde: 17 de dezembro de 2026
 
 > **Em resumo**
 >
@@ -52,6 +52,14 @@ Os pagamentos são processados pela Stripe. Nunca vemos nem guardamos o número 
 
 Se usar o nosso programa de convites, recolhemos e guardamos o seu código de convite pessoal, a ligação entre si e quem se registar com ele e se esse convite deu direito a uma recompensa. Usamos estes dados apenas para creditar meses grátis nas contas certas e detetar abusos do programa (p. ex., contas duplicadas ou falsas). Não são partilhados com as amigas que convida, para além da confirmação de que houve um convite.
 
+### Pétalas, sequências e emblemas
+
+Se utilizar as funcionalidades de recompensa, registamos o que as faz ganhar: por exemplo, que fez um registo ou leu um artigo num determinado dia, que itens do seu plano assinalou, e as pétalas, emblemas, sequências e desafios semanais que daí resultam, bem como o aspeto do avatar que escolher. Este registo está associado à sua conta. Como é construído a partir dos seus registos diários e da atividade do seu plano, pode mostrar como utiliza a aplicação; por isso protegemo-lo com o mesmo cuidado que os seus dados de bem-estar. As pétalas são atribuídas por participar, nunca pelo que comunica, e não as utilizamos para avaliar a sua saúde.
+
+### A classificação (opcional)
+
+A classificação está desativada, a menos que a ative na sua página de progresso. Se o fizer, as outras utilizadoras que também aderiram podem ver o pseudónimo que escolheu e o seu total de pétalas, e nada mais: nem o seu nome, nem o seu endereço de e-mail, nem o seu avatar, nem os seus registos, nem qualquer informação de saúde. Escolha um pseudónimo que não a identifique. Pode sair a qualquer momento e é logo removida da classificação.
+
 ### Dados de utilização
 
 Recolhemos informação básica de utilização — páginas visitadas, funcionalidades usadas e registos de erros — para melhorar a app. Estes dados são anonimizados sempre que possível.
@@ -70,6 +78,8 @@ Tratamos os seus dados para as seguintes finalidades e com os seguintes fundamen
 | Personalizar o seu plano de bem-estar | Consentimento explícito (dados de saúde) |
 | Processar o pagamento da sua subscrição | Contrato |
 | Gerir o programa de convites (creditar meses grátis, prevenir abusos) | Contrato / Interesses legítimos |
+| Disponibilizar as funcionalidades de recompensa que utiliza (pétalas, sequências, emblemas, avatar) | Contrato |
+| Mostrar o seu pseudónimo e as suas pétalas na classificação (opcional) | Consentimento |
 | Enviar e-mails transacionais (links mágicos, recibos) | Contrato |
 | Enviar dicas de bem-estar e novidades (se tiver aceitado) | Consentimento |
 | Melhorar a app e corrigir erros | Interesses legítimos |
@@ -87,9 +97,11 @@ Não vendemos, alugamos nem trocamos os seus dados pessoais. Só os partilhamos 
 
 Podemos também divulgar os seus dados se a lei o exigir, ou para proteger a segurança e os direitos das nossas utilizadoras ou do público.
 
+Se aderir à classificação, as outras utilizadoras que também aderiram podem ver o seu pseudónimo e o seu total de pétalas, tal como descrito acima em «Que dados recolhemos». Não partilhamos mais nada sobre si com outras utilizadoras.
+
 ## 5. Durante quanto tempo guardamos os seus dados
 
-Guardamos os dados da sua conta e de bem-estar enquanto a sua conta estiver ativa. Se apagar a sua conta, apagaremos ou anonimizaremos os seus dados pessoais no prazo de **30 dias**, exceto quando formos obrigados a conservá-los por razões legais (p. ex., registos financeiros, que guardamos durante 7 anos de acordo com a legislação fiscal do Reino Unido).
+Guardamos os dados da sua conta e de bem-estar enquanto a sua conta estiver ativa. Se apagar a sua conta, apagaremos ou anonimizaremos os seus dados pessoais no prazo de **30 dias**, exceto quando formos obrigados a conservá-los por razões legais (p. ex., registos financeiros, que guardamos durante 7 anos de acordo com a legislação fiscal do Reino Unido). As suas pétalas, sequências, emblemas, avatar e dados da classificação são apagados juntamente com a sua conta.
 
 Os dados de utilização anonimizados e agregados (que não permitem identificá-la) podem ser guardados por tempo indeterminado para nos ajudar a melhorar o serviço.
 
@@ -146,7 +158,7 @@ E-mail: [privacy@auntymel.app](mailto:privacy@auntymel.app)
 
 const terms = `# Termos de Serviço e Política de Reembolso
 
-Última atualização: 7 de agosto de 2026 · Em vigor desde: 7 de agosto de 2026
+Última atualização: 17 de dezembro de 2026 · Em vigor desde: 17 de dezembro de 2026
 
 > ### 💛 A nossa promessa de reembolso
 >
@@ -220,6 +232,12 @@ Por favor, não:
 - Use a plataforma para prestar ou revender aconselhamento de bem-estar a terceiros
 - Publique conteúdo prejudicial, abusivo ou ilegal
 - Crie várias contas ou contas falsas para obter recompensas por convite
+- Utilize ferramentas automáticas ou outros truques para obter pétalas, emblemas ou lugares na classificação
+- Escolha um pseudónimo de classificação que se faça passar por outra pessoa, identifique outra pessoa ou seja ofensivo
+
+### Pétalas, níveis e emblemas
+
+As pétalas, sequências, níveis, emblemas e desafios existem para tornar a utilização do Aunty Mel mais agradável. Não têm valor monetário, não podem ser trocados nem transferidos, e não são uma medida da sua saúde nem aconselhamento médico. Ganham-se ao participar, não por um resultado em particular. Podemos alterá-los, repô-los ou retirá-los, e remover pétalas, emblemas ou lugares na classificação obtidos através de uso indevido. Podemos também remover um pseudónimo que viole estes termos e pedir-lhe que escolha outro.
 
 ## 7. Os nossos conteúdos
 

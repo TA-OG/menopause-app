@@ -17,7 +17,7 @@ const evidence = (o: Partial<ConsentEvidence> = {}): ConsentEvidence => ({
   terms: true,
   data: true,
   marketing: false,
-  version: '2026-08-07',
+  version: '2026-12-17',
   source: 'sign_up_google',
   ...o,
 })
@@ -55,7 +55,7 @@ describe('parseConsentCookie', () => {
   })
 
   it('only counts literal true as consent', () => {
-    const raw = encodeURIComponent(JSON.stringify({ terms: 'true', data: 1, marketing: true, version: '2026-08-07' }))
+    const raw = encodeURIComponent(JSON.stringify({ terms: 'true', data: 1, marketing: true, version: '2026-12-17' }))
     expect(parseConsentCookie(raw)).toMatchObject({ terms: false, data: false, marketing: true })
   })
 })
@@ -66,7 +66,7 @@ describe('consentFromMetadata', () => {
   it('reads the flags an email sign-up carried', () => {
     expect(
       consentFromMetadata(
-        user({ consent_terms: true, consent_data: true, consent_marketing: true, consent_version: '2026-08-07' }),
+        user({ consent_terms: true, consent_data: true, consent_marketing: true, consent_version: '2026-12-17' }),
       ),
     ).toEqual(evidence({ marketing: true, source: 'sign_up_email' }))
   })
@@ -85,7 +85,7 @@ describe('consentRows', () => {
       ['health_data_processing', true],
       ['marketing_email', false],
     ])
-    expect(rows.every((r) => r.user_id === 'u1' && r.document_version === '2026-08-07' && r.source === 'sign_up_google')).toBe(true)
+    expect(rows.every((r) => r.user_id === 'u1' && r.document_version === '2026-12-17' && r.source === 'sign_up_google')).toBe(true)
   })
 
   it('writes nothing unless both required consents are ticked', () => {

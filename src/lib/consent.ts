@@ -22,7 +22,7 @@ import type { SupabaseClient, User } from '@supabase/supabase-js'
  * (src/content/legal/en.ts). Bump together with the documents; consent.test.ts
  * fails if they drift apart.
  */
-export const LEGAL_VERSION = '2026-08-07'
+export const LEGAL_VERSION = '2026-12-17'
 
 export const CONSENT_COOKIE = 'signup_consent'
 export const CONSENT_COOKIE_MAX_AGE_SECONDS = 10 * 60
