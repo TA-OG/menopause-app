@@ -17,6 +17,12 @@ import { useSearchParams } from 'next/navigation'
 import { useTranslations } from 'next-intl'
 import { createClient } from '@/lib/supabase/client'
 import Logo from '@/components/ui/Logo'
+import {
+  CONSENT_COOKIE,
+  CONSENT_COOKIE_MAX_AGE_SECONDS,
+  LEGAL_VERSION,
+  serializeConsentCookie,
+} from '@/lib/consent'
 
 // ─── Google logo SVG paths (brand-compliant colours) ─────────────────────────
 
@@ -71,6 +77,16 @@ function SignUpForm() {
     setGoogleLoading(true)
     setError('')
 
+    // The OAuth round trip carries no custom data, so leave the ticks in a
+    // short-lived cookie for /auth/callback to record once she is signed in.
+    document.cookie =
+      `${CONSENT_COOKIE}=${serializeConsentCookie({
+        terms: consentTerms,
+        data: consentData,
+        marketing: consentMarketing,
+      })}; path=/; max-age=${CONSENT_COOKIE_MAX_AGE_SECONDS}; SameSite=Lax` +
+      (window.location.protocol === 'https:' ? '; Secure' : '')
+
     const supabase = createClient()
     const redirectTo = new URL('/auth/callback', window.location.origin)
     if (refCode) redirectTo.searchParams.set('ref', refCode)
@@ -114,6 +130,7 @@ function SignUpForm() {
           consent_data: consentData,
           consent_marketing: consentMarketing,
           consent_terms: consentTerms,
+          consent_version: LEGAL_VERSION,
           ...(refCode ? { referral_code: refCode } : {}),
         },
         emailRedirectTo: `${window.location.origin}/auth/callback`,

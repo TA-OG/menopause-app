@@ -4,7 +4,7 @@ import type { LegalSet } from './index'
 
 const privacy = `# Datenschutzerklärung
 
-Zuletzt aktualisiert: 7. August 2026 · Gültig ab: 7. August 2026
+Zuletzt aktualisiert: 17. Dezember 2026 · Gültig ab: 17. Dezember 2026
 
 > **Kurz gesagt**
 >
@@ -52,6 +52,14 @@ Zahlungen werden über Stripe abgewickelt. Wir sehen oder speichern nie deine vo
 
 Wenn du unser Einladungsprogramm nutzt, erheben und speichern wir deinen persönlichen Einladungscode, die Verbindung zwischen dir und Personen, die sich damit registrieren, und ob diese Einladung einen Anspruch auf eine Prämie begründet hat. Wir nutzen diese Daten ausschließlich, um Gratismonate den richtigen Konten gutzuschreiben und Missbrauch des Programms zu erkennen (z. B. doppelte oder gefälschte Konten). Sie werden mit den eingeladenen Freundinnen nicht geteilt — außer der Bestätigung, dass eine Einladung erfolgt ist.
 
+### Blütenblätter, Serien und Abzeichen
+
+Wenn du die Belohnungsfunktionen nutzt, erfassen wir, was sie auslöst: zum Beispiel, dass du an einem bestimmten Tag einen Check-in gemacht oder einen Artikel gelesen hast, welche Punkte deines Plans du abgehakt hast sowie die daraus entstehenden Blütenblätter, Abzeichen, Serien und Wochenchallenges und das Aussehen des Avatars, den du wählst. Diese Aufzeichnung ist mit deinem Konto verknüpft. Weil sie aus deinen Check-ins und der Aktivität in deinem Plan entsteht, kann sie zeigen, wie du die App nutzt; wir schützen sie deshalb mit derselben Sorgfalt wie deine Wellness-Daten. Blütenblätter gibt es fürs Mitmachen, nie für das, was du angibst, und wir nutzen sie nicht, um deine Gesundheit zu beurteilen.
+
+### Die Bestenliste (optional)
+
+Die Bestenliste ist ausgeschaltet, solange du sie nicht auf deiner Fortschrittsseite einschaltest. Wenn du das tust, können andere Nutzerinnen, die ebenfalls teilnehmen, deinen gewählten Spitznamen und deine Gesamtzahl an Blütenblättern sehen, und sonst nichts: weder deinen Namen, deine E-Mail-Adresse, deinen Avatar, deine Check-ins noch irgendwelche Gesundheitsinformationen. Bitte wähle einen Spitznamen, der dich nicht identifiziert. Du kannst jederzeit aussteigen und wirst sofort aus der Bestenliste entfernt.
+
 ### Nutzungsdaten
 
 Wir erheben grundlegende Nutzungsdaten — besuchte Seiten, genutzte Funktionen und Fehlerprotokolle — um die App zu verbessern. Diese Daten werden nach Möglichkeit anonymisiert.
@@ -70,6 +78,8 @@ Wir verarbeiten deine Daten zu folgenden Zwecken und auf folgenden Rechtsgrundla
 | Personalisierung deines Wellness-Plans | Ausdrückliche Einwilligung (Gesundheitsdaten) |
 | Abwicklung deiner Abo-Zahlung | Vertrag |
 | Betrieb des Einladungsprogramms (Gutschrift von Gratismonaten, Missbrauchsschutz) | Vertrag / Berechtigte Interessen |
+| Bereitstellung der Belohnungsfunktionen, die du nutzt (Blütenblätter, Serien, Abzeichen, Avatar) | Vertrag |
+| Anzeige deines Spitznamens und deiner Blütenblätter in der Bestenliste (optional) | Einwilligung |
 | Versand von Transaktions-E-Mails (Anmeldelinks, Belege) | Vertrag |
 | Versand von Wellness-Tipps und Neuigkeiten (wenn du zugestimmt hast) | Einwilligung |
 | Verbesserung der App und Fehlerbehebung | Berechtigte Interessen |
@@ -87,9 +97,11 @@ Wir verkaufen, vermieten oder tauschen deine personenbezogenen Daten nicht. Wir 
 
 Wir können deine Daten außerdem offenlegen, wenn das Gesetz es verlangt oder um die Sicherheit und Rechte unserer Nutzerinnen oder der Öffentlichkeit zu schützen.
 
+Wenn du an der Bestenliste teilnimmst, können andere Nutzerinnen, die ebenfalls teilnehmen, deinen Spitznamen und deine Gesamtzahl an Blütenblättern sehen, wie oben unter „Welche Daten wir erheben“ beschrieben. Darüber hinaus geben wir nichts über dich an andere Nutzerinnen weiter.
+
 ## 5. Wie lange wir deine Daten speichern
 
-Wir speichern deine Konto- und Wellness-Daten, solange dein Konto aktiv ist. Wenn du dein Konto löschst, löschen oder anonymisieren wir deine personenbezogenen Daten innerhalb von **30 Tagen**, es sei denn, wir müssen sie aus rechtlichen Gründen aufbewahren (z. B. Finanzunterlagen, die wir gemäß britischem Steuerrecht 7 Jahre aufbewahren).
+Wir speichern deine Konto- und Wellness-Daten, solange dein Konto aktiv ist. Wenn du dein Konto löschst, löschen oder anonymisieren wir deine personenbezogenen Daten innerhalb von **30 Tagen**, es sei denn, wir müssen sie aus rechtlichen Gründen aufbewahren (z. B. Finanzunterlagen, die wir gemäß britischem Steuerrecht 7 Jahre aufbewahren). Deine Blütenblätter, Serien, Abzeichen, dein Avatar und deine Bestenlisten-Angaben werden zusammen mit deinem Konto gelöscht.
 
 Anonymisierte, zusammengefasste Nutzungsdaten (die keine Rückschlüsse auf dich zulassen) können unbegrenzt aufbewahrt werden, damit wir den Dienst verbessern können.
 
@@ -146,7 +158,7 @@ E-Mail: [privacy@auntymel.app](mailto:privacy@auntymel.app)
 
 const terms = `# Nutzungsbedingungen und Erstattungsrichtlinie
 
-Zuletzt aktualisiert: 7. August 2026 · Gültig ab: 7. August 2026
+Zuletzt aktualisiert: 17. Dezember 2026 · Gültig ab: 17. Dezember 2026
 
 > ### 💛 Unser Erstattungsversprechen
 >
@@ -220,6 +232,12 @@ Bitte nicht:
 - Die Plattform nutzen, um Dritten Wellness-Beratung anzubieten oder weiterzuverkaufen
 - Inhalte veröffentlichen, die schädlich, beleidigend oder rechtswidrig sind
 - Mehrere oder gefälschte Konten anlegen, um Einladungsprämien zu erhalten
+- Automatisierte Werkzeuge oder andere Tricks nutzen, um Blütenblätter, Abzeichen oder Bestenlisten-Plätze zu erhalten
+- Einen Bestenlisten-Spitznamen wählen, der jemand anderen nachahmt, eine andere Person identifiziert oder beleidigend ist
+
+### Blütenblätter, Level und Abzeichen
+
+Blütenblätter, Serien, Level, Abzeichen und Challenges sollen die Nutzung von Aunty Mel angenehmer machen. Sie haben keinen Geldwert, können nicht eingetauscht oder übertragen werden und sind weder ein Maß für deine Gesundheit noch eine medizinische Beratung. Man erhält sie fürs Mitmachen, nicht für ein bestimmtes Ergebnis. Wir können sie ändern, zurücksetzen oder einstellen und Blütenblätter, Abzeichen oder Bestenlisten-Plätze entfernen, die durch Missbrauch entstanden sind. Wir können außerdem einen Spitznamen entfernen, der gegen diese Bedingungen verstößt, und dich bitten, einen anderen zu wählen.
 
 ## 7. Unsere Inhalte
 

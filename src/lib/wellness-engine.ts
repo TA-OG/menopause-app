@@ -819,7 +819,7 @@ export function buildPlan(
 // ─── Focus selection — the small, cross-category set that leads her plan ─────
 
 /** The four category arrays of a built plan. */
-type PlanCategories = Pick<
+export type PlanCategories = Pick<
   WellnessPlan,
   | 'diet_adjustments'
   | 'lifestyle_adjustments'
