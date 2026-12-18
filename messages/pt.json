@@ -6,7 +6,8 @@
     "myPlan": "O meu plano",
     "checkIn": "Registo",
     "journal": "Diário",
-    "learn": "Aprender"
+    "learn": "Aprender",
+    "progress": "Progresso"
   },
   "LanguageSwitcher": {
     "label": "Idioma"
@@ -35,7 +36,7 @@
     "subtitle": "O seu plano de bem-estar personalizado está à sua espera.",
     "referralBanner": "Foi convidada — ambas recebem um mês grátis",
     "beforeYouContinue": "Antes de continuar",
-    "agreeToTerms": "Concordo com os {terms} e a {privacy}.",
+    "agreeToTerms": "Concordo com os <terms>Termos de Serviço</terms> e a <privacy>Política de Privacidade</privacy>.",
     "termsOfService": "Termos de Serviço",
     "privacyPolicy": "Política de Privacidade",
     "dataConsent": "Consinto que os meus dados de bem-estar sejam processados para personalizar a minha experiência.",
@@ -54,6 +55,13 @@
     "tryAgain": "Tentar novamente",
     "consentRequired": "Aceite os termos obrigatórios antes de continuar.",
     "loading": "A carregar..."
+  },
+  "ConsentBanner": {
+    "title": "Os nossos termos foram atualizados",
+    "body": "Atualizámos os nossos Termos de Serviço e a nossa Política de Privacidade. Leia e aceite para continuar a usar a Aunty Mel.",
+    "accept": "Concordo",
+    "saving": "A guardar...",
+    "failed": "Não foi possível guardar o seu acordo. Tente novamente."
   },
   "Dashboard": {
     "logSymptoms": "Registe os sintomas de hoje",
@@ -1077,5 +1085,226 @@
   },
   "Push": {
     "checkinBody": "Como se sente hoje? Tire um minuto para fazer o seu registo."
+  },
+  "Gamification": {
+    "title": "O seu progresso",
+    "level": "Nível {level}",
+    "titles": {
+      "sprout": "Rebento",
+      "bloom": "Flor",
+      "radiant": "Radiante",
+      "luminary": "Luminária"
+    },
+    "xpToNext": "{xp} XP para o nível {level}",
+    "xpTotal": "{xp} XP",
+    "xpWeek": "{xp} XP esta semana",
+    "streakHeading": "Sequência diária",
+    "streakDays": "{count, plural, one {# dia} other {# dias}}",
+    "streakNone": "Faça uma coisa hoje para começar a sua sequência.",
+    "streakSafe": "Feito por hoje. A sua sequência está segura.",
+    "streakAtRisk": "Faça uma coisa hoje para manter a sua sequência.",
+    "streakBest": "Melhor: {count, plural, one {# dia} other {# dias}}",
+    "restDays": "{count, plural, one {# dia de descanso} other {# dias de descanso}} guardados",
+    "restDaysHelp": "Um dia de descanso cobre automaticamente um dia em falta, por isso um dia mau nunca termina a sua sequência. Ganha um aos 7, 30 e 100 dias.",
+    "trackerTitle": "Plano de hoje",
+    "trackerSubtitle": "Assinale o que fez hoje. Aqui só aparecem fichas do seu próprio plano.",
+    "trackerEmpty": "O seu plano aparecerá aqui quando estiver pronto.",
+    "trackerDone": "{done} de {total} feitas hoje",
+    "trackerError": "Não foi possível guardar. Tente novamente.",
+    "tickAria": "Marcar como feito: {title}",
+    "categories": {
+      "diet": "Alimentação",
+      "lifestyle": "Estilo de vida",
+      "mindset": "Mentalidade"
+    },
+    "supplementNote": "Os suplementos nunca dão pontos. Fale com o seu médico antes de tomar qualquer um.",
+    "fullCircleHint": "Assinale uma ficha de cada categoria para o bónus Círculo completo.",
+    "challengesTitle": "Desafios da semana",
+    "challengesResets": "Novos desafios todas as segundas-feiras.",
+    "challengeProgress": "{progress} / {target}",
+    "challengeDone": "Feito",
+    "challengeReward": "+{xp} XP",
+    "challenges": {
+      "checkin_3": {
+        "title": "Registo em 3 dias",
+        "description": "Registe como se sente em 3 dias diferentes esta semana."
+      },
+      "checkin_5": {
+        "title": "Registo em 5 dias",
+        "description": "Registe como se sente em 5 dias diferentes esta semana."
+      },
+      "diet_10": {
+        "title": "10 conquistas de alimentação",
+        "description": "Assinale 10 fichas de alimentação do seu plano esta semana."
+      },
+      "diet_days_5": {
+        "title": "Comer conforme o plano, 5 dias",
+        "description": "Assinale pelo menos uma ficha de alimentação em 5 dias diferentes."
+      },
+      "lifestyle_8": {
+        "title": "8 conquistas de estilo de vida",
+        "description": "Assinale 8 fichas de estilo de vida do seu plano esta semana."
+      },
+      "mindset_6": {
+        "title": "6 conquistas de mentalidade",
+        "description": "Assinale 6 fichas de mentalidade do seu plano esta semana."
+      },
+      "full_circle_3": {
+        "title": "Círculo completo, 3 vezes",
+        "description": "Assinale uma ficha de alimentação, uma de estilo de vida e uma de mentalidade no mesmo dia, três vezes."
+      },
+      "read_1": {
+        "title": "Aprenda algo novo",
+        "description": "Termine um artigo de Aprender esta semana."
+      },
+      "journal_3": {
+        "title": "Diário em 3 dias",
+        "description": "Escreva no seu diário em 3 dias diferentes."
+      },
+      "open_5": {
+        "title": "Apareça 5 dias",
+        "description": "Abra a Aunty Mel em 5 dias diferentes."
+      }
+    },
+    "badgesTitle": "Medalhas",
+    "badgeNames": {
+      "streak": "Sequência",
+      "checkins": "Registos",
+      "diet": "Alimentação",
+      "lifestyle": "Estilo de vida",
+      "mindset": "Mentalidade",
+      "full_circle": "Círculo completo",
+      "learner": "Curiosa",
+      "challenger": "Desafiadora",
+      "ambassador": "Embaixadora"
+    },
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Prata",
+      "gold": "Ouro",
+      "platinum": "Platina"
+    },
+    "badgeNext": "{count} / {needed} para {tier}",
+    "badgeMax": "Nível máximo alcançado",
+    "badgeLocked": "Ainda não conquistada",
+    "leaderboardTitle": "Classificação",
+    "scopeWeek": "Esta semana",
+    "scopeAll": "Geral",
+    "lbEmpty": "Ainda não há ninguém na classificação. Seja a primeira!",
+    "lbYou": "Você",
+    "lbJoinTitle": "Entrar na classificação",
+    "lbJoinBody": "Desligada até a ativar. Os outros veem apenas o seu apelido e os seus XP, nunca o seu nome, os seus sintomas nem nada sobre a sua saúde.",
+    "lbNickname": "Apelido",
+    "lbPlaceholder": "ex. Rosa Sol",
+    "lbNicknameHelp": "3 a 20 letras, números, espaços, - ou _",
+    "lbJoin": "Entrar",
+    "lbLeave": "Sair da classificação",
+    "lbOn": "Está na classificação como {nickname}.",
+    "lbErrors": {
+      "format": "Use 3 a 20 letras, números, espaços, - ou _.",
+      "reserved": "Esse apelido não está disponível. Escolha outro.",
+      "taken": "Alguém já tem esse apelido.",
+      "nickname_required": "Escolha primeiro um apelido.",
+      "generic": "Não foi possível guardar. Tente novamente."
+    },
+    "howTitle": "Como ganhar XP",
+    "howOpen": "Abrir a aplicação todos os dias",
+    "howCheckin": "Registo diário",
+    "howTick": "Assinalar uma ficha do plano (até {cap} XP por dia e por categoria)",
+    "howFullCircle": "Bónus Círculo completo",
+    "howJournal": "Escrever no seu diário",
+    "howArticle": "Terminar um artigo",
+    "howChallenge": "Concluir um desafio semanal",
+    "howReferral": "Uma amiga junta-se ({joined} XP) e subscreve ({subscribed} XP)",
+    "howFeelings": "Um registo dá os mesmos XP num dia difícil e num dia bom.",
+    "referralNote": "Os seus meses grátis por convites funcionam exatamente como antes. Os XP somam-se à parte.",
+    "toast": {
+      "xp": "+{xp} XP",
+      "levelUp": "Subiu de nível! Agora é nível {level}",
+      "badge": "Nova medalha: {badge} ({tier})",
+      "challenge": "Desafio concluído: {title}",
+      "milestone": "Sequência de {days} dias! XP extra",
+      "restDay": "Um dia de descanso manteve a sua sequência. Bem-vinda de volta!",
+      "dismiss": "Fechar",
+      "points": {
+        "diet": "+{xp} Nutras",
+        "lifestyle": "+{xp} pontos de vitalidade",
+        "mindset": "+{xp} pontos de aura"
+      }
+    },
+    "article": {
+      "markRead": "Terminei este artigo",
+      "saved": "Guardado. Obrigada por ler."
+    },
+    "dash": {
+      "title": "O seu progresso",
+      "cta": "Ver medalhas e desafios"
+    },
+    "pointsHeading": "Os seus pontos",
+    "points": {
+      "diet": "Nutras",
+      "lifestyle": "Pontos de vitalidade",
+      "mindset": "Pontos de aura"
+    },
+    "pointsCount": {
+      "diet": "{count} Nutras",
+      "lifestyle": "{count} pontos de vitalidade",
+      "mindset": "{count} pontos de aura"
+    },
+    "avatar": {
+      "alt": "O seu avatar, nível {level}, {stars} estrelas reunidas",
+      "customise": "Vista o seu avatar",
+      "save": "Guardar o meu avatar",
+      "growHelp": "O seu avatar brilha e cintila mais à medida que sobe de nível, e a sua tiara ou cinto reúne uma estrela por cada medalha que conquistar.",
+      "starsLine": "{stars, plural, one {# estrela reunida} other {# estrelas reunidas}}",
+      "groups": {
+        "skin": "Tom de pele",
+        "hairStyle": "Penteado",
+        "hairColor": "Cor do cabelo",
+        "outfit": "Cor da roupa",
+        "accessory": "Acessório"
+      },
+      "options": {
+        "skin": {
+          "tone1": "Tom 1",
+          "tone2": "Tom 2",
+          "tone3": "Tom 3",
+          "tone4": "Tom 4",
+          "tone5": "Tom 5",
+          "tone6": "Tom 6",
+          "tone7": "Tom 7",
+          "tone8": "Tom 8"
+        },
+        "hairStyle": {
+          "short": "Curto",
+          "bob": "Chanel",
+          "long": "Comprido",
+          "curly": "Encaracolado",
+          "bun": "Carrapito",
+          "wrap": "Lenço"
+        },
+        "hairColor": {
+          "black": "Preto",
+          "brown": "Castanho",
+          "auburn": "Ruivo escuro",
+          "blonde": "Loiro",
+          "grey": "Grisalho",
+          "silver": "Prateado",
+          "plum": "Ameixa"
+        },
+        "outfit": {
+          "pink": "Rosa vivo",
+          "coral": "Coral",
+          "peach": "Pêssego",
+          "sun": "Sol",
+          "orchid": "Orquídea",
+          "plum": "Ameixa"
+        },
+        "accessory": {
+          "tiara": "Tiara",
+          "belt": "Cinto"
+        }
+      }
+    }
   }
 }

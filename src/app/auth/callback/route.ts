@@ -5,6 +5,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { completeSignIn } from '@/lib/post-sign-in'
 import { AUTH_NEXT_COOKIE, safeNext } from '@/lib/safe-redirect'
+import { CONSENT_COOKIE, parseConsentCookie } from '@/lib/consent'
 
 /**
  * /auth/callback — where every completed sign-in lands.
@@ -103,6 +104,8 @@ function readNextCookie(): string | null {
 
 function clearNext(response: NextResponse): NextResponse {
   response.cookies.delete(AUTH_NEXT_COOKIE)
+  // Single use, like the destination cookie: it records one sign-up attempt.
+  response.cookies.delete(CONSENT_COOKIE)
   return response
 }
 
@@ -121,6 +124,7 @@ async function redirectAfterSignIn(
   const destination = await completeSignIn(supabase, createAdminClient(), user, {
     next,
     refCode,
+    consent: parseConsentCookie(cookies().get(CONSENT_COOKIE)?.value),
   })
 
   return NextResponse.redirect(`${origin}${destination}`)

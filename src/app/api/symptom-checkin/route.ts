@@ -4,6 +4,9 @@ import { sanitizeError } from '@/lib/sanitize-error'
 import { rateLimit } from '@/lib/rate-limit'
 import { withMonitoring, recordEvent } from '@/lib/monitoring'
 import { CheckinSchema } from '@/lib/checkin-schema'
+import { createAdminClient } from '@/lib/supabase/admin'
+import { isPlausibleLocalDate } from '@/lib/gamification'
+import { safeRecordActivity } from '@/lib/gamification-server'
 
 export const dynamic = 'force-dynamic'
 
@@ -59,7 +62,18 @@ async function postHandler(request: NextRequest) {
 
     if (error) throw error
 
-    return NextResponse.json({ data }, { status: 201 })
+    // Reward the logging, never the content: the same XP for a terrible day as
+    // a good one. Best-effort — a saved check-in must succeed even if this
+    // cannot. A date outside UTC-today ±1 (an old edit) earns nothing, so
+    // history cannot be back-filled for XP or a streak.
+    const reward = isPlausibleLocalDate(data.checkin_date)
+      ? await safeRecordActivity(
+          createAdminClient(), user.id, { kind: 'checkin' }, data.checkin_date,
+          '/api/symptom-checkin'
+        )
+      : null
+
+    return NextResponse.json({ data, reward }, { status: 201 })
   } catch (err) {
     await recordEvent({
       type: 'error', route: '/api/symptom-checkin', method: 'POST', status: 500,
