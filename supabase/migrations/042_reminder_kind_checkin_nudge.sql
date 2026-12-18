@@ -1,6 +1,8 @@
 -- ============================================================
--- 039_reminder_kind_checkin_nudge.sql
+-- 042_reminder_kind_checkin_nudge.sql
 -- Adds 'checkin_nudge' to reminder_kind.
+-- (Applied to production by hand under its earlier number, 039, before it
+-- was renumbered to avoid a clash. IF NOT EXISTS makes a re-run a no-op.)
 --
 -- The notifications cron now sends a once-a-day "how are you feeling
 -- today?" prompt that links to /symptom-checkin, alongside the existing
@@ -10,7 +12,7 @@
 --
 -- Kept on its own: a value added with ALTER TYPE ... ADD VALUE cannot be
 -- referenced in the same transaction, so the unique index that uses it is
--- in 040.
+-- in 043.
 -- ============================================================
 
 ALTER TYPE reminder_kind ADD VALUE IF NOT EXISTS 'checkin_nudge';

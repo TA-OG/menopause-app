@@ -28,7 +28,7 @@ import webpush from 'web-push'
  * to share.
  *
  * Idempotency: a partial unique index on notification_log (user_id, kind,
- * local_date) for checkin_nudge (migration 040). Each tick claims the user's
+ * local_date) for checkin_nudge (migration 043). Each tick claims the user's
  * local day by inserting that row *before* sending; a concurrent or retried
  * tick that reaches the same point hits a unique-violation and backs off
  * instead of sending a duplicate. A cheaper read-based check skips the
@@ -184,7 +184,7 @@ async function sendCheckinNudge(
   if (!subscriptions || subscriptions.length === 0) return NOT_SENT
 
   // Claim this user's local day before sending, not after. The partial unique
-  // index on (user_id, kind, local_date) — migration 040 — is what actually
+  // index on (user_id, kind, local_date) — migration 043 — is what actually
   // makes a double-send impossible: if a concurrent or retried tick reached
   // this same point, its insert hits a 23505 unique-violation and it backs
   // off instead of sending a duplicate.

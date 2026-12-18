@@ -1,6 +1,8 @@
 -- ============================================================
--- 040_notification_log_unique_daily_checkin.sql
+-- 043_notification_log_unique_daily_checkin.sql
 -- Once-per-local-day guarantee for checkin_nudge.
+-- (Applied to production by hand under its earlier number, 040, before it
+-- was renumbered to avoid a clash. IF NOT EXISTS makes a re-run a no-op.)
 --
 -- Same mechanism as 030 for plan_drip: the cron inserts the notification_log
 -- row to claim the user's local day *before* sending, and a 23505 on that

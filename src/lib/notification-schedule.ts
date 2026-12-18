@@ -55,7 +55,7 @@ export function localHourAndDate(timezone: string | null | undefined): LocalMome
  * logged a check-in for their local date. A null hour means none has been
  * set (the subscribe route defaults it to 9), so it's never due. The
  * once-per-day claim in notification_log is enforced separately by the
- * database (migration 040).
+ * database (migration 043).
  */
 export function isCheckinNudgeDue(
   local: LocalMoment | null,

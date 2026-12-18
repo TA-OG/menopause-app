@@ -1,5 +1,5 @@
 -- ============================================================
--- 042_schedule_checkin_reminders.sql
+-- 044_schedule_checkin_reminders.sql
 -- Schedules the daily check-in reminder.
 --
 -- GET /api/cron/notifications sends each opted-in user one "How are you
@@ -12,7 +12,7 @@
 -- day is claimed (deploy in progress, cold start timeout) is retried by the
 -- next tick within the same hour. Double-sends are impossible either way —
 -- the route claims each user's local day in notification_log before sending,
--- guarded by a unique index (migration 040).
+-- guarded by a unique index (migration 043).
 --
 -- Secrets are NOT in this file. Before this job can work, store two values
 -- in Supabase Vault (SQL editor, once per project):
