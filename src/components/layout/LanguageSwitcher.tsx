@@ -35,7 +35,8 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: Loc
       value={currentLocale}
       onChange={handleChange}
       disabled={saving || refreshing}
-      className="text-xs text-gray-500 font-medium bg-transparent border-none focus:outline-none disabled:opacity-50"
+      data-compact
+      className="min-h-11 text-xs text-gray-500 font-medium bg-transparent border-none disabled:opacity-50"
     >
       {SUPPORTED_LOCALES.map((locale) => (
         <option key={locale} value={locale}>

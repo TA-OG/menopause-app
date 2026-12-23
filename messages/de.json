@@ -179,6 +179,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Wähle mindestens eine Antwort, um fortzufahren",
       "back": "← Zurück",
       "continue": "Weiter",
       "skip": "Frage überspringen"
