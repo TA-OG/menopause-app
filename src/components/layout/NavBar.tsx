@@ -15,6 +15,7 @@ export default async function NavBar() {
     { href: '/symptom-checkin', label: t('checkIn'), icon: '📊' },
     { href: '/journal', label: t('journal'), icon: '📓' },
     { href: '/learn', label: t('learn'), icon: '📚' },
+    { href: '/progress', label: t('progress'), icon: '🏆' },
   ]
 
   return (
@@ -50,7 +51,7 @@ export default async function NavBar() {
             <Link
               key={item.href}
               href={item.href}
-              className="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl hover:bg-brand-50 transition-colors"
+              className="flex min-w-0 flex-col items-center gap-0.5 px-2 py-1 rounded-xl hover:bg-brand-50 transition-colors"
             >
               <span className="text-xl">{item.icon}</span>
               <span className="text-xs text-gray-500 font-medium">{item.label}</span>

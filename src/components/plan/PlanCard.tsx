@@ -1,9 +1,10 @@
 'use client'
 
-import { useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { useLocale, useMessages, useTranslations } from 'next-intl'
 import { onboardingMessages, messageKey, text } from '@/lib/onboarding-i18n'
 import { localizedPersonalNote } from '@/lib/plan-i18n'
+import { recAnchor } from '@/lib/plan-anchor'
 import { planCardContent, type SafetyLine } from '@/lib/plan-card-content'
 import type { WellnessRecommendation } from '@/types/database'
 
@@ -44,9 +45,32 @@ const PRIORITY_DOT = {
   low: 'bg-brand-300',
 } as const
 
-export default function PlanCard({ rec }: { rec: WellnessRecommendation }) {
+export default function PlanCard({
+  rec,
+  autoOpen = false,
+}: {
+  rec: WellnessRecommendation
+  /**
+   * Opened and scrolled to on arrival — set when she tapped this exact card
+   * from the dashboard's "Start here". Without it she landed on a tab of ~26
+   * collapsed cards and could not tell which one she had meant.
+   */
+  autoOpen?: boolean
+}) {
   const [expanded, setExpanded] = useState(false)
+  const articleRef = useRef<HTMLElement>(null)
   const bodyId = useId()
+
+  useEffect(() => {
+    if (!autoOpen) return
+    setExpanded(true)
+    const el = articleRef.current
+    if (!el) return
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
+    // Move focus so a screen-reader or keyboard user lands where the page did.
+    el.focus({ preventScroll: true })
+  }, [autoOpen])
   const t = useTranslations('PlanCard')
   const locale = useLocale()
   const om = onboardingMessages(useMessages())
@@ -62,7 +86,14 @@ export default function PlanCard({ rec }: { rec: WellnessRecommendation }) {
     .filter(([, lines]) => lines.length > 0)
 
   return (
-    <article className="rounded-2xl border border-gray-200 bg-white p-4">
+    <article
+      ref={articleRef}
+      id={recAnchor(rec.id)}
+      tabIndex={-1}
+      className={`scroll-mt-24 rounded-2xl border bg-white p-4 focus:outline-none ${
+        autoOpen ? 'border-brand-400 ring-2 ring-brand-200' : 'border-gray-200'
+      }`}
+    >
       <div className="mb-2 flex items-start justify-between gap-3">
         <h3 className="text-base font-semibold leading-snug text-gray-900">
           {content.title}

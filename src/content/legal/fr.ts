@@ -4,7 +4,7 @@ import type { LegalSet } from './index'
 
 const privacy = `# Politique de confidentialité
 
-Dernière mise à jour : 7 août 2026 · En vigueur : 7 août 2026
+Dernière mise à jour : 17 décembre 2026 · En vigueur : 17 décembre 2026
 
 > **En bref**
 >
@@ -52,6 +52,14 @@ Les paiements sont gérés par Stripe. Nous ne voyons ni ne conservons jamais vo
 
 Si vous utilisez notre programme de parrainage, nous collectons et conservons votre code de parrainage personnel, le lien entre vous et les personnes qui s’inscrivent avec ce code, et le fait que ce parrainage ait ouvert droit ou non à une récompense. Nous utilisons ces données uniquement pour créditer les mois gratuits sur les bons comptes et pour détecter les abus (par ex. comptes en double ou fictifs). Elles ne sont pas partagées avec les amies que vous parrainez, au-delà de la confirmation qu’un parrainage a eu lieu.
 
+### Pétales, séries et badges
+
+Si vous utilisez les fonctions de récompense, nous enregistrons ce qui les fait gagner : par exemple le fait que vous avez fait un suivi ou lu un article tel jour, les éléments de votre plan que vous avez cochés, ainsi que les pétales, badges, séries et défis hebdomadaires qui en résultent, et l’apparence de l’avatar que vous choisissez. Cet historique est lié à votre compte. Comme il est construit à partir de vos suivis quotidiens et de l’activité de votre plan, il peut montrer comment vous utilisez l’application ; nous le protégeons donc avec le même soin que vos données de bien-être. Les pétales récompensent la participation, jamais ce que vous déclarez, et nous ne les utilisons pas pour évaluer votre santé.
+
+### Le classement (facultatif)
+
+Le classement est désactivé tant que vous ne l’activez pas depuis votre page de progression. Si vous l’activez, les autres utilisatrices qui l’ont aussi activé peuvent voir le pseudonyme que vous avez choisi et votre total de pétales, et rien d’autre : ni votre nom, ni votre adresse e-mail, ni votre avatar, ni vos suivis, ni aucune information de santé. Choisissez un pseudonyme qui ne permet pas de vous identifier. Vous pouvez le quitter à tout moment, et vous disparaissez aussitôt du classement.
+
 ### Données d’utilisation
 
 Nous collectons des informations d’utilisation de base — pages consultées, fonctionnalités utilisées et journaux d’erreurs — afin d’améliorer l’application. Ces données sont anonymisées dans la mesure du possible.
@@ -70,6 +78,8 @@ Nous traitons vos données aux fins et sur les bases légales suivantes :
 | Personnaliser votre programme de bien-être | Consentement explicite (données de santé) |
 | Traiter le paiement de votre abonnement | Contrat |
 | Gérer le programme de parrainage (crédit des mois gratuits, prévention des abus) | Contrat / Intérêts légitimes |
+| Faire fonctionner les fonctions de récompense que vous utilisez (pétales, séries, badges, avatar) | Contrat |
+| Afficher votre pseudonyme et vos pétales dans le classement (facultatif) | Consentement |
 | Envoyer des e-mails transactionnels (liens magiques, reçus) | Contrat |
 | Envoyer des conseils bien-être et des actualités (si vous l’avez accepté) | Consentement |
 | Améliorer l’application et corriger les bugs | Intérêts légitimes |
@@ -87,9 +97,11 @@ Nous ne vendons, ne louons ni n’échangeons vos données personnelles. Nous ne
 
 Nous pouvons également divulguer vos données si la loi l’exige, ou pour protéger la sécurité et les droits de nos utilisatrices ou du public.
 
+Si vous rejoignez le classement, les autres utilisatrices qui l’ont aussi rejoint peuvent voir votre pseudonyme et votre total de pétales, comme décrit plus haut dans « Les données que nous collectons ». Nous ne partageons rien d’autre à votre sujet avec les autres utilisatrices.
+
 ## 5. Combien de temps nous conservons vos données
 
-Nous conservons les données de votre compte et de bien-être tant que votre compte est actif. Si vous supprimez votre compte, nous supprimerons ou anonymiserons vos données personnelles dans un délai de **30 jours**, sauf lorsque nous sommes tenus de les conserver pour des raisons légales (par ex. les documents financiers, que nous conservons 7 ans conformément à la législation fiscale britannique).
+Nous conservons les données de votre compte et de bien-être tant que votre compte est actif. Si vous supprimez votre compte, nous supprimerons ou anonymiserons vos données personnelles dans un délai de **30 jours**, sauf lorsque nous sommes tenus de les conserver pour des raisons légales (par ex. les documents financiers, que nous conservons 7 ans conformément à la législation fiscale britannique). Vos pétales, séries, badges, avatar et informations de classement sont supprimés avec votre compte.
 
 Les données d’utilisation anonymisées et agrégées (qui ne permettent pas de vous identifier) peuvent être conservées indéfiniment pour nous aider à améliorer le service.
 
@@ -146,7 +158,7 @@ E-mail : [privacy@auntymel.app](mailto:privacy@auntymel.app)
 
 const terms = `# Conditions d’utilisation et politique de remboursement
 
-Dernière mise à jour : 7 août 2026 · En vigueur : 7 août 2026
+Dernière mise à jour : 17 décembre 2026 · En vigueur : 17 décembre 2026
 
 > ### 💛 Notre promesse de remboursement
 >
@@ -220,6 +232,12 @@ Merci de ne pas :
 - Utiliser la plateforme pour fournir ou revendre des conseils de bien-être à des tiers
 - Publier des contenus nuisibles, injurieux ou illégaux
 - Créer plusieurs comptes ou des comptes fictifs pour obtenir des récompenses de parrainage
+- Utiliser des outils automatisés ou d’autres astuces pour gagner des pétales, des badges ou des places au classement
+- Choisir un pseudonyme de classement qui usurpe l’identité de quelqu’un, identifie une autre personne ou est offensant
+
+### Pétales, niveaux et badges
+
+Les pétales, séries, niveaux, badges et défis sont là pour rendre l’utilisation d’Aunty Mel plus agréable. Ils n’ont aucune valeur monétaire, ne peuvent être ni échangés ni transférés, et ne mesurent pas votre santé ni ne constituent un avis médical. On les gagne en participant, pas grâce à un résultat particulier. Nous pouvons les modifier, les réinitialiser ou les retirer, et supprimer les pétales, badges ou places au classement obtenus par un usage abusif. Nous pouvons aussi supprimer un pseudonyme qui enfreint ces conditions et vous demander d’en choisir un autre.
 
 ## 7. Nos contenus
 

@@ -5,7 +5,7 @@ import type { LegalSet } from './index'
 
 const privacy = `# Privacy Policy
 
-Last updated: 7 August 2026 · Effective: 7 August 2026
+Last updated: 17 December 2026 · Effective: 17 December 2026
 
 > **The short version**
 >
@@ -53,6 +53,14 @@ Payments are handled by Stripe. We never see or store your full card number. We 
 
 If you use our referral program, we collect and store your personal referral code, the link between you and anyone who signs up using it, and whether that referral has qualified for a reward. We use this only to credit free months to the correct accounts and to detect abuse of the program (e.g. duplicate or fake accounts). It is not shared with the friends you refer beyond confirming that a referral was made.
 
+### Points, streaks and badges
+
+If you use the rewards features, we record what earns them: for example that you completed a check-in or read an article on a given day, which items in your plan you ticked off, and the points (“petals”), badges, streaks and weekly challenges that result, plus the look of the avatar you choose. This record is linked to your account. Because it is built from your check-ins and plan activity, it can show how you use the app, so we protect it with the same care as your wellness data. Points are given for taking part, never for what you report, and we do not use them to judge your health.
+
+### The leaderboard (optional)
+
+The leaderboard is off unless you turn it on from your progress page. If you do, other users who have also joined can see your chosen nickname and your total points, and nothing else: not your name, email address, avatar, check-ins or any health information. Please choose a nickname that does not identify you. You can leave at any time, and you are removed from the leaderboard straight away.
+
 ### Usage data
 
 We collect basic usage information — pages visited, features used, and error logs — to improve the app. This data is anonymised where possible.
@@ -71,6 +79,8 @@ We process your data for the following purposes and on the following legal bases
 | Personalising your wellness plan | Explicit consent (health data) |
 | Processing your subscription payment | Contract |
 | Running the referral program (crediting free months, preventing abuse) | Contract / Legitimate interests |
+| Running the rewards features you use (points, streaks, badges, avatar) | Contract |
+| Showing your nickname and points on the leaderboard (optional) | Consent |
 | Sending transactional emails (magic links, receipts) | Contract |
 | Sending wellness tips and updates (if opted in) | Consent |
 | Improving the app and fixing bugs | Legitimate interests |
@@ -88,9 +98,11 @@ We do not sell, rent, or trade your personal data. We share data only with the f
 
 We may also disclose your data if required by law, or to protect the safety and rights of our users or the public.
 
+If you join the leaderboard, other users who have also joined can see your nickname and total points, as described under “What data we collect” above. We share nothing else about you with other users.
+
 ## 5. How long we keep your data
 
-We keep your account and wellness data for as long as your account is active. If you delete your account, we will delete or anonymise your personal data within **30 days**, except where we are required to retain it for legal reasons (e.g. financial records, which we keep for 7 years in line with UK tax law).
+We keep your account and wellness data for as long as your account is active. If you delete your account, we will delete or anonymise your personal data within **30 days**, except where we are required to retain it for legal reasons (e.g. financial records, which we keep for 7 years in line with UK tax law). Your points, streaks, badges, avatar and leaderboard details are deleted with your account.
 
 Anonymised, aggregated usage data (which cannot identify you) may be kept indefinitely to help us improve the service.
 
@@ -147,7 +159,7 @@ Email: [privacy@auntymel.app](mailto:privacy@auntymel.app)
 
 const terms = `# Terms of Service & Refund Policy
 
-Last updated: 7 August 2026 · Effective: 7 August 2026
+Last updated: 17 December 2026 · Effective: 17 December 2026
 
 > ### 💛 Our Refund Promise
 >
@@ -221,6 +233,12 @@ Please don’t:
 - Use the platform to provide or resell wellness advice to third parties
 - Post content that is harmful, abusive, or illegal
 - Create multiple or fake accounts to generate referral rewards
+- Use automated tools or other tricks to earn points, badges or leaderboard places
+- Choose a leaderboard nickname that impersonates someone else, identifies another person, or is offensive
+
+### Points, levels and badges
+
+Points (“petals”), streaks, levels, badges and challenges are there to make using Aunty Mel more enjoyable. They have no cash value, cannot be exchanged or transferred, and are not a measure of your health or a form of medical advice. They are earned by taking part, not by any particular result. We may change, reset or retire them, and may remove points, badges or leaderboard entries earned through misuse. We may also remove a nickname that breaks these terms and ask you to choose another.
 
 ## 7. Our content
 

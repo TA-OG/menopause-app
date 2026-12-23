@@ -1,6 +1,7 @@
 import Stripe from 'stripe'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { generateReferralCode, isValidReferralCode } from '@/lib/referral'
+import { safeRecordActivity } from '@/lib/gamification-server'
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
   apiVersion: '2024-04-10',
@@ -90,6 +91,24 @@ export async function claimReferral(
   if (error && error.code !== '23505') {
     console.error('claimReferral: failed to record referral', error)
   }
+
+  // A friend joined through her link: a small XP thank-you for the referrer.
+  // Only on a freshly recorded referral (a replay hits 23505 and skips this),
+  // and capped for life in recordActivity so it cannot be farmed with
+  // throwaway sign-ups. The bigger reward waits for the friend to subscribe.
+  if (!error) {
+    await safeRecordActivity(
+      admin,
+      referrer.id,
+      { kind: 'referral_joined', referredId: referredUserId },
+      utcToday(),
+      'referral:claim'
+    )
+  }
+}
+
+function utcToday(): string {
+  return new Date().toISOString().slice(0, 10)
 }
 
 /**
@@ -111,6 +130,17 @@ export async function qualifyReferral(
     .single()
 
   if (error || !referral) return // nothing pending for this user — no-op
+
+  // XP for the referrer, separate from (and not limited by) the free-month
+  // cap below. The pending → qualified transition above only ever succeeds
+  // once per referral, and the award is also keyed on the referral id.
+  await safeRecordActivity(
+    admin,
+    referral.referrer_id,
+    { kind: 'referral_subscribed', referralId: referral.id },
+    utcToday(),
+    'referral:qualify'
+  )
 
   // The referred friend's own bonus is a one-off and is never capped.
   await grantReward(admin, referral.id, referral.referred_id, 'referred', REFERRAL_REWARD_MONTHS)
