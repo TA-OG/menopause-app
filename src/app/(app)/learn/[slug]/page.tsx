@@ -4,6 +4,7 @@ import { getLocale, getTranslations } from 'next-intl/server'
 import { redirect, notFound } from 'next/navigation'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
+import ArticleCompleteButton from '@/components/gamification/ArticleCompleteButton'
 
 const ARTICLE_COLUMNS = 'slug, title, body_md, tier, category, tags, estimated_read_minutes, published_at'
 
@@ -79,6 +80,10 @@ export default async function ArticlePage({
           </ReactMarkdown>
         </div>
       )}
+
+      {/* Finishing an article earns XP once, ever. Hidden when locked: a
+          premium article cannot be "completed" from a free account. */}
+      {!locked && <ArticleCompleteButton slug={article.slug} />}
     </article>
   )
 }

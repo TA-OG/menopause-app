@@ -6,7 +6,8 @@
     "myPlan": "Mein Plan",
     "checkIn": "Check-in",
     "journal": "Tagebuch",
-    "learn": "Wissen"
+    "learn": "Wissen",
+    "progress": "Fortschritt"
   },
   "LanguageSwitcher": {
     "label": "Sprache"
@@ -54,6 +55,13 @@
     "tryAgain": "Erneut versuchen",
     "consentRequired": "Bitte akzeptiere die erforderlichen Bedingungen, bevor du fortfährst.",
     "loading": "Wird geladen..."
+  },
+  "ConsentBanner": {
+    "title": "Unsere Bedingungen wurden aktualisiert",
+    "body": "Wir haben unsere Nutzungsbedingungen und unsere Datenschutzerklärung aktualisiert. Bitte lies und akzeptiere sie, um Aunty Mel weiter zu nutzen.",
+    "accept": "Ich stimme zu",
+    "saving": "Wird gespeichert...",
+    "failed": "Deine Zustimmung konnte nicht gespeichert werden. Bitte versuche es erneut."
   },
   "Dashboard": {
     "logSymptoms": "Heutige Symptome erfassen",
@@ -1054,5 +1062,259 @@
     "herTooTitle": "Soll sie auch mitmachen?",
     "herTooBody": "Teile die Hauptwarteliste von Aunty Mel mit ihr. Sie bekommt bevorzugten Frühzugang, wenn die App startet.",
     "loading": "Wird geladen..."
+  },
+  "Gamification": {
+    "title": "Dein Fortschritt",
+    "level": "Level {level}",
+    "titles": {
+      "sprout": "Spross",
+      "bloom": "Blüte",
+      "radiant": "Strahlend",
+      "luminary": "Leuchtfeuer"
+    },
+    "xpToNext": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}} bis Level {level}",
+    "xpTotal": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+    "xpWeek": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}} diese Woche",
+    "streakHeading": "Tägliche Serie",
+    "streakDays": "{count, plural, one {# Tag} other {# Tage}}",
+    "streakNone": "Mach heute eine Sache, um deine Serie zu starten.",
+    "streakSafe": "Für heute erledigt. Deine Serie ist sicher.",
+    "streakAtRisk": "Mach heute eine Sache, um deine Serie fortzusetzen.",
+    "streakBest": "Rekord: {count, plural, one {# Tag} other {# Tage}}",
+    "restDays": "{count, plural, one {# Ruhetag} other {# Ruhetage}} gespart",
+    "restDaysHelp": "Ein Ruhetag deckt automatisch einen verpassten Tag ab, sodass ein schlechter Tag deine Serie nie beendet. Du verdienst einen bei 7, 30 und 100 Tagen.",
+    "trackerTitle": "Plan für heute",
+    "trackerSubtitle": "Hake ab, was du heute getan hast. Hier erscheinen nur Karten aus deinem eigenen Plan.",
+    "trackerEmpty": "Dein Plan erscheint hier, sobald er fertig ist.",
+    "trackerDone": "{done} von {total} heute erledigt",
+    "trackerError": "Konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "tickAria": "Als erledigt markieren: {title}",
+    "categories": {
+      "diet": "Ernährung",
+      "lifestyle": "Lebensstil",
+      "mindset": "Mindset"
+    },
+    "supplementNote": "Nahrungsergänzungsmittel bringen nie Punkte. Sprich bitte mit deiner Ärztin oder deinem Arzt, bevor du welche nimmst.",
+    "fullCircleHint": "Hake je eine Karte pro Kategorie ab für den Bonus „Voller Kreis“.",
+    "challengesTitle": "Challenges dieser Woche",
+    "challengesResets": "Jeden Montag neue Challenges.",
+    "challengeProgress": "{progress} / {target}",
+    "challengeDone": "Geschafft",
+    "challengeReward": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+    "challenges": {
+      "checkin_3": {
+        "title": "An 3 Tagen einchecken",
+        "description": "Halte diese Woche an 3 verschiedenen Tagen fest, wie es dir geht."
+      },
+      "checkin_5": {
+        "title": "An 5 Tagen einchecken",
+        "description": "Halte diese Woche an 5 verschiedenen Tagen fest, wie es dir geht."
+      },
+      "diet_10": {
+        "title": "10 Ernährungs-Erfolge",
+        "description": "Hake diese Woche 10 Ernährungskarten aus deinem Plan ab."
+      },
+      "diet_days_5": {
+        "title": "Nach Plan essen, 5 Tage",
+        "description": "Hake an 5 verschiedenen Tagen mindestens eine Ernährungskarte ab."
+      },
+      "lifestyle_8": {
+        "title": "8 Lebensstil-Erfolge",
+        "description": "Hake diese Woche 8 Lebensstil-Karten aus deinem Plan ab."
+      },
+      "mindset_6": {
+        "title": "6 Mindset-Erfolge",
+        "description": "Hake diese Woche 6 Mindset-Karten aus deinem Plan ab."
+      },
+      "full_circle_3": {
+        "title": "Voller Kreis, 3 Mal",
+        "description": "Hake am selben Tag je eine Ernährungs-, Lebensstil- und Mindset-Karte ab, dreimal."
+      },
+      "read_1": {
+        "title": "Etwas Neues lernen",
+        "description": "Lies diese Woche einen Artikel unter Lernen zu Ende."
+      },
+      "journal_3": {
+        "title": "An 3 Tagen Tagebuch",
+        "description": "Schreibe an 3 verschiedenen Tagen einen Tagebucheintrag."
+      },
+      "open_5": {
+        "title": "5 Tage dabei",
+        "description": "Öffne Aunty Mel an 5 verschiedenen Tagen."
+      }
+    },
+    "badgesTitle": "Abzeichen",
+    "badgeNames": {
+      "streak": "Serie",
+      "checkins": "Check-ins",
+      "diet": "Ernährung",
+      "lifestyle": "Lebensstil",
+      "mindset": "Mindset",
+      "full_circle": "Voller Kreis",
+      "learner": "Wissbegierig",
+      "challenger": "Challenge-Meisterin",
+      "ambassador": "Botschafterin"
+    },
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Silber",
+      "gold": "Gold",
+      "platinum": "Platin"
+    },
+    "badgeNext": "{count} / {needed} für {tier}",
+    "badgeMax": "Höchste Stufe erreicht",
+    "badgeLocked": "Noch nicht erreicht",
+    "leaderboardTitle": "Rangliste",
+    "scopeWeek": "Diese Woche",
+    "scopeAll": "Gesamt",
+    "lbEmpty": "Noch niemand in der Rangliste. Sei die Erste!",
+    "lbYou": "Du",
+    "lbJoinTitle": "Der Rangliste beitreten",
+    "lbJoinBody": "Aus, solange du sie nicht einschaltest. Andere sehen nur deinen Spitznamen und deine Blütenblätter, niemals deinen Namen, deine Symptome oder etwas zu deiner Gesundheit.",
+    "lbNickname": "Spitzname",
+    "lbPlaceholder": "z. B. Sonnenrose",
+    "lbNicknameHelp": "3 bis 20 Buchstaben, Zahlen, Leerzeichen, - oder _",
+    "lbJoin": "Beitreten",
+    "lbLeave": "Rangliste verlassen",
+    "lbOn": "Du stehst als {nickname} in der Rangliste.",
+    "lbErrors": {
+      "format": "Verwende 3 bis 20 Buchstaben, Zahlen, Leerzeichen, - oder _.",
+      "reserved": "Dieser Spitzname ist nicht verfügbar. Bitte wähle einen anderen.",
+      "taken": "Diesen Spitznamen hat schon jemand.",
+      "nickname_required": "Wähle zuerst einen Spitznamen.",
+      "generic": "Konnte nicht gespeichert werden. Bitte versuche es erneut."
+    },
+    "howTitle": "So sammelst du Blütenblätter",
+    "howOpen": "Die App jeden Tag öffnen",
+    "howCheckin": "Täglicher Check-in",
+    "howTick": "Eine Plankarte abhaken (bis zu {cap, plural, one {# Blütenblatt} other {# Blütenblätter}} pro Tag und Kategorie)",
+    "howFullCircle": "Bonus „Voller Kreis“",
+    "howJournal": "Einen Tagebucheintrag schreiben",
+    "howArticle": "Einen Artikel zu Ende lesen",
+    "howChallenge": "Eine Wochen-Challenge abschließen",
+    "howReferral": "Eine Freundin tritt bei ({joined, plural, one {# Blütenblatt} other {# Blütenblätter}}) und abonniert ({subscribed, plural, one {# Blütenblatt} other {# Blütenblätter}})",
+    "howFeelings": "Ein Check-in bringt an einem schweren Tag genauso viele Blütenblätter wie an einem guten.",
+    "referralNote": "Deine Gratismonate durch Empfehlungen funktionieren genau wie bisher. Blütenblätter kommen on top.",
+    "toast": {
+      "xp": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+      "levelUp": "Level-up! Du bist jetzt Level {level}",
+      "badge": "Neues Abzeichen: {badge} ({tier})",
+      "challenge": "Challenge geschafft: {title}",
+      "milestone": "{days} Tage in Folge! Bonus-Blütenblätter",
+      "restDay": "Ein Ruhetag hat deine Serie gerettet. Schön, dass du wieder da bist.",
+      "dismiss": "Schließen",
+      "points": {
+        "diet": "+{xp} Nutras",
+        "lifestyle": "+{xp} Vitalitätspunkte",
+        "mindset": "+{xp} Aura-Punkte"
+      }
+    },
+    "article": {
+      "markRead": "Ich habe diesen Artikel gelesen",
+      "saved": "Gespeichert. Danke fürs Lesen."
+    },
+    "dash": {
+      "title": "Dein Fortschritt",
+      "cta": "Abzeichen und Challenges ansehen"
+    },
+    "pointsHeading": "Deine Punkte",
+    "points": {
+      "diet": "Nutras",
+      "lifestyle": "Vitalitätspunkte",
+      "mindset": "Aura-Punkte"
+    },
+    "pointsCount": {
+      "diet": "{count} Nutras",
+      "lifestyle": "{count} Vitalitätspunkte",
+      "mindset": "{count} Aura-Punkte"
+    },
+    "avatar": {
+      "alt": "Dein Avatar, Level {level}, {stars} Sterne gesammelt",
+      "customise": "Deinen Avatar einkleiden",
+      "save": "Meinen Avatar speichern",
+      "growHelp": "Dein Avatar glänzt und funkelt mit jedem Level mehr, und sein Diadem oder Gürtel sammelt für jedes Abzeichen einen Stern.",
+      "starsLine": "{stars, plural, one {# Stern gesammelt} other {# Sterne gesammelt}}",
+      "groups": {
+        "skin": "Hautton",
+        "hairStyle": "Frisur",
+        "hairColor": "Haarfarbe",
+        "outfit": "Farbe der Kleidung",
+        "accessory": "Accessoire"
+      },
+      "options": {
+        "skin": {
+          "tone1": "Ton 1",
+          "tone2": "Ton 2",
+          "tone3": "Ton 3",
+          "tone4": "Ton 4",
+          "tone5": "Ton 5",
+          "tone6": "Ton 6",
+          "tone7": "Ton 7",
+          "tone8": "Ton 8"
+        },
+        "hairStyle": {
+          "short": "Kurz",
+          "bob": "Bob",
+          "long": "Lang",
+          "curly": "Lockig",
+          "bun": "Dutt",
+          "wrap": "Kopftuch"
+        },
+        "hairColor": {
+          "black": "Schwarz",
+          "brown": "Braun",
+          "auburn": "Kastanienrot",
+          "blonde": "Blond",
+          "grey": "Grau",
+          "silver": "Silber",
+          "plum": "Pflaume"
+        },
+        "outfit": {
+          "pink": "Pink",
+          "coral": "Koralle",
+          "peach": "Pfirsich",
+          "sun": "Sonnengelb",
+          "orchid": "Orchidee",
+          "plum": "Pflaume"
+        },
+        "accessory": {
+          "tiara": "Diadem",
+          "belt": "Gürtel"
+        }
+      }
+    },
+    "hero": {
+      "xpChip": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+      "toLevel": "{xp, plural, one {# Blütenblatt} other {# Blütenblätter}} bis Level {level}",
+      "ringLabel": "Level {level}. {percent} % des Weges zu Level {next}."
+    },
+    "firstDays": {
+      "title": "Deine ersten Tage",
+      "progress": "{done} von {total} erledigt",
+      "done": "erledigt",
+      "xp": "+{xp, plural, one {# Blütenblatt} other {# Blütenblätter}}",
+      "steps": {
+        "intake": "Erzähl uns von dir",
+        "checkin": "Erfasse, wie du dich heute fühlst",
+        "try": "Probiere eine Sache aus deinem Plan aus",
+        "read": "Lies einen kurzen Ratgeber"
+      }
+    },
+    "levelUp": {
+      "heading": "Du hast Level {level} erreicht",
+      "body": "So sieht Dranbleiben aus. Gut gemacht.",
+      "newTitle": "Du hast einen neuen Titel verdient: {title}.",
+      "cta": "Weiter so"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Willkommen zurück. Gestern war dein erster Tag.",
+        "body": "Der heutige Check-in dauert etwa eine Minute und bringt dich näher an Level {level}."
+      },
+      "back": {
+        "title": "Schön, dich zu sehen.",
+        "body": "Du musst nichts extra tun. Ein Check-in, und du bist wieder dabei."
+      }
+    }
   }
 }

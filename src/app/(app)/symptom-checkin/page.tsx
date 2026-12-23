@@ -8,6 +8,7 @@ import {
   localCalendarDate,
   parseLocalCalendarDate,
 } from '@/lib/checkin-schema'
+import { announceReward } from '@/lib/reward-bus'
 
 /** The symptoms the form offers. Labels come from the Symptoms messages. */
 const SYMPTOMS: SymptomKey[] = [
@@ -197,6 +198,11 @@ export default function SymptomCheckinPage() {
         setSaving(false)
         return
       }
+
+      // Park any reward for the page we are about to navigate to: a toast shown
+      // here would be destroyed by the full navigation below.
+      const saved = await res.json().catch(() => null)
+      announceReward(saved?.reward)
 
       // Straight to her history, so saving shows her where it went and how
       // it fits with the days before. A full navigation, not router.push:

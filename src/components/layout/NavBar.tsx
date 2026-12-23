@@ -16,6 +16,7 @@ export default async function NavBar() {
     { href: '/symptom-checkin', label: t('checkIn'), icon: '📊' },
     { href: '/journal', label: t('journal'), icon: '📓' },
     { href: '/learn', label: t('learn'), icon: '📚' },
+    { href: '/progress', label: t('progress'), icon: '🏆' },
   ]
 
   return (

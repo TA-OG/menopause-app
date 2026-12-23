@@ -6,7 +6,8 @@
     "myPlan": "My Plan",
     "checkIn": "Check in",
     "journal": "Journal",
-    "learn": "Learn"
+    "learn": "Learn",
+    "progress": "Progress"
   },
   "LanguageSwitcher": {
     "label": "Language"
@@ -54,6 +55,13 @@
     "tryAgain": "Try again",
     "consentRequired": "Please accept the required terms before continuing.",
     "loading": "Loading..."
+  },
+  "ConsentBanner": {
+    "title": "Our terms have been updated",
+    "body": "We've updated our Terms of Service and Privacy Policy. Please read and agree to continue using Aunty Mel.",
+    "accept": "I agree",
+    "saving": "Saving...",
+    "failed": "We couldn't save your agreement. Please try again."
   },
   "Dashboard": {
     "logSymptoms": "Log today's symptoms",
@@ -1054,5 +1062,259 @@
     "herTooTitle": "Want her to join too?",
     "herTooBody": "Share the main Aunty Mel waitlist with her. She’ll get priority early access when the app launches.",
     "loading": "Loading..."
+  },
+  "Gamification": {
+    "title": "Your progress",
+    "level": "Level {level}",
+    "titles": {
+      "sprout": "Sprout",
+      "bloom": "Bloom",
+      "radiant": "Radiant",
+      "luminary": "Luminary"
+    },
+    "xpToNext": "{xp, plural, one {# petal} other {# petals}} to level {level}",
+    "xpTotal": "{xp, plural, one {# petal} other {# petals}}",
+    "xpWeek": "{xp, plural, one {# petal} other {# petals}} this week",
+    "streakHeading": "Daily streak",
+    "streakDays": "{count, plural, one {# day} other {# days}}",
+    "streakNone": "Do one thing today to start your streak.",
+    "streakSafe": "Done for today. Your streak is safe.",
+    "streakAtRisk": "Do one thing today to keep your streak going.",
+    "streakBest": "Best: {count, plural, one {# day} other {# days}}",
+    "restDays": "{count, plural, one {# rest day} other {# rest days}} saved",
+    "restDaysHelp": "A rest day covers one missed day automatically, so a rough day never ends your streak. You earn one at 7, 30 and 100 days.",
+    "trackerTitle": "Today's plan",
+    "trackerSubtitle": "Tick off what you did today. Only cards from your own plan appear here.",
+    "trackerEmpty": "Your plan will appear here once it is ready.",
+    "trackerDone": "{done} of {total} done today",
+    "trackerError": "Couldn't save that. Please try again.",
+    "tickAria": "Mark as done: {title}",
+    "categories": {
+      "diet": "Diet",
+      "lifestyle": "Lifestyle",
+      "mindset": "Mindset"
+    },
+    "supplementNote": "Supplements never earn points. Please talk to your GP before taking any.",
+    "fullCircleHint": "Tick one from each category for a Full Circle bonus.",
+    "challengesTitle": "This week's challenges",
+    "challengesResets": "New challenges every Monday.",
+    "challengeProgress": "{progress} / {target}",
+    "challengeDone": "Done",
+    "challengeReward": "+{xp, plural, one {# petal} other {# petals}}",
+    "challenges": {
+      "checkin_3": {
+        "title": "Check in 3 days",
+        "description": "Log how you're feeling on 3 different days this week."
+      },
+      "checkin_5": {
+        "title": "Check in 5 days",
+        "description": "Log how you're feeling on 5 different days this week."
+      },
+      "diet_10": {
+        "title": "10 diet wins",
+        "description": "Tick off 10 diet cards from your plan this week."
+      },
+      "diet_days_5": {
+        "title": "Eat to plan, 5 days",
+        "description": "Tick at least one diet card on 5 different days."
+      },
+      "lifestyle_8": {
+        "title": "8 lifestyle wins",
+        "description": "Tick off 8 lifestyle cards from your plan this week."
+      },
+      "mindset_6": {
+        "title": "6 mindset wins",
+        "description": "Tick off 6 mindset cards from your plan this week."
+      },
+      "full_circle_3": {
+        "title": "Full circle, 3 times",
+        "description": "Tick a diet, a lifestyle and a mindset card on the same day, three times."
+      },
+      "read_1": {
+        "title": "Learn something new",
+        "description": "Finish a Learn article this week."
+      },
+      "journal_3": {
+        "title": "Journal 3 days",
+        "description": "Write a journal entry on 3 different days."
+      },
+      "open_5": {
+        "title": "Show up 5 days",
+        "description": "Open Aunty Mel on 5 different days."
+      }
+    },
+    "badgesTitle": "Badges",
+    "badgeNames": {
+      "streak": "Streak",
+      "checkins": "Check-ins",
+      "diet": "Diet",
+      "lifestyle": "Lifestyle",
+      "mindset": "Mindset",
+      "full_circle": "Full circle",
+      "learner": "Learner",
+      "challenger": "Challenger",
+      "ambassador": "Ambassador"
+    },
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Silver",
+      "gold": "Gold",
+      "platinum": "Platinum"
+    },
+    "badgeNext": "{count} / {needed} for {tier}",
+    "badgeMax": "Top tier reached",
+    "badgeLocked": "Not earned yet",
+    "leaderboardTitle": "Leaderboard",
+    "scopeWeek": "This week",
+    "scopeAll": "All time",
+    "lbEmpty": "No one is on this board yet. Be the first!",
+    "lbYou": "You",
+    "lbJoinTitle": "Join the leaderboard",
+    "lbJoinBody": "Off unless you turn it on. Others see only your nickname and petals, never your name, symptoms or anything about your health.",
+    "lbNickname": "Nickname",
+    "lbPlaceholder": "e.g. Sunny Rose",
+    "lbNicknameHelp": "3 to 20 letters, numbers, spaces, - or _",
+    "lbJoin": "Join",
+    "lbLeave": "Leave the leaderboard",
+    "lbOn": "You're on the board as {nickname}.",
+    "lbErrors": {
+      "format": "Use 3 to 20 letters, numbers, spaces, - or _.",
+      "reserved": "That nickname isn't available. Please choose another.",
+      "taken": "Someone already has that nickname.",
+      "nickname_required": "Choose a nickname first.",
+      "generic": "Couldn't save. Please try again."
+    },
+    "howTitle": "How you earn petals",
+    "howOpen": "Open the app each day",
+    "howCheckin": "Daily check-in",
+    "howTick": "Tick a plan card (up to {cap, plural, one {# petal} other {# petals}} a day per category)",
+    "howFullCircle": "Full Circle bonus",
+    "howJournal": "Write a journal entry",
+    "howArticle": "Finish a Learn article",
+    "howChallenge": "Complete a weekly challenge",
+    "howReferral": "A friend joins ({joined, plural, one {# petal} other {# petals}}) and subscribes ({subscribed, plural, one {# petal} other {# petals}})",
+    "howFeelings": "A check-in earns the same number of petals on a hard day as on a good one.",
+    "referralNote": "Your free months from referrals work exactly as before. Petals are on top.",
+    "toast": {
+      "xp": "+{xp, plural, one {# petal} other {# petals}}",
+      "levelUp": "Level up! You're now level {level}",
+      "badge": "New badge: {badge} ({tier})",
+      "challenge": "Challenge complete: {title}",
+      "milestone": "{days}-day streak! Bonus petals",
+      "restDay": "A rest day kept your streak going. Welcome back.",
+      "dismiss": "Dismiss",
+      "points": {
+        "diet": "+{xp} Nutras",
+        "lifestyle": "+{xp} Vitality points",
+        "mindset": "+{xp} Aura points"
+      }
+    },
+    "article": {
+      "markRead": "I've finished this article",
+      "saved": "Saved. Thank you for reading."
+    },
+    "dash": {
+      "title": "Your progress",
+      "cta": "See badges and challenges"
+    },
+    "pointsHeading": "Your points",
+    "points": {
+      "diet": "Nutras",
+      "lifestyle": "Vitality points",
+      "mindset": "Aura points"
+    },
+    "pointsCount": {
+      "diet": "{count} Nutras",
+      "lifestyle": "{count} Vitality points",
+      "mindset": "{count} Aura points"
+    },
+    "avatar": {
+      "alt": "Your avatar, level {level}, {stars} stars collected",
+      "customise": "Dress your avatar",
+      "save": "Save my avatar",
+      "growHelp": "Your avatar glows and sparkles more as you level up, and its tiara or belt gathers a star for every badge you earn.",
+      "starsLine": "{stars, plural, one {# star} other {# stars}} gathered",
+      "groups": {
+        "skin": "Skin tone",
+        "hairStyle": "Hair style",
+        "hairColor": "Hair colour",
+        "outfit": "Outfit colour",
+        "accessory": "Accessory"
+      },
+      "options": {
+        "skin": {
+          "tone1": "Tone 1",
+          "tone2": "Tone 2",
+          "tone3": "Tone 3",
+          "tone4": "Tone 4",
+          "tone5": "Tone 5",
+          "tone6": "Tone 6",
+          "tone7": "Tone 7",
+          "tone8": "Tone 8"
+        },
+        "hairStyle": {
+          "short": "Short",
+          "bob": "Bob",
+          "long": "Long",
+          "curly": "Curly",
+          "bun": "Bun",
+          "wrap": "Head wrap"
+        },
+        "hairColor": {
+          "black": "Black",
+          "brown": "Brown",
+          "auburn": "Auburn",
+          "blonde": "Blonde",
+          "grey": "Grey",
+          "silver": "Silver",
+          "plum": "Plum"
+        },
+        "outfit": {
+          "pink": "Pink",
+          "coral": "Coral",
+          "peach": "Peach",
+          "sun": "Sunshine",
+          "orchid": "Orchid",
+          "plum": "Plum"
+        },
+        "accessory": {
+          "tiara": "Tiara",
+          "belt": "Belt"
+        }
+      }
+    },
+    "hero": {
+      "xpChip": "+{xp, plural, one {# petal} other {# petals}}",
+      "toLevel": "{xp, plural, one {# petal} other {# petals}} to level {level}",
+      "ringLabel": "Level {level}. {percent}% of the way to level {next}."
+    },
+    "firstDays": {
+      "title": "Your first days",
+      "progress": "{done} of {total} done",
+      "done": "done",
+      "xp": "+{xp, plural, one {# petal} other {# petals}}",
+      "steps": {
+        "intake": "Tell us about you",
+        "checkin": "Log how you feel today",
+        "try": "Try one thing from your plan",
+        "read": "Read one short guide"
+      }
+    },
+    "levelUp": {
+      "heading": "You reached level {level}",
+      "body": "That's what showing up looks like. Well done.",
+      "newTitle": "You've earned a new title: {title}.",
+      "cta": "Keep going"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Welcome back. Yesterday was day one.",
+        "body": "Today's check-in takes about a minute and moves you closer to level {level}."
+      },
+      "back": {
+        "title": "Good to see you.",
+        "body": "No need to do anything extra. One check-in and you're going again."
+      }
+    }
   }
 }

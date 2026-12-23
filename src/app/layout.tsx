@@ -3,7 +3,9 @@ import { Inter } from 'next/font/google'
 import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getMessages, getTranslations } from 'next-intl/server'
 import './globals.css'
+import { cookies } from 'next/headers'
 import AutoLocaleNotice from '@/components/layout/AutoLocaleNotice'
+import { localeExplicitlyChosen } from '@/lib/translate-guard'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -54,10 +56,14 @@ export default async function RootLayout({
 }) {
   const locale = await getLocale()
   const messages = await getMessages()
+  // She picked this language herself: stop the browser's machine translation
+  // from half-rewriting it back into the browser language (see translate-guard).
+  const noTranslate = localeExplicitlyChosen(cookies())
 
   return (
-    <html lang={locale} className={inter.variable}>
+    <html lang={locale} className={inter.variable} translate={noTranslate ? 'no' : undefined}>
       <head>
+        {noTranslate && <meta name="google" content="notranslate" />}
         <link rel="icon" href="/icons/icon-192x192.png" type="image/png" />
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
         <meta name="mobile-web-app-capable" content="yes" />

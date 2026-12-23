@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { completeSignIn, safeNext } from '@/lib/post-sign-in'
+import { CONSENT_COOKIE, parseConsentCookie } from '@/lib/consent'
 
 export const dynamic = 'force-dynamic'
 
@@ -35,8 +36,11 @@ export async function POST(request: NextRequest) {
     const redirectTo = await completeSignIn(supabase, createAdminClient(), user, {
       next,
       refCode,
+      consent: parseConsentCookie(request.cookies.get(CONSENT_COOKIE)?.value),
     })
-    return NextResponse.json({ redirectTo })
+    const response = NextResponse.json({ redirectTo })
+    response.cookies.delete(CONSENT_COOKIE)
+    return response
   } catch (err) {
     // completeSignIn is written not to throw, but a failure here must still
     // not strand someone who is genuinely signed in — send them into the app.

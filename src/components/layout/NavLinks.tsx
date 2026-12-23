@@ -21,7 +21,7 @@ export default function NavLinks({ items }: { items: NavItem[] }) {
             key={item.href}
             href={item.href}
             aria-current={current ? 'page' : undefined}
-            className={`flex min-h-11 min-w-11 flex-col items-center gap-0.5 px-2 py-1 rounded-xl hover:bg-brand-50 transition-colors ${
+            className={`flex min-h-11 min-w-11 flex-col items-center gap-0.5 px-1 py-1 rounded-xl hover:bg-brand-50 transition-colors ${
               current ? 'bg-brand-50' : ''
             }`}
           >
