@@ -4,7 +4,7 @@ import type { LegalSet } from './index'
 
 const privacy = `# Política de privacidad
 
-Última actualización: 7 de agosto de 2026 · En vigor desde: 7 de agosto de 2026
+Última actualización: 17 de diciembre de 2026 · En vigor desde: 17 de diciembre de 2026
 
 > **En resumen**
 >
@@ -52,6 +52,14 @@ Los pagos los gestiona Stripe. Nunca vemos ni guardamos el número completo de t
 
 Si usas nuestro programa de invitaciones, recogemos y guardamos tu código de invitación personal, la relación entre tú y las personas que se registren con él, y si esa invitación ha dado derecho a una recompensa. Solo usamos estos datos para abonar los meses gratis en las cuentas correctas y detectar abusos del programa (p. ej., cuentas duplicadas o falsas). No se comparten con las amigas a las que invitas más allá de confirmar que se ha producido una invitación.
 
+### Pétalos, rachas e insignias
+
+Si usas las funciones de recompensa, registramos lo que las genera: por ejemplo, que hiciste un registro o leíste un artículo un día determinado, qué elementos de tu plan marcaste, y los pétalos, insignias, rachas y retos semanales que resultan, además del aspecto del avatar que elijas. Este registro está vinculado a tu cuenta. Como se construye a partir de tus registros diarios y de la actividad de tu plan, puede mostrar cómo usas la app, así que lo protegemos con el mismo cuidado que tus datos de bienestar. Los pétalos se dan por participar, nunca por lo que informes, y no los usamos para juzgar tu salud.
+
+### La clasificación (opcional)
+
+La clasificación está desactivada a menos que la actives desde tu página de progreso. Si lo haces, las demás usuarias que también se hayan unido pueden ver el apodo que elegiste y tu total de pétalos, y nada más: ni tu nombre, ni tu correo electrónico, ni tu avatar, ni tus registros, ni ninguna información de salud. Elige un apodo que no te identifique. Puedes salir en cualquier momento y desapareces de la clasificación de inmediato.
+
 ### Datos de uso
 
 Recogemos información básica de uso —páginas visitadas, funciones utilizadas y registros de errores— para mejorar la app. Estos datos se anonimizan siempre que es posible.
@@ -70,6 +78,8 @@ Tratamos tus datos con los siguientes fines y sobre las siguientes bases jurídi
 | Personalizar tu plan de bienestar | Consentimiento explícito (datos de salud) |
 | Procesar el pago de tu suscripción | Contrato |
 | Gestionar el programa de invitaciones (abono de meses gratis, prevención de abusos) | Contrato / Intereses legítimos |
+| Ofrecer las funciones de recompensa que usas (pétalos, rachas, insignias, avatar) | Contrato |
+| Mostrar tu apodo y tus pétalos en la clasificación (opcional) | Consentimiento |
 | Enviar correos transaccionales (enlaces mágicos, recibos) | Contrato |
 | Enviar consejos de bienestar y novedades (si lo has aceptado) | Consentimiento |
 | Mejorar la app y corregir errores | Intereses legítimos |
@@ -87,9 +97,11 @@ No vendemos, alquilamos ni intercambiamos tus datos personales. Solo los compart
 
 También podemos revelar tus datos si la ley lo exige o para proteger la seguridad y los derechos de nuestras usuarias o del público.
 
+Si te unes a la clasificación, las demás usuarias que también se hayan unido pueden ver tu apodo y tu total de pétalos, como se describe más arriba en «Qué datos recogemos». No compartimos nada más sobre ti con otras usuarias.
+
 ## 5. Cuánto tiempo conservamos tus datos
 
-Conservamos los datos de tu cuenta y de bienestar mientras tu cuenta esté activa. Si eliminas tu cuenta, eliminaremos o anonimizaremos tus datos personales en un plazo de **30 días**, salvo que estemos obligados a conservarlos por motivos legales (p. ej., los registros financieros, que conservamos durante 7 años conforme a la legislación fiscal del Reino Unido).
+Conservamos los datos de tu cuenta y de bienestar mientras tu cuenta esté activa. Si eliminas tu cuenta, eliminaremos o anonimizaremos tus datos personales en un plazo de **30 días**, salvo que estemos obligados a conservarlos por motivos legales (p. ej., los registros financieros, que conservamos durante 7 años conforme a la legislación fiscal del Reino Unido). Tus pétalos, rachas, insignias, avatar y datos de la clasificación se eliminan junto con tu cuenta.
 
 Los datos de uso anonimizados y agregados (que no permiten identificarte) pueden conservarse de forma indefinida para ayudarnos a mejorar el servicio.
 
@@ -146,7 +158,7 @@ Correo electrónico: [privacy@auntymel.app](mailto:privacy@auntymel.app)
 
 const terms = `# Condiciones del servicio y política de reembolso
 
-Última actualización: 7 de agosto de 2026 · En vigor desde: 7 de agosto de 2026
+Última actualización: 17 de diciembre de 2026 · En vigor desde: 17 de diciembre de 2026
 
 > ### 💛 Nuestra promesa de reembolso
 >
@@ -220,6 +232,12 @@ Por favor, no:
 - Uses la plataforma para ofrecer o revender consejos de bienestar a terceros
 - Publiques contenido dañino, ofensivo o ilegal
 - Crees varias cuentas o cuentas falsas para conseguir recompensas por invitación
+- Uses herramientas automáticas u otros trucos para conseguir pétalos, insignias o puestos en la clasificación
+- Elijas un apodo de clasificación que suplante a otra persona, identifique a alguien o sea ofensivo
+
+### Pétalos, niveles e insignias
+
+Los pétalos, rachas, niveles, insignias y retos existen para que usar Aunty Mel sea más agradable. No tienen valor monetario, no se pueden canjear ni transferir, y no son una medida de tu salud ni un consejo médico. Se consiguen participando, no por ningún resultado concreto. Podemos modificarlos, reiniciarlos o retirarlos, y eliminar los pétalos, insignias o puestos en la clasificación conseguidos por un uso indebido. También podemos eliminar un apodo que incumpla estos términos y pedirte que elijas otro.
 
 ## 7. Nuestros contenidos
 

@@ -6,7 +6,8 @@
     "myPlan": "Mi plan",
     "checkIn": "Registro",
     "journal": "Diario",
-    "learn": "Aprender"
+    "learn": "Aprender",
+    "progress": "Progreso"
   },
   "LanguageSwitcher": {
     "label": "Idioma"
@@ -54,6 +55,13 @@
     "tryAgain": "Intentar de nuevo",
     "consentRequired": "Acepta los términos obligatorios para continuar.",
     "loading": "Cargando..."
+  },
+  "ConsentBanner": {
+    "title": "Hemos actualizado nuestros términos",
+    "body": "Hemos actualizado nuestros Términos del servicio y nuestra Política de privacidad. Léelos y acéptalos para seguir usando Aunty Mel.",
+    "accept": "Acepto",
+    "saving": "Guardando...",
+    "failed": "No pudimos guardar tu aceptación. Inténtalo de nuevo."
   },
   "Dashboard": {
     "logSymptoms": "Registra los síntomas de hoy",
@@ -1053,5 +1061,259 @@
     "herTooTitle": "¿Quieres que ella también se apunte?",
     "herTooBody": "Comparte con ella la lista de espera principal de Aunty Mel. Tendrá acceso anticipado prioritario cuando se lance la app.",
     "loading": "Cargando..."
+  },
+  "Gamification": {
+    "title": "Tu progreso",
+    "level": "Nivel {level}",
+    "titles": {
+      "sprout": "Brote",
+      "bloom": "Flor",
+      "radiant": "Radiante",
+      "luminary": "Luminaria"
+    },
+    "xpToNext": "{xp, plural, one {# pétalo} other {# pétalos}} para el nivel {level}",
+    "xpTotal": "{xp, plural, one {# pétalo} other {# pétalos}}",
+    "xpWeek": "{xp, plural, one {# pétalo} other {# pétalos}} esta semana",
+    "streakHeading": "Racha diaria",
+    "streakDays": "{count, plural, one {# día} other {# días}}",
+    "streakNone": "Haz una cosa hoy para empezar tu racha.",
+    "streakSafe": "Hecho por hoy. Tu racha está a salvo.",
+    "streakAtRisk": "Haz una cosa hoy para mantener tu racha.",
+    "streakBest": "Mejor: {count, plural, one {# día} other {# días}}",
+    "restDays": "{count, plural, one {# día de descanso} other {# días de descanso}} guardados",
+    "restDaysHelp": "Un día de descanso cubre automáticamente un día perdido, así que un mal día nunca termina tu racha. Ganas uno a los 7, 30 y 100 días.",
+    "trackerTitle": "Plan de hoy",
+    "trackerSubtitle": "Marca lo que has hecho hoy. Aquí solo aparecen las fichas de tu propio plan.",
+    "trackerEmpty": "Tu plan aparecerá aquí cuando esté listo.",
+    "trackerDone": "{done} de {total} hechas hoy",
+    "trackerError": "No se pudo guardar. Inténtalo de nuevo.",
+    "tickAria": "Marcar como hecho: {title}",
+    "categories": {
+      "diet": "Alimentación",
+      "lifestyle": "Estilo de vida",
+      "mindset": "Mentalidad"
+    },
+    "supplementNote": "Los suplementos nunca dan puntos. Consulta con tu médico antes de tomar cualquiera.",
+    "fullCircleHint": "Marca una ficha de cada categoría para el bonus Círculo completo.",
+    "challengesTitle": "Retos de la semana",
+    "challengesResets": "Retos nuevos cada lunes.",
+    "challengeProgress": "{progress} / {target}",
+    "challengeDone": "Hecho",
+    "challengeReward": "+{xp, plural, one {# pétalo} other {# pétalos}}",
+    "challenges": {
+      "checkin_3": {
+        "title": "Registro en 3 días",
+        "description": "Anota cómo te sientes en 3 días distintos esta semana."
+      },
+      "checkin_5": {
+        "title": "Registro en 5 días",
+        "description": "Anota cómo te sientes en 5 días distintos esta semana."
+      },
+      "diet_10": {
+        "title": "10 logros de alimentación",
+        "description": "Marca 10 fichas de alimentación de tu plan esta semana."
+      },
+      "diet_days_5": {
+        "title": "Come según tu plan, 5 días",
+        "description": "Marca al menos una ficha de alimentación en 5 días distintos."
+      },
+      "lifestyle_8": {
+        "title": "8 logros de estilo de vida",
+        "description": "Marca 8 fichas de estilo de vida de tu plan esta semana."
+      },
+      "mindset_6": {
+        "title": "6 logros de mentalidad",
+        "description": "Marca 6 fichas de mentalidad de tu plan esta semana."
+      },
+      "full_circle_3": {
+        "title": "Círculo completo, 3 veces",
+        "description": "Marca una ficha de alimentación, una de estilo de vida y una de mentalidad el mismo día, tres veces."
+      },
+      "read_1": {
+        "title": "Aprende algo nuevo",
+        "description": "Termina un artículo de Aprender esta semana."
+      },
+      "journal_3": {
+        "title": "Diario en 3 días",
+        "description": "Escribe en tu diario en 3 días distintos."
+      },
+      "open_5": {
+        "title": "Aparece 5 días",
+        "description": "Abre Aunty Mel en 5 días distintos."
+      }
+    },
+    "badgesTitle": "Insignias",
+    "badgeNames": {
+      "streak": "Racha",
+      "checkins": "Registros",
+      "diet": "Alimentación",
+      "lifestyle": "Estilo de vida",
+      "mindset": "Mentalidad",
+      "full_circle": "Círculo completo",
+      "learner": "Curiosa",
+      "challenger": "Retadora",
+      "ambassador": "Embajadora"
+    },
+    "tiers": {
+      "bronze": "Bronce",
+      "silver": "Plata",
+      "gold": "Oro",
+      "platinum": "Platino"
+    },
+    "badgeNext": "{count} / {needed} para {tier}",
+    "badgeMax": "Nivel máximo alcanzado",
+    "badgeLocked": "Aún no conseguida",
+    "leaderboardTitle": "Clasificación",
+    "scopeWeek": "Esta semana",
+    "scopeAll": "Histórica",
+    "lbEmpty": "Todavía no hay nadie en la clasificación. ¡Sé la primera!",
+    "lbYou": "Tú",
+    "lbJoinTitle": "Únete a la clasificación",
+    "lbJoinBody": "Está desactivada hasta que la actives. Los demás solo ven tu apodo y tus pétalos, nunca tu nombre, tus síntomas ni nada sobre tu salud.",
+    "lbNickname": "Apodo",
+    "lbPlaceholder": "p. ej. Rosa Sol",
+    "lbNicknameHelp": "3 a 20 letras, números, espacios, - o _",
+    "lbJoin": "Unirme",
+    "lbLeave": "Salir de la clasificación",
+    "lbOn": "Estás en la clasificación como {nickname}.",
+    "lbErrors": {
+      "format": "Usa de 3 a 20 letras, números, espacios, - o _.",
+      "reserved": "Ese apodo no está disponible. Elige otro.",
+      "taken": "Alguien ya tiene ese apodo.",
+      "nickname_required": "Elige primero un apodo.",
+      "generic": "No se pudo guardar. Inténtalo de nuevo."
+    },
+    "howTitle": "Cómo ganar pétalos",
+    "howOpen": "Abrir la aplicación cada día",
+    "howCheckin": "Registro diario",
+    "howTick": "Marcar una ficha del plan (hasta {cap, plural, one {# pétalo} other {# pétalos}} al día por categoría)",
+    "howFullCircle": "Bonus Círculo completo",
+    "howJournal": "Escribir en tu diario",
+    "howArticle": "Terminar un artículo",
+    "howChallenge": "Completar un reto semanal",
+    "howReferral": "Una amiga se une ({joined, plural, one {# pétalo} other {# pétalos}}) y se suscribe ({subscribed, plural, one {# pétalo} other {# pétalos}})",
+    "howFeelings": "Un registro da los mismos pétalos en un día difícil que en uno bueno.",
+    "referralNote": "Tus meses gratis por invitar funcionan exactamente igual que antes. Los pétalos se suman aparte.",
+    "toast": {
+      "xp": "+{xp, plural, one {# pétalo} other {# pétalos}}",
+      "levelUp": "¡Subes de nivel! Ahora eres nivel {level}",
+      "badge": "Nueva insignia: {badge} ({tier})",
+      "challenge": "Reto completado: {title}",
+      "milestone": "¡Racha de {days} días! Pétalos extra",
+      "restDay": "Un día de descanso mantuvo tu racha. ¡Bienvenida de nuevo!",
+      "dismiss": "Cerrar",
+      "points": {
+        "diet": "+{xp} Nutras",
+        "lifestyle": "+{xp} puntos de vitalidad",
+        "mindset": "+{xp} puntos de aura"
+      }
+    },
+    "article": {
+      "markRead": "He terminado este artículo",
+      "saved": "Guardado. Gracias por leer."
+    },
+    "dash": {
+      "title": "Tu progreso",
+      "cta": "Ver insignias y retos"
+    },
+    "pointsHeading": "Tus puntos",
+    "points": {
+      "diet": "Nutras",
+      "lifestyle": "Puntos de vitalidad",
+      "mindset": "Puntos de aura"
+    },
+    "pointsCount": {
+      "diet": "{count} Nutras",
+      "lifestyle": "{count} puntos de vitalidad",
+      "mindset": "{count} puntos de aura"
+    },
+    "avatar": {
+      "alt": "Tu avatar, nivel {level}, {stars} estrellas reunidas",
+      "customise": "Viste a tu avatar",
+      "save": "Guardar mi avatar",
+      "growHelp": "Tu avatar brilla y destella más a medida que subes de nivel, y su tiara o cinturón reúne una estrella por cada insignia que consigas.",
+      "starsLine": "{stars, plural, one {# estrella reunida} other {# estrellas reunidas}}",
+      "groups": {
+        "skin": "Tono de piel",
+        "hairStyle": "Peinado",
+        "hairColor": "Color de pelo",
+        "outfit": "Color de la ropa",
+        "accessory": "Accesorio"
+      },
+      "options": {
+        "skin": {
+          "tone1": "Tono 1",
+          "tone2": "Tono 2",
+          "tone3": "Tono 3",
+          "tone4": "Tono 4",
+          "tone5": "Tono 5",
+          "tone6": "Tono 6",
+          "tone7": "Tono 7",
+          "tone8": "Tono 8"
+        },
+        "hairStyle": {
+          "short": "Corto",
+          "bob": "Media melena",
+          "long": "Largo",
+          "curly": "Rizado",
+          "bun": "Moño",
+          "wrap": "Pañuelo"
+        },
+        "hairColor": {
+          "black": "Negro",
+          "brown": "Castaño",
+          "auburn": "Cobrizo",
+          "blonde": "Rubio",
+          "grey": "Gris",
+          "silver": "Plateado",
+          "plum": "Ciruela"
+        },
+        "outfit": {
+          "pink": "Rosa vivo",
+          "coral": "Coral",
+          "peach": "Melocotón",
+          "sun": "Sol",
+          "orchid": "Orquídea",
+          "plum": "Ciruela"
+        },
+        "accessory": {
+          "tiara": "Tiara",
+          "belt": "Cinturón"
+        }
+      }
+    },
+    "hero": {
+      "xpChip": "+{xp, plural, one {# pétalo} other {# pétalos}}",
+      "toLevel": "{xp, plural, one {# pétalo} other {# pétalos}} para el nivel {level}",
+      "ringLabel": "Nivel {level}. {percent} % del camino al nivel {next}."
+    },
+    "firstDays": {
+      "title": "Tus primeros días",
+      "progress": "{done} de {total} hechos",
+      "done": "hecho",
+      "xp": "+{xp, plural, one {# pétalo} other {# pétalos}}",
+      "steps": {
+        "intake": "Cuéntanos sobre ti",
+        "checkin": "Registra cómo te sientes hoy",
+        "try": "Prueba una cosa de tu plan",
+        "read": "Lee una guía corta"
+      }
+    },
+    "levelUp": {
+      "heading": "Has llegado al nivel {level}",
+      "body": "Así es presentarse cada día. Bien hecho.",
+      "newTitle": "Has ganado un nuevo título: {title}.",
+      "cta": "Seguir"
+    },
+    "returnPrompt": {
+      "day2": {
+        "title": "Bienvenida de nuevo. Ayer fue el primer día.",
+        "body": "El registro de hoy lleva alrededor de un minuto y te acerca al nivel {level}."
+      },
+      "back": {
+        "title": "Qué bueno verte.",
+        "body": "No hace falta hacer nada extra. Un registro y vuelves a estar en marcha."
+      }
+    }
   }
 }

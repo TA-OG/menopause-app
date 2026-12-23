@@ -3,6 +3,9 @@ import { createClient } from '@/lib/supabase/server'
 import { getUserAccess } from '@/lib/access'
 import { sanitizeError } from '@/lib/sanitize-error'
 import { rateLimit } from '@/lib/rate-limit'
+import { createAdminClient } from '@/lib/supabase/admin'
+import { isPlausibleLocalDate } from '@/lib/gamification'
+import { safeRecordActivity } from '@/lib/gamification-server'
 import { withMonitoring, recordEvent } from '@/lib/monitoring'
 import { z } from 'zod'
 
@@ -41,7 +44,16 @@ async function postHandler(request: NextRequest) {
 
     if (error) throw error
 
-    return NextResponse.json({ data }, { status: 201 })
+    // The page sends her own calendar day in a header (not the body, which is
+    // inserted into the table). Missing or implausible → no reward, same save.
+    const localDate = request.headers.get('x-local-date')
+    const reward = parsed.data.content.trim() !== '' && isPlausibleLocalDate(localDate)
+      ? await safeRecordActivity(
+          createAdminClient(), user.id, { kind: 'journal' }, localDate, '/api/journal'
+        )
+      : null
+
+    return NextResponse.json({ data, reward }, { status: 201 })
   } catch (err) {
     await recordEvent({
       type: 'error', route: '/api/journal', method: 'POST', status: 500,
