@@ -43,6 +43,35 @@
   }
 }
 
+/* Visible keyboard focus everywhere (at least 3:1 on white and cream). */
+:focus-visible {
+  outline: 3px solid #a63d82;
+  outline-offset: 2px;
+}
+
+/* Form field edges must be visible (3:1). The longer selector beats utilities. */
+input:not([type='checkbox']):not([type='radio']):not([type='range']),
+select,
+textarea {
+  border-color: #858b96;
+}
+
+/* iOS zooms the page when a focused field is under 16px. Pinch-zoom is allowed
+   now, so keep fields at 16px on touch screens. */
+@media (pointer: coarse) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  select:not([data-compact]),
+  textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* Placeholder text readable too (4.5:1); Tailwind's default grey is not. */
+input::placeholder,
+textarea::placeholder {
+  color: #646b78;
+}
+
 /* Avatar twinkle (components/gamification/Avatar.tsx). Switched off for anyone
    who has asked their device to reduce motion. */
 @keyframes am-twinkle {

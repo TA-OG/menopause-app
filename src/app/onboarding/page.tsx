@@ -67,6 +67,7 @@ function OptionButton({
       type="button"
       onClick={onClick}
       disabled={disabled}
+      aria-pressed={selected}
       translate={noTranslate ? 'no' : undefined}
       className={`w-full text-left px-4 py-3 rounded-2xl border text-sm font-medium transition-all ${
         selected
@@ -282,7 +283,7 @@ export default function OnboardingPage() {
         {showProgress && (
           <div className="mb-8">
             <div className="flex items-center justify-between mb-2">
-              <button onClick={back} className="text-sm text-gray-400 hover:text-gray-600 font-medium">
+              <button type="button" onClick={back} className="min-h-11 pr-4 text-sm text-gray-500 hover:text-gray-700 font-medium">
                 {t('ui.back')}
               </button>
               <span className="text-xs text-gray-400">{progress}%</span>
@@ -333,7 +334,7 @@ export default function OnboardingPage() {
               ))}
             </div>
             {step.skippable && (
-              <button type="button" onClick={next} className="w-full text-sm text-gray-400 py-1">
+              <button type="button" onClick={next} className="w-full min-h-11 text-sm text-gray-500">
                 {t('ui.skip')}
               </button>
             )}
@@ -408,9 +409,12 @@ function MultiStep({
           )
         })}
       </div>
+      {!meetsMin && (
+        <p className="text-sm text-gray-500 text-center">{t('ui.pickOne')}</p>
+      )}
       <PrimaryButton label={step.ctaLabel ?? t('ui.continue')} onClick={next} disabled={!meetsMin} />
       {step.skippable && (
-        <button type="button" onClick={next} className="w-full text-sm text-gray-400 py-1">
+        <button type="button" onClick={next} className="w-full min-h-11 text-sm text-gray-500">
           {t('ui.skip')}
         </button>
       )}
@@ -537,6 +541,7 @@ function ContinentStep({
           <button
             key={opt.value}
             type="button"
+            aria-pressed={answers.continent === opt.value}
             onClick={() => {
               setAnswers((a) => ({ ...a, continent: opt.value, heritage: [] }))
               next()
@@ -552,7 +557,7 @@ function ContinentStep({
           </button>
         ))}
       </div>
-      <button type="button" onClick={next} className="w-full text-sm text-gray-400 py-1">
+      <button type="button" onClick={next} className="w-full min-h-11 text-sm text-gray-500">
         {t('ui.skip')}
       </button>
     </div>
@@ -596,6 +601,7 @@ function HeritageStep({
                 <button
                   key={opt.value}
                   type="button"
+                  aria-pressed={heritage.includes(opt.value)}
                   onClick={() => toggleMulti('heritage', opt.value)}
                   className={`w-full text-left px-3 py-2.5 rounded-xl border text-sm transition-all ${
                     heritage.includes(opt.value)
@@ -625,7 +631,7 @@ function HeritageStep({
         }
         onClick={next}
       />
-      <button type="button" onClick={next} className="w-full text-sm text-gray-400 py-1">
+      <button type="button" onClick={next} className="w-full min-h-11 text-sm text-gray-500">
         {t('ui.skip')}
       </button>
     </div>
@@ -701,7 +707,7 @@ function LocationStep({
       </div>
 
       <PrimaryButton label={t('ui.continue')} onClick={next} />
-      <button type="button" onClick={next} className="w-full text-sm text-gray-400 py-1">
+      <button type="button" onClick={next} className="w-full min-h-11 text-sm text-gray-500">
         {t('ui.skip')}
       </button>
     </div>

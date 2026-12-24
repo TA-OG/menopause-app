@@ -187,6 +187,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Choose at least one to continue",
       "back": "← Back",
       "continue": "Continue",
       "skip": "Skip this question"
