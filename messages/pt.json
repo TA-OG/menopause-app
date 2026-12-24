@@ -779,6 +779,7 @@
     "body": "Sem ligação à internet. O seu diário e os seus registos serão sincronizados quando voltar a estar online."
   },
   "Landing": {
+    "meetPamela": "Conheça a Pamela",
     "signIn": "Iniciar sessão",
     "getStarted": "Começar grátis",
     "manifesto1": "Há coisas que sempre passaram de mulher para mulher — em voz baixa, com cuidado, por vezes nada. A menopausa era uma das do <em>nada</em>. O laço entre mãe e filha carrega tanto, mas nem sempre isto. Demasiada história. Demasiado a proteger.",
@@ -1332,5 +1333,15 @@
     "badgesHelp": "Pequenos prémios para juntar",
     "boardHelp": "Só aparece se decidir participar",
     "howHelp": "O que lhe dá pétalas"
+  },
+  "Pamela": {
+    "title": "Sobre a Pamela",
+    "headline": "Coach de saúde da mulher especializada em menopausa",
+    "educationTitle": "Formação",
+    "groups": {
+      "womensHealth": "Saúde da mulher e menopausa",
+      "coaching": "Formação em coaching e terapias",
+      "degreeFitness": "Licenciatura e fitness"
+    }
   }
 }

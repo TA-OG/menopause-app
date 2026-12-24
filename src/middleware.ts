@@ -11,7 +11,7 @@ import {
 
 const PROTECTED_ROUTES = ['/dashboard','/my-plan','/symptom-checkin','/journal','/learn','/profile','/pay','/onboarding']
 const AUTH_ROUTES = ['/auth/sign-in', '/auth/sign-up']
-const PUBLIC_ROUTES = ['/waitlist', '/terms', '/privacy', '/support', '/data-deletion', '/cookies', '/accessibility', '/offline']
+const PUBLIC_ROUTES = ['/waitlist', '/terms', '/privacy', '/support', '/data-deletion', '/cookies', '/accessibility', '/offline', '/pamela']
 
 const LOCALE_COOKIE = 'NEXT_LOCALE'
 const LOCALE_AUTO_COOKIE = 'NEXT_LOCALE_AUTO'

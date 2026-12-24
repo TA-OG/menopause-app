@@ -77,6 +77,11 @@ export default async function LandingPage() {
 
         {/* Disclaimer */}
         <p className="text-xs text-center text-gray-400 leading-relaxed">{t('disclaimer')}</p>
+        <p className="mt-4 text-center text-sm">
+          <Link href="/pamela" className="text-brand-600 font-medium hover:underline">
+            {t('meetPamela')}
+          </Link>
+        </p>
       </section>
     </main>
   )
