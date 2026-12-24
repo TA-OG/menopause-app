@@ -778,6 +778,7 @@
     "body": "Pas de connexion Internet. Votre journal et vos suivis se synchroniseront dès que vous serez de nouveau en ligne."
   },
   "Landing": {
+    "meetPamela": "Découvrez Pamela",
     "signIn": "Se connecter",
     "getStarted": "Commencer gratuitement",
     "manifesto1": "Certaines choses se sont toujours transmises entre femmes — discrètement, avec précaution, et parfois pas du tout. La ménopause faisait partie du <em>pas du tout</em>. Le lien mère-fille porte tant de choses, mais pas toujours celle-ci. Trop d’histoire. Trop à protéger.",
@@ -1314,6 +1315,16 @@
         "title": "Contente de vous revoir.",
         "body": "Inutile de faire quoi que ce soit en plus. Un suivi, et c'est reparti."
       }
+    }
+  },
+  "Pamela": {
+    "title": "À propos de Pamela",
+    "headline": "Coach en santé des femmes, spécialisée dans la ménopause",
+    "educationTitle": "Études et formations",
+    "groups": {
+      "womensHealth": "Santé des femmes et ménopause",
+      "coaching": "Formations en coaching et en thérapie",
+      "degreeFitness": "Diplôme universitaire et fitness"
     }
   }
 }

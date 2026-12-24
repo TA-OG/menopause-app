@@ -778,6 +778,7 @@
     "body": "No internet connection. Your journal and check-ins will sync when you’re back online."
   },
   "Landing": {
+    "meetPamela": "Meet Pamela",
     "signIn": "Sign in",
     "getStarted": "Get started free",
     "manifesto1": "There are things that have always been passed between women — quietly, carefully, sometimes not at all. Menopause was one of the <em>not at all</em>. The mother-daughter bond carries so much, but not always this. Too much history. Too much to protect.",
@@ -1314,6 +1315,16 @@
         "title": "Good to see you.",
         "body": "No need to do anything extra. One check-in and you're going again."
       }
+    }
+  },
+  "Pamela": {
+    "title": "About Pamela",
+    "headline": "Women’s health coach specialising in menopause",
+    "educationTitle": "Education and training",
+    "groups": {
+      "womensHealth": "Women’s health and menopause",
+      "coaching": "Coaching and therapeutic training",
+      "degreeFitness": "Degree and fitness"
     }
   }
 }

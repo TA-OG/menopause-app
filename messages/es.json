@@ -778,6 +778,7 @@
     "body": "No hay conexión a internet. Tu diario y tus registros se sincronizarán cuando vuelvas a estar en línea."
   },
   "Landing": {
+    "meetPamela": "Conoce a Pamela",
     "signIn": "Iniciar sesión",
     "getStarted": "Empieza gratis",
     "manifesto1": "Hay cosas que siempre se han transmitido entre mujeres — en voz baja, con cuidado, y a veces nada en absoluto. La menopausia era una de las de <em>nada en absoluto</em>. El vínculo entre madre e hija lleva tanto consigo, pero no siempre esto. Demasiada historia. Demasiado que proteger.",
@@ -1314,6 +1315,16 @@
         "title": "Qué bueno verte.",
         "body": "No hace falta hacer nada extra. Un registro y vuelves a estar en marcha."
       }
+    }
+  },
+  "Pamela": {
+    "title": "Sobre Pamela",
+    "headline": "Coach de salud femenina especializada en menopausia",
+    "educationTitle": "Formación",
+    "groups": {
+      "womensHealth": "Salud de la mujer y menopausia",
+      "coaching": "Formación en coaching y terapias",
+      "degreeFitness": "Grado universitario y fitness"
     }
   }
 }

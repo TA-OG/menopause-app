@@ -778,6 +778,7 @@
     "body": "Keine Internetverbindung. Dein Tagebuch und deine Check-ins werden synchronisiert, sobald du wieder online bist."
   },
   "Landing": {
+    "meetPamela": "Lerne Pamela kennen",
     "signIn": "Anmelden",
     "getStarted": "Kostenlos starten",
     "manifesto1": "Manche Dinge wurden schon immer von Frau zu Frau weitergegeben — leise, behutsam, manchmal gar nicht. Die Wechseljahre gehörten zum <em>gar nicht</em>. Die Bindung zwischen Mutter und Tochter trägt so viel, aber nicht immer das. Zu viel Geschichte. Zu viel zu schützen.",
@@ -1314,6 +1315,16 @@
         "title": "Schön, dich zu sehen.",
         "body": "Du musst nichts extra tun. Ein Check-in, und du bist wieder dabei."
       }
+    }
+  },
+  "Pamela": {
+    "title": "Über Pamela",
+    "headline": "Coach für Frauengesundheit mit Schwerpunkt Menopause",
+    "educationTitle": "Ausbildung und Qualifikationen",
+    "groups": {
+      "womensHealth": "Frauengesundheit und Menopause",
+      "coaching": "Coaching- und Therapieausbildungen",
+      "degreeFitness": "Studium und Fitness"
     }
   }
 }
