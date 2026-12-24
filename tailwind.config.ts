@@ -9,6 +9,18 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // Text colours darkened to reach WCAG 4.5:1 on white, cream and the
+      // pale brand tints. Text only: borders and fills keep their own shades.
+      textColor: {
+        gray: { 400: '#646b78', 500: '#565d69' },
+        brand: { 500: '#a63d82', 600: '#a63d82' },
+        red: { 500: '#c81e1e', 600: '#c81e1e' },
+        green: { 600: '#137a37' },
+        amber: { 600: '#a84f08' },
+      },
+      ringColor: {
+        brand: { 200: '#a63d82', 300: '#a63d82' },
+      },
       colors: {
         brand: {
           50:  '#fef0f8',
@@ -31,7 +43,7 @@ const config: Config = {
           300: '#ff8fa0',
           400: '#f5637e',
           500: '#ec5473', // coral accent
-          600: '#d93b5b',
+          600: '#cc3055',
           700: '#b82a49',
           800: '#97233b',
           900: '#7e2034',

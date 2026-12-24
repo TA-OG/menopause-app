@@ -187,6 +187,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Choisissez au moins une réponse pour continuer",
       "back": "← Retour",
       "continue": "Continuer",
       "skip": "Passer cette question"

@@ -364,6 +364,8 @@ export const STEPS: OnboardingStep[] = [
     subtitle:
       'This keeps your plan safe — we use it to flag supplements or advice to check with your GP first. Select all that apply.',
     choices: MEDICAL_FLAG_CHOICES,
+    // She must answer, even with "None of these": a blank is not a "no".
+    minSelect: 1,
   },
 
   // ── Heritage & location (bespoke steps) ─────────────────────────────────────
