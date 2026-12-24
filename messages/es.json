@@ -187,6 +187,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Elige al menos una opción para continuar",
       "back": "← Atrás",
       "continue": "Continuar",
       "skip": "Saltar esta pregunta"
@@ -1083,10 +1084,10 @@
     "streakBest": "Mejor: {count, plural, one {# día} other {# días}}",
     "restDays": "{count, plural, one {# día de descanso} other {# días de descanso}} guardados",
     "restDaysHelp": "Un día de descanso cubre automáticamente un día perdido, así que un mal día nunca termina tu racha. Ganas uno a los 7, 30 y 100 días.",
-    "trackerTitle": "Plan de hoy",
-    "trackerSubtitle": "Marca lo que has hecho hoy. Aquí solo aparecen las fichas de tu propio plan.",
+    "trackerTitle": "¿Qué has hecho hoy?",
+    "trackerSubtitle": "Marca la casilla de lo que hayas hecho. Cada marca te da pétalos 🌸, en las 5 primeras de cada grupo. No hace falta hacerlo todo.",
     "trackerEmpty": "Tu plan aparecerá aquí cuando esté listo.",
-    "trackerDone": "{done} de {total} hechas hoy",
+    "trackerDone": "{done} hecho(s) hoy",
     "trackerError": "No se pudo guardar. Inténtalo de nuevo.",
     "tickAria": "Marcar como hecho: {title}",
     "categories": {
@@ -1315,7 +1316,23 @@
         "title": "Qué bueno verte.",
         "body": "No hace falta hacer nada extra. Un registro y vuelves a estar en marcha."
       }
-    }
+    },
+    "intro": "Esta página sirve para anotar las pequeñas cosas que has hecho para cuidarte.",
+    "petalsExplain": "Los pétalos son puntos que ganas por cuidarte. Si reúnes suficientes, subes de nivel.",
+    "currencies": "Las marcas también suman Nutras (alimentación), puntos de Vitalidad (estilo de vida) y puntos de Aura (mentalidad).",
+    "showMore": "{count, plural, one {Ver # más} other {Ver # más}}",
+    "showFewer": "Ver menos",
+    "readMore": "¿Qué es esto?",
+    "readMoreAria": "Leer sobre: {title}",
+    "help_diet": "Comida y bebida",
+    "help_lifestyle": "Movimiento, sueño y hábitos diarios",
+    "help_mindset": "Pensamientos y emociones",
+    "moreTitle": "Más para descubrir",
+    "streakHelp": "Cuántos días has hecho algo",
+    "challengesHelp": "Tres pequeños objetivos para esta semana",
+    "badgesHelp": "Pequeños premios que vas reuniendo",
+    "boardHelp": "Solo apareces si decides unirte",
+    "howHelp": "Qué te da pétalos"
   },
   "Pamela": {
     "title": "Sobre Pamela",

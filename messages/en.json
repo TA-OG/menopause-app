@@ -187,6 +187,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Choose at least one to continue",
       "back": "← Back",
       "continue": "Continue",
       "skip": "Skip this question"
@@ -1083,10 +1084,10 @@
     "streakBest": "Best: {count, plural, one {# day} other {# days}}",
     "restDays": "{count, plural, one {# rest day} other {# rest days}} saved",
     "restDaysHelp": "A rest day covers one missed day automatically, so a rough day never ends your streak. You earn one at 7, 30 and 100 days.",
-    "trackerTitle": "Today's plan",
-    "trackerSubtitle": "Tick off what you did today. Only cards from your own plan appear here.",
+    "trackerTitle": "What did you do today?",
+    "trackerSubtitle": "Tap the box next to anything you did. Each tick gives you petals 🌸, for your first 5 ticks in each group. You do not need to do them all.",
     "trackerEmpty": "Your plan will appear here once it is ready.",
-    "trackerDone": "{done} of {total} done today",
+    "trackerDone": "{done} done today",
     "trackerError": "Couldn't save that. Please try again.",
     "tickAria": "Mark as done: {title}",
     "categories": {
@@ -1315,7 +1316,23 @@
         "title": "Good to see you.",
         "body": "No need to do anything extra. One check-in and you're going again."
       }
-    }
+    },
+    "intro": "This page is for noting the small things you did to look after yourself.",
+    "petalsExplain": "Petals are points you collect for looking after yourself. Collect enough and you go up a level.",
+    "currencies": "Ticks also add up as Nutras (diet), Vitality points (lifestyle) and Aura points (mindset).",
+    "showMore": "{count, plural, one {Show # more} other {Show # more}}",
+    "showFewer": "Show fewer",
+    "readMore": "What is this?",
+    "readMoreAria": "Read about: {title}",
+    "help_diet": "Food and drink",
+    "help_lifestyle": "Moving, sleeping and daily habits",
+    "help_mindset": "Thoughts and feelings",
+    "moreTitle": "More to explore",
+    "streakHelp": "How many days you have done something",
+    "challengesHelp": "Three small goals for this week",
+    "badgesHelp": "Little awards you collect",
+    "boardHelp": "Only shows you if you choose to join",
+    "howHelp": "What gives you petals"
   },
   "Pamela": {
     "title": "About Pamela",

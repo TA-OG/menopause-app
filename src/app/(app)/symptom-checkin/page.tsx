@@ -67,7 +67,7 @@ function SymptomRow({
 }) {
   const t = useTranslations('Checkin')
   return (
-    <div className="flex items-center justify-between py-2">
+    <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2">
       <span className="text-sm text-gray-700 flex-1">{label}</span>
       <div className="flex gap-1">
         {[1, 2, 3, 4, 5].map((v) => (
@@ -77,7 +77,7 @@ function SymptomRow({
             onClick={() => onChange(severity === v ? null : v)}
             aria-pressed={severity === v}
             aria-label={t('severityAria', { label, value: v })}
-            className={`w-8 h-8 rounded-full text-xs font-bold transition-all ${
+            className={`w-11 h-11 rounded-full text-xs font-bold transition-all ${
               severity === v
                 ? 'bg-brand-900 text-white'
                 : 'bg-gray-100 text-gray-400 hover:bg-brand-100'

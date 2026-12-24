@@ -187,6 +187,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Choisissez au moins une réponse pour continuer",
       "back": "← Retour",
       "continue": "Continuer",
       "skip": "Passer cette question"
@@ -1083,10 +1084,10 @@
     "streakBest": "Record : {count, plural, one {# jour} other {# jours}}",
     "restDays": "{count, plural, one {# jour de repos} other {# jours de repos}} en réserve",
     "restDaysHelp": "Un jour de repos couvre automatiquement un jour manqué : une mauvaise journée ne met jamais fin à votre série. Vous en gagnez un à 7, 30 et 100 jours.",
-    "trackerTitle": "Programme du jour",
-    "trackerSubtitle": "Cochez ce que vous avez fait aujourd'hui. Seules les fiches de votre propre programme apparaissent ici.",
+    "trackerTitle": "Qu’avez-vous fait aujourd’hui ?",
+    "trackerSubtitle": "Cochez la case à côté de ce que vous avez fait. Chaque case cochée vous donne des pétales 🌸, pour les 5 premières de chaque groupe. Inutile de tout faire.",
     "trackerEmpty": "Votre programme apparaîtra ici dès qu’il sera prêt.",
-    "trackerDone": "{done} sur {total} faits aujourd’hui",
+    "trackerDone": "{done} fait(s) aujourd’hui",
     "trackerError": "Impossible d'enregistrer. Veuillez réessayer.",
     "tickAria": "Marquer comme fait : {title}",
     "categories": {
@@ -1315,7 +1316,23 @@
         "title": "Contente de vous revoir.",
         "body": "Inutile de faire quoi que ce soit en plus. Un suivi, et c'est reparti."
       }
-    }
+    },
+    "intro": "Cette page sert à noter les petites choses que vous avez faites pour prendre soin de vous.",
+    "petalsExplain": "Les pétales sont des points que vous gagnez en prenant soin de vous. Avec assez de pétales, vous montez d’un niveau.",
+    "currencies": "Les cases cochées s’ajoutent aussi à vos Nutras (alimentation), points Vitalité (mode de vie) et points Aura (état d’esprit).",
+    "showMore": "{count, plural, one {Voir # de plus} other {Voir # de plus}}",
+    "showFewer": "Voir moins",
+    "readMore": "De quoi s’agit-il ?",
+    "readMoreAria": "Lire : {title}",
+    "help_diet": "Manger et boire",
+    "help_lifestyle": "Bouger, dormir et habitudes du quotidien",
+    "help_mindset": "Pensées et émotions",
+    "moreTitle": "À découvrir aussi",
+    "streakHelp": "Le nombre de jours où vous avez fait quelque chose",
+    "challengesHelp": "Trois petits objectifs pour la semaine",
+    "badgesHelp": "De petites récompenses à collectionner",
+    "boardHelp": "Vous n’y apparaissez que si vous le souhaitez",
+    "howHelp": "Ce qui vous donne des pétales"
   },
   "Pamela": {
     "title": "À propos de Pamela",

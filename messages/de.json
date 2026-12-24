@@ -187,6 +187,7 @@
   },
   "Onboarding": {
     "ui": {
+      "pickOne": "Wähle mindestens eine Antwort, um fortzufahren",
       "back": "← Zurück",
       "continue": "Weiter",
       "skip": "Frage überspringen"
@@ -1083,10 +1084,10 @@
     "streakBest": "Rekord: {count, plural, one {# Tag} other {# Tage}}",
     "restDays": "{count, plural, one {# Ruhetag} other {# Ruhetage}} gespart",
     "restDaysHelp": "Ein Ruhetag deckt automatisch einen verpassten Tag ab, sodass ein schlechter Tag deine Serie nie beendet. Du verdienst einen bei 7, 30 und 100 Tagen.",
-    "trackerTitle": "Plan für heute",
-    "trackerSubtitle": "Hake ab, was du heute getan hast. Hier erscheinen nur Karten aus deinem eigenen Plan.",
+    "trackerTitle": "Was hast du heute gemacht?",
+    "trackerSubtitle": "Tippe auf das Kästchen neben allem, was du gemacht hast. Jeder Haken bringt dir Blütenblätter 🌸, bei den ersten 5 Haken jeder Gruppe. Du musst nicht alles schaffen.",
     "trackerEmpty": "Dein Plan erscheint hier, sobald er fertig ist.",
-    "trackerDone": "{done} von {total} heute erledigt",
+    "trackerDone": "Heute {done} erledigt",
     "trackerError": "Konnte nicht gespeichert werden. Bitte versuche es erneut.",
     "tickAria": "Als erledigt markieren: {title}",
     "categories": {
@@ -1315,7 +1316,23 @@
         "title": "Schön, dich zu sehen.",
         "body": "Du musst nichts extra tun. Ein Check-in, und du bist wieder dabei."
       }
-    }
+    },
+    "intro": "Auf dieser Seite hältst du die kleinen Dinge fest, die du für dich getan hast.",
+    "petalsExplain": "Blütenblätter sind Punkte, die du sammelst, wenn du gut für dich sorgst. Mit genug davon steigst du eine Stufe auf.",
+    "currencies": "Haken zählen auch als Nutras (Ernährung), Vitalitätspunkte (Lebensstil) und Aura-Punkte (Einstellung).",
+    "showMore": "{count, plural, one {# weiteres zeigen} other {# weitere zeigen}}",
+    "showFewer": "Weniger zeigen",
+    "readMore": "Was ist das?",
+    "readMoreAria": "Mehr lesen über: {title}",
+    "help_diet": "Essen und Trinken",
+    "help_lifestyle": "Bewegung, Schlaf und Alltag",
+    "help_mindset": "Gedanken und Gefühle",
+    "moreTitle": "Mehr entdecken",
+    "streakHelp": "An wie vielen Tagen du etwas gemacht hast",
+    "challengesHelp": "Drei kleine Ziele für diese Woche",
+    "badgesHelp": "Kleine Auszeichnungen zum Sammeln",
+    "boardHelp": "Du erscheinst nur, wenn du mitmachst",
+    "howHelp": "Wofür es Blütenblätter gibt"
   },
   "Pamela": {
     "title": "Über Pamela",
