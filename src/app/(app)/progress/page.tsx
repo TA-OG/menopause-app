@@ -39,6 +39,31 @@ const TIER_STYLES: Record<Tier, string> = {
 const GROUP_STYLES = (group: BadgeDef['group']) =>
   group === 'general' ? 'border-gray-200' : CATEGORY_STYLES[group as XpCategory].ring
 
+/** A closed-by-default section: one tap to open, named and explained in plain words. */
+function Fold({
+  icon, title, help, open, children,
+}: {
+  icon: string
+  title: string
+  help: string
+  open?: boolean
+  children: React.ReactNode
+}) {
+  return (
+    <details open={open} className="group rounded-2xl border border-gray-200 bg-white">
+      <summary className="flex min-h-16 cursor-pointer list-none items-center gap-3 p-4 [&::-webkit-details-marker]:hidden">
+        <span aria-hidden="true" className="text-2xl">{icon}</span>
+        <span className="flex-1">
+          <span className="block text-base font-bold text-brand-900">{title}</span>
+          <span className="block text-sm text-gray-600">{help}</span>
+        </span>
+        <span aria-hidden="true" className="text-brand-700 group-open:rotate-180">▼</span>
+      </summary>
+      <div className="space-y-3 border-t border-gray-100 p-4">{children}</div>
+    </details>
+  )
+}
+
 export default async function ProgressPage({
   searchParams,
 }: {
@@ -83,7 +108,10 @@ export default async function ProgressPage({
 
   return (
     <div className="space-y-6 py-4">
-      <h1 className="text-2xl font-bold text-brand-900">{t('title')}</h1>
+      <div>
+        <h1 className="text-2xl font-bold text-brand-900">{t('title')}</h1>
+        <p className="mt-1 text-base text-gray-700">{t('intro')}</p>
+      </div>
 
       {/* Level */}
       <section className="rounded-2xl bg-brand-900 p-5 text-white">
@@ -108,31 +136,21 @@ export default async function ProgressPage({
           {' · '}
           {t('xpWeek', { xp: summary.weekXp })}
         </p>
+        <p className="mt-2 text-base text-white">{t('petalsExplain')}</p>
       </section>
 
-      {/* Three point currencies, one per plan category */}
-      <section aria-labelledby="points-heading" className="space-y-2">
-        <h2 id="points-heading" className="sr-only">{t('pointsHeading')}</h2>
-        <ul className="grid grid-cols-3 gap-2">
-          {XP_CATEGORIES.map((category) => {
-            const style = CATEGORY_STYLES[category]
-            return (
-              <li
-                key={category}
-                className={`rounded-2xl border p-3 text-center ${style.ring} ${style.soft}`}
-              >
-                <p aria-hidden="true" className="text-2xl">{style.emoji}</p>
-                <p className={`text-xl font-bold tabular-nums ${style.text}`}>{summary.points[category]}</p>
-                <p className={`text-xs font-semibold ${style.text}`}>{t(`points.${category}`)}</p>
-              </li>
-            )
-          })}
-        </ul>
-      </section>
+      {/* Daily plan / diet tracker */}
+      <PlanTracker
+        today={today}
+        groups={groups}
+        initialDone={Array.from(ticks)}
+        points={summary.points}
+      />
 
-      {/* Streak */}
-      <section aria-labelledby="streak-heading" className="rounded-2xl border border-orange-200 bg-orange-50 p-5">
-        <h2 id="streak-heading" className="sr-only">{t('streakHeading')}</h2>
+      <section aria-labelledby="more-heading" className="space-y-3">
+        <h2 id="more-heading" className="text-xl font-bold text-brand-900">{t('moreTitle')}</h2>
+
+        <Fold icon="🔥" title={t('streakHeading')} help={t('streakHelp')}>
         <div className="flex items-center gap-3">
           <span aria-hidden="true" className="text-4xl">🔥</span>
           <div>
@@ -152,22 +170,10 @@ export default async function ProgressPage({
           {t('restDays', { count: summary.restDays })}
         </p>
         <p className="mt-1 text-xs text-orange-800">{t('restDaysHelp')}</p>
-      </section>
+        </Fold>
 
-      {/* Daily plan / diet tracker */}
-      <PlanTracker
-        today={today}
-        groups={groups}
-        initialDone={Array.from(ticks)}
-        points={summary.points}
-      />
-
-      {/* Weekly challenges */}
-      <section aria-labelledby="challenges-heading" className="space-y-3">
-        <div>
-          <h2 id="challenges-heading" className="font-bold text-brand-900">{t('challengesTitle')}</h2>
-          <p className="text-sm text-gray-600">{t('challengesResets')}</p>
-        </div>
+        <Fold icon="🎯" title={t('challengesTitle')} help={t('challengesHelp')}>
+        <p className="text-sm text-gray-600">{t('challengesResets')}</p>
         <ul className="space-y-3">
           {summary.challenges.map(({ def, progress, done }) => {
             const shown = Math.min(progress, def.target)
@@ -209,11 +215,9 @@ export default async function ProgressPage({
             )
           })}
         </ul>
-      </section>
+        </Fold>
 
-      {/* Badges */}
-      <section aria-labelledby="badges-heading" className="space-y-3">
-        <h2 id="badges-heading" className="font-bold text-brand-900">{t('badgesTitle')}</h2>
+        <Fold icon="🏅" title={t('badgesTitle')} help={t('badgesHelp')}>
         <ul className="grid grid-cols-2 gap-3">
           {summary.badges.map(({ def, count, tier: earned, next }) => (
             <li
@@ -249,12 +253,9 @@ export default async function ProgressPage({
             </li>
           ))}
         </ul>
-      </section>
+        </Fold>
 
-      {/* Leaderboard */}
-      <section aria-labelledby="lb-heading" className="space-y-3">
-        <div className="flex items-center justify-between gap-3">
-          <h2 id="lb-heading" className="font-bold text-brand-900">{t('leaderboardTitle')}</h2>
+        <Fold icon="👭" title={t('leaderboardTitle')} help={t('boardHelp')} open={searchParams.scope !== undefined}>
           <nav className="flex gap-1 rounded-xl bg-white p-1 shadow-sm" aria-label={t('leaderboardTitle')}>
             {(['week', 'all'] as const).map((s) => (
               <a
@@ -269,7 +270,6 @@ export default async function ProgressPage({
               </a>
             ))}
           </nav>
-        </div>
 
         {board.length === 0 ? (
           <p className="rounded-2xl border border-gray-100 bg-white p-4 text-sm text-gray-600">{t('lbEmpty')}</p>
@@ -294,11 +294,9 @@ export default async function ProgressPage({
         )}
 
         <LeaderboardSettings initialOptIn={settings.optIn} initialNickname={settings.nickname} />
-      </section>
+        </Fold>
 
-      {/* How XP works */}
-      <section aria-labelledby="how-heading" className="space-y-2 rounded-2xl border border-gray-100 bg-white p-5">
-        <h2 id="how-heading" className="font-bold text-brand-900">{t('howTitle')}</h2>
+        <Fold icon="🌸" title={t('howTitle')} help={t('howHelp')}>
         <ul className="space-y-1 text-sm text-gray-700">
           <li>+{XP.daily_open} · {t('howOpen')}</li>
           <li>+{XP.checkin} · {t('howCheckin')}</li>
@@ -311,9 +309,11 @@ export default async function ProgressPage({
             {t('howReferral', { joined: XP.referral_joined, subscribed: XP.referral_subscribed })}
           </li>
         </ul>
+        <p className="text-sm text-gray-700">{t('currencies')}</p>
         <p className="text-sm font-medium text-gray-800">{t('howFeelings')}</p>
         <p className="text-sm text-gray-600">{t('referralNote')}</p>
         <p className="text-sm text-amber-900">💊 {t('supplementNote')}</p>
+        </Fold>
       </section>
     </div>
   )
