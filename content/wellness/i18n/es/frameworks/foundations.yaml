@@ -74,10 +74,10 @@ lf_nature_and_connection:
   body: >-
     El tiempo en la naturaleza — caminar descalza por la hierba o la arena, o una actividad tipo huerto — no es solo ejercicio: es el efecto de conexión con el momento presente de estar al aire libre y hacer algo con las manos. Unos lazos sociales fuertes se asocian a mejor ánimo, más longevidad y más resiliencia durante las transiciones hormonales: uno de los hábitos más sencillos y con más evidencia que existen. Ya sea un paseo habitual con una amiga, una clase o una comunidad, es un hábito diario o semanal real que merece nombrarse, no solo un «extra».
 mr_gp_signpost:
-  title: Habla con tu médico sobre tus opciones — incluida la THS
+  title: Habla con tu médico sobre tus opciones — incluida la THM
   body: |-
-    La terapia hormonal sustitutiva (THS) es el tratamiento más eficaz para los síntomas vasomotores, y en muchas mujeres puede tener efectos protectores sobre la densidad ósea y la salud cardiovascular si se empieza en los 10 años posteriores a la menopausia. La THS moderna con hormonas idénticas a las del cuerpo suele tener un perfil de seguridad más favorable que las formulaciones antiguas. Que sea adecuada para ti depende de tus síntomas, tu edad, tu historial médico y tus factores de riesgo personales: no es adecuada para todo el mundo, y es una conversación para tener con tu médico, no algo que evaluar por tu cuenta. Esta app apoya tu estilo de vida; no sustituye la atención médica. Pide cita si tus síntomas afectan mucho a tu calidad de vida.
-    Aparte de la THS: las sugerencias de estilo de vida de esta app — alimentación, movimiento, sueño, mentalidad — son un marco general adecuado para la mayoría de las mujeres, sin nada que sea inadecuado en sí mismo como puede serlo un medicamento con receta. Aun así, consulta siempre antes con tu médico si tomas cualquier medicación (para descartar interacciones, sobre todo con suplementos), si te sigue un especialista por alguna enfermedad o si estás pendiente de un tratamiento, una prueba o un diagnóstico. No se trata de poner trabas a los consejos, sino de asegurarse de que se suman a un buen seguimiento médico, no de que lo sustituyen.
+    La terapia hormonal de la menopausia (THM) es el tratamiento más eficaz para los síntomas vasomotores, y en muchas mujeres puede tener efectos protectores sobre la densidad ósea y la salud cardiovascular si se empieza en los 10 años posteriores a la menopausia. La THM moderna con hormonas idénticas a las del cuerpo suele tener un perfil de seguridad más favorable que las formulaciones antiguas. Que sea adecuada para ti depende de tus síntomas, tu edad, tu historial médico y tus factores de riesgo personales: no es adecuada para todo el mundo, y es una conversación para tener con tu médico, no algo que evaluar por tu cuenta. Esta app apoya tu estilo de vida; no sustituye la atención médica. Pide cita si tus síntomas afectan mucho a tu calidad de vida.
+    Aparte de la THM: las sugerencias de estilo de vida de esta app — alimentación, movimiento, sueño, mentalidad — son un marco general adecuado para la mayoría de las mujeres, sin nada que sea inadecuado en sí mismo como puede serlo un medicamento con receta. Aun así, consulta siempre antes con tu médico si tomas cualquier medicación (para descartar interacciones, sobre todo con suplementos), si te sigue un especialista por alguna enfermedad o si estás pendiente de un tratamiento, una prueba o un diagnóstico. No se trata de poner trabas a los consejos, sino de asegurarse de que se suman a un buen seguimiento médico, no de que lo sustituyen.
 mr_this_is_real:
   title: Tus síntomas son reales — y se subestiman mucho
   body: |-
@@ -103,33 +103,33 @@ mr_chronic_illness_pacing:
 ss_vitamin_d3_k2:
   title: Vitamina D3 (+K2) — idealmente guiada por un análisis de sangre
   body: >-
-    La falta de vitamina D es muy frecuente en el Reino Unido, y en la menopausia importa más porque el descenso de los estrógenos ya afecta a la densidad ósea. Muchas mujeres toman un suplemento de entre 1000–4000 UI al día, idealmente según un análisis de sangre y no a ojo: hacer primero el análisis te dice si lo necesitas y en qué cantidad. Algunas mujeres eligen un producto que combina D3 (colecalciferol) y K2, ya que la K2 favorece el uso que el cuerpo hace del calcio. Es una sugerencia que ayuda a muchas mujeres, no un consejo médico, así que consúltalo antes con tu médico de cabecera o farmacéutico.
+    La falta de vitamina D es muy frecuente en el Reino Unido, y en la menopausia importa más porque el descenso de los estrógenos ya afecta a la densidad ósea. Muchas mujeres toman un suplemento de entre 1000–4000 UI al día, idealmente según un análisis de sangre y no a ojo: hacer primero el análisis te dice si lo necesitas y en qué cantidad. Algunas mujeres eligen un producto que combina D3 (colecalciferol) y K2, ya que la K2 favorece el uso que el cuerpo hace del calcio. Es una sugerencia que ayuda a muchas mujeres, no un consejo médico, así que consúltalo antes con tu médico de familia o farmacéutico.
   disclaimer: >-
-    La vitamina D puede ser tóxica en dosis muy altas (más de 4000 UI/día durante mucho tiempo). La K2 puede interactuar con la warfarina y otros anticoagulantes: no tomes esta combinación si estás en tratamiento anticoagulante sin la aprobación expresa de tu médico. Hazte siempre un análisis antes de tomar más de 2000 UI y consulta con tu médico de cabecera si tienes enfermedad renal, hipercalcemia o sarcoidosis.
+    La vitamina D puede ser tóxica en dosis muy altas (más de 4000 UI/día durante mucho tiempo). La K2 puede interactuar con la warfarina y otros anticoagulantes: no tomes esta combinación si estás en tratamiento anticoagulante sin la aprobación expresa de tu médico. Hazte siempre un análisis antes de tomar más de 2000 UI y consulta con tu médico de familia si tienes enfermedad renal, hipercalcemia o sarcoidosis.
 ss_magnesium_form_guide:
   title: Magnesio — la forma importa
   body: >-
     Si pruebas el magnesio, la forma marca más diferencia de lo que la mayoría cree. Las mujeres que lo toman suelen usar en torno a 200–400 mg al día, empezando por la parte baja. El glicinato es más suave para el intestino y es menos probable que ablande las heces: suele ser la mejor opción si buscas apoyo para el sueño, la calma o el sistema nervioso sin efecto laxante. El citrato tiene un efecto laxante natural, así que es mejor opción si además tienes estreñimiento o quieres apoyo para el tránsito, aunque puede ablandar las heces si la dosis es demasiado alta. Ambos se absorben mejor que el óxido de magnesio, que es más barato pero se absorbe mal y se usa sobre todo por su efecto laxante, no para subir los niveles de magnesio.
   disclaimer: >-
-    Los suplementos no son medicamentos regulados. Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón o de corazón.
+    Los suplementos no son medicamentos regulados. Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón o de corazón.
 ss_omega3_foundational:
   title: Omega-3 (EPA/DHA)
   body: >-
     Muchas mujeres toman un suplemento combinado de EPA/DHA, normalmente de entre 1000–2000 mg al día. Si vas a elegir uno, merece la pena mirar el contenido real de EPA/DHA por cápsula y no solo el peso total de aceite de pescado, y buscar una pureza comprobada por un laboratorio independiente.
   disclaimer: >-
-    El omega-3 en dosis altas puede hacer la sangre más fluida. Si tomas anticoagulantes (warfarina, aspirina, apixabán) o tienes una operación pendiente, consulta con tu médico de cabecera o farmacéutico antes de tomarlo.
+    El omega-3 en dosis altas puede hacer la sangre más fluida. Si tomas anticoagulantes (warfarina, aspirina, apixabán) o tienes una operación pendiente, consulta con tu médico de familia o farmacéutico antes de tomarlo.
 ss_b_complex_methylated:
   title: Complejo B — conviene conocer las formas metiladas
   body: >-
     Si estás pensando en un complejo B, conviene conocer las formas: el metilfolato como alternativa al ácido fólico sintético y la metilcobalamina como alternativa a la cianocobalamina sintética. Ninguna forma es universalmente «mejor»: tener una variante común del gen MTHFR no es por sí solo una razón para preferir las formas metiladas, leas lo que leas por ahí; si conoces tu estado MTHFR y quieres que influya en tu elección, coméntalo con tu médico en lugar de decidir a partir de información general como esta. Dado lo frecuentes que son las carencias de B12 y folato en esta etapa de la vida, merece la pena saber que existen estas opciones en lugar de dar por hecho que una sola forma sirve para todo el mundo.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón.
 ss_gut_repair_probiotic_prebiotic:
   title: Probióticos y fibra prebiótica — para reparar la salud intestinal
   body: >-
     A algunas mujeres les ayuda un probiótico multicepa para la salud intestinal durante esta transición; la dosis varía según el producto y el número de UFC, así que conviene buscar cepas con respaldo clínico en lugar de fijarse solo en el número de UFC más alto. La fibra prebiótica (p. ej., inulina, PHGG) es otra opción que muchas prueban: empezar con poco y aumentar despacio ayuda a evitar la hinchazón, sobre todo si la salud intestinal ya está comprometida.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes una enfermedad digestiva diagnosticada.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes una enfermedad digestiva diagnosticada.
 ss_digestive_enzymes_hcl:
   title: Enzimas digestivas y HCL — para la hinchazón, el reflujo y la absorción
   body: >-
@@ -141,4 +141,4 @@ ss_calcium_d_glucarate:
   body: >-
     Algunas mujeres se interesan por el D-glucarato de calcio, que a menudo se cita en torno a 500 mg–1 g/día en las dosis que la gente dice usar, con la idea de que ayuda al hígado a eliminar los estrógenos en lugar de que se reabsorban por el intestino. Esta idea surge sobre todo en mujeres con antecedentes de afecciones sensibles a los estrógenos, como la endometriosis, la adenomiosis o los miomas. Conviene ser sinceras: la evidencia en humanos de este efecto concreto es limitada, y la mayor parte de lo que se sabe procede de investigación en laboratorio y en animales, no de ensayos clínicos en mujeres. Si quieres explorarlo, el apoyo más amplio a la eliminación de los estrógenos — función hepática, fibra, verduras crucíferas, reducir el alcohol y la exposición a xenoestrógenos — tiene una base de evidencia más firme y merece ser la prioridad en cualquier caso.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes antecedentes personales o familiares de afecciones sensibles a las hormonas. El D-glucarato de calcio puede afectar a cómo procesa el hígado algunos medicamentos, así que esta consulta importa aún más si tomas medicación habitual.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes antecedentes personales o familiares de afecciones sensibles a las hormonas. El D-glucarato de calcio puede afectar a cómo procesa el hígado algunos medicamentos, así que esta consulta importa aún más si tomas medicación habitual.

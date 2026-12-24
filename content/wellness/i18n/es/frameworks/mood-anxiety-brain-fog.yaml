@@ -28,7 +28,7 @@ mr_physiology_not_personality:
   body: |-
     Los cambios emocionales de la menopausia no son un cambio de personalidad ni una señal de que algo va mal en ti: son fisiología. Los estrógenos tienen una relación directa con la serotonina y la dopamina, así que cuando bajan, el ánimo, la motivación y la resiliencia bajan con ellos. No es debilidad. No es «solo estrés». Es química. Pero el ánimo rara vez depende solo de los estrógenos: está enredado con varios sistemas más, y merece la pena entender el cuadro completo en lugar de dar por hecho que «son solo las hormonas» o que «soy yo».
     Sueño y energía: dormir mal — algo tan frecuente en la menopausia por los sudores nocturnos, los pensamientos acelerados o un sistema nervioso cansado pero en alerta — no solo te deja agotada, sino que reduce directamente tu capacidad de regular las emociones. Una noche corta hace más reactivo el detector de amenazas del cerebro y apaga la parte del cerebro que calma las cosas. La falta de energía lo agrava: cuando vas con el depósito vacío, simplemente queda menos para la paciencia o la perspectiva. El ánimo, el sueño y la energía se alimentan entre sí en un círculo, para bien o para mal.
-    Desequilibrio hormonal y rabia: muchas mujeres reconocen «la rabia» de la perimenopausia. Las fluctuaciones irregulares, a menudo grandes, de estrógenos y progesterona en esta etapa pueden contribuir a ella: no es un defecto de tu carácter ni está simplemente «en tu cabeza». Conviene ser sinceras, eso sí: el mecanismo exacto no está demostrado científicamente, y las ideas que quizá hayas leído sobre un «problema de proporción» entre progesterona y estrógenos, una «mala eliminación de los estrógenos» o los xenoestrógenos ambientales como causa no son algo que las guías habituales sobre la menopausia consideren causas demostradas: tómalas como teorías, no como explicaciones. Si la rabia o la irritabilidad persisten, merece la pena mirar el cuadro más amplio, incluido el estrés crónico, y comentarlo con tu médico de cabecera.
+    Desequilibrio hormonal y rabia: muchas mujeres reconocen «la rabia» de la perimenopausia. Las fluctuaciones irregulares, a menudo grandes, de estrógenos y progesterona en esta etapa pueden contribuir a ella: no es un defecto de tu carácter ni está simplemente «en tu cabeza». Conviene ser sinceras, eso sí: el mecanismo exacto no está demostrado científicamente, y las ideas que quizá hayas leído sobre un «problema de proporción» entre progesterona y estrógenos, una «mala eliminación de los estrógenos» o los xenoestrógenos ambientales como causa no son algo que las guías habituales sobre la menopausia consideren causas demostradas: tómalas como teorías, no como explicaciones. Si la rabia o la irritabilidad persisten, merece la pena mirar el cuadro más amplio, incluido el estrés crónico, y comentarlo con tu médico de familia.
 mr_mood_hidden_drivers:
   title: Qué más podría estar detrás — más allá de las hormonas
   body: |-
@@ -49,50 +49,50 @@ mr_mood_reframe:
 mr_mood_gp_red_flags:
   title: Cuándo ir al médico por el ánimo o la ansiedad
   body: |-
-    Ve a tu médico de cabecera si: el ánimo bajo o la ansiedad persisten, empeoran o afectan a tu día a día; tienes cualquier pensamiento de autolesión o desesperanza (siempre el mismo día); la rabia o la irritabilidad te parecen desproporcionadas o te asustan a ti o a quienes te rodean; las alteraciones del sueño son graves, prolongadas o no mejoran con cambios de estilo de vida; o los cambios de ánimo vienen acompañados de otros síntomas de alarma: un cambio de peso importante, palpitaciones, sangrado abundante o irregular, sed excesiva o ganas de orinar muy frecuentes.
-    Merece la pena pedir un análisis de TSH (la primera revisión estándar de la tiroides, al que se añaden más pruebas si sale alterado o si los síntomas apuntan claramente a la tiroides) y un análisis de B12/folato si no se han revisado, además de HbA1c o glucosa en ayunas si hay antecedentes familiares de diabetes, cambios de peso o síntomas de azúcar junto con los cambios de ánimo. Si te preguntas si la THS, los antidepresivos u otro tipo de apoyo podrían ayudarte, es una conversación que merece la pena tener, no algo que tengas que aguantar sola apretando los dientes.
+    Ve a tu médico de familia si: el ánimo bajo o la ansiedad persisten, empeoran o afectan a tu día a día; tienes cualquier pensamiento de autolesión o desesperanza (siempre el mismo día); la rabia o la irritabilidad te parecen desproporcionadas o te asustan a ti o a quienes te rodean; las alteraciones del sueño son graves, prolongadas o no mejoran con cambios de estilo de vida; o los cambios de ánimo vienen acompañados de otros síntomas de alarma: un cambio de peso importante, palpitaciones, sangrado abundante o irregular, sed excesiva o ganas de orinar muy frecuentes.
+    Merece la pena pedir un análisis de TSH (la primera revisión estándar de la tiroides, al que se añaden más pruebas si sale alterado o si los síntomas apuntan claramente a la tiroides) y un análisis de B12/folato si no se han revisado, además de HbA1c o glucosa en ayunas si hay antecedentes familiares de diabetes, cambios de peso o síntomas de azúcar junto con los cambios de ánimo. Si te preguntas si la THM, los antidepresivos u otro tipo de apoyo podrían ayudarte, es una conversación que merece la pena tener, no algo que tengas que aguantar sola apretando los dientes.
 ss_magnesium_anxiety:
   title: Glicinato de magnesio — para regular el sistema nervioso y la calma
   body: >-
     Normalmente 200–400 mg/día. Aquí se prefiere la forma glicinato al citrato, ya que no se busca un efecto laxante.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón o de corazón.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón o de corazón.
 ss_l_theanine_anxiety:
   title: L-teanina — calma y concentración sin sedación
   body: >-
     Normalmente 100–200 mg. Favorece la calma y la concentración sin sedación, y puede tomarse durante el día para la ansiedad, no solo al acostarte.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
 ss_ashwagandha:
   title: Ashwagandha — para la respuesta del cuerpo al estrés
   body: >-
     Normalmente 300–600 mg/día de extracto de raíz estandarizado. Bien estudiada como apoyo a la respuesta del cuerpo al estrés y a la regulación del cortisol.
   disclaimer: >-
-    Precaución si tienes una enfermedad autoinmune (puede estimular la actividad inmunitaria), problemas de tiroides (puede afectar a los niveles de hormona tiroidea) o si estás embarazada: consúltalo antes con tu médico de cabecera.
+    Precaución si tienes una enfermedad autoinmune (puede estimular la actividad inmunitaria), problemas de tiroides (puede afectar a los niveles de hormona tiroidea) o si estás embarazada: consúltalo antes con tu médico de familia.
 ss_saffron_mood:
   title: Azafrán — para el ánimo y la ansiedad
   body: >-
     Normalmente 30 mg/día de extracto estandarizado. Hay cierta evidencia de que favorece el ánimo y los síntomas de ansiedad.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
 ss_b_complex_mood:
   title: Complejo B — para el sistema nervioso y la resistencia al estrés
   body: >-
     Busca metilcobalamina (B12) y metilfolato en lugar de las formas sintéticas más baratas (cianocobalamina, ácido fólico). Las vitaminas B intervienen en el funcionamiento del sistema nervioso y en la resistencia al estrés, algo especialmente relevante si la alimentación o el estrés han reducido tus niveles.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón.
 ss_omega3_mood_brainfog:
   title: Omega-3 (EPA/DHA) — para la niebla mental, la ansiedad y el ánimo
   body: >-
     Para la niebla mental en concreto, normalmente 2–3 g/día de EPA/DHA combinados: la parte alta del rango general, dado el enfoque específico en el cerebro. Favorece la función cognitiva y tiene efectos antiinflamatorios para el cerebro, además de evidencia de que ayuda al ánimo y reduce los síntomas de ansiedad.
   disclaimer: >-
-    El omega-3 en dosis altas puede hacer la sangre más fluida. Si tomas anticoagulantes (warfarina, aspirina, apixabán) o tienes una operación pendiente, consulta con tu médico de cabecera o farmacéutico antes de tomarlo.
+    El omega-3 en dosis altas puede hacer la sangre más fluida. Si tomas anticoagulantes (warfarina, aspirina, apixabán) o tienes una operación pendiente, consulta con tu médico de familia o farmacéutico antes de tomarlo.
 ss_acetyl_l_carnitine_brainfog:
   title: Acetil-L-carnitina — para el metabolismo energético del cerebro
   body: >-
     Normalmente 1–3 g/día. Favorece el metabolismo energético del cerebro y tiene cierta evidencia para la función cognitiva y la claridad mental.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
 ss_ginkgo_brainfog:
   title: Ginkgo biloba — para la circulación y la memoria
   body: >-
@@ -104,4 +104,4 @@ ss_phosphatidylserine_brainfog:
   body: >-
     Normalmente 150 mg/día. Hay cierta evidencia de que ayuda a la memoria y a la función cognitiva.
   disclaimer: >-
-    Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
+    Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
