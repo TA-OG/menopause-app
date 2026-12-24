@@ -1082,10 +1082,10 @@
     "streakBest": "Melhor: {count, plural, one {# dia} other {# dias}}",
     "restDays": "{count, plural, one {# dia de descanso} other {# dias de descanso}} guardados",
     "restDaysHelp": "Um dia de descanso cobre automaticamente um dia em falta, por isso um dia mau nunca termina a sua sequência. Ganha um aos 7, 30 e 100 dias.",
-    "trackerTitle": "Plano de hoje",
-    "trackerSubtitle": "Assinale o que fez hoje. Aqui só aparecem fichas do seu próprio plano.",
+    "trackerTitle": "O que fez hoje?",
+    "trackerSubtitle": "Toque na caixa ao lado do que fez. Cada visto dá-lhe pétalas 🌸, nos primeiros 5 de cada grupo. Não precisa de fazer tudo.",
     "trackerEmpty": "O seu plano aparecerá aqui quando estiver pronto.",
-    "trackerDone": "{done} de {total} feitas hoje",
+    "trackerDone": "{done} feito(s) hoje",
     "trackerError": "Não foi possível guardar. Tente novamente.",
     "tickAria": "Marcar como feito: {title}",
     "categories": {
@@ -1314,6 +1314,22 @@
         "title": "Que bom vê-la.",
         "body": "Não precisa de fazer nada extra. Um registo e está de novo em andamento."
       }
-    }
+    },
+    "intro": "Esta página serve para registar as pequenas coisas que fez para cuidar de si.",
+    "petalsExplain": "As pétalas são pontos que ganha por cuidar de si. Ao juntar o suficiente, sobe de nível.",
+    "currencies": "Os vistos também contam como Nutras (alimentação), pontos de Vitalidade (estilo de vida) e pontos de Aura (mentalidade).",
+    "showMore": "{count, plural, one {Ver mais #} other {Ver mais #}}",
+    "showFewer": "Ver menos",
+    "readMore": "O que é isto?",
+    "readMoreAria": "Ler sobre: {title}",
+    "help_diet": "Comida e bebida",
+    "help_lifestyle": "Movimento, sono e hábitos diários",
+    "help_mindset": "Pensamentos e emoções",
+    "moreTitle": "Mais para descobrir",
+    "streakHelp": "Em quantos dias fez alguma coisa",
+    "challengesHelp": "Três pequenos objetivos para esta semana",
+    "badgesHelp": "Pequenos prémios para juntar",
+    "boardHelp": "Só aparece se decidir participar",
+    "howHelp": "O que lhe dá pétalas"
   }
 }

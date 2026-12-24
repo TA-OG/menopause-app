@@ -4,7 +4,7 @@
  * tickable, and the leaderboard states what it shares before she can join.
  */
 
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect, vi } from 'vitest'
 import { createElement, type ComponentProps, type ComponentType } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { NextIntlClientProvider } from 'next-intl'
@@ -16,6 +16,8 @@ import pt from '../../../messages/pt.json'
 import PlanTracker from './PlanTracker'
 import LeaderboardSettings from './LeaderboardSettings'
 import { BADGES, CHALLENGE_POOL, TIERS } from '@/lib/gamification'
+
+vi.mock('next/navigation', () => ({ useRouter: () => ({ refresh: vi.fn() }) }))
 
 const IntlProvider = NextIntlClientProvider as unknown as ComponentType<
   Omit<ComponentProps<typeof NextIntlClientProvider>, 'children'>
@@ -59,6 +61,21 @@ describe('PlanTracker', () => {
       expect(html).not.toContain('Gamification.')
     })
   }
+
+  it('shows three cards per group, plus any already ticked, and folds the rest', () => {
+    const many = Array.from({ length: 8 }, (_, i) => ({ id: `d${i}`, title: `Card ${i}` }))
+    const html = render(
+      'en', en,
+      createElement(PlanTracker, {
+        today: '2026-12-01', groups: { diet: many, lifestyle: [], mindset: [] }, initialDone: ['d6'], points,
+      })
+    )
+    // Cards 3, 4, 5 and 7 are folded; 0-2 and the ticked card 6 are not.
+    expect(html.match(/<li hidden=""/g)).toHaveLength(4)
+    expect(html).toContain('Show 4 more')
+    expect(html).toContain('aria-expanded="false"')
+    expect(html).toContain('href="/my-plan?tab=diet#rec-d0"')
+  })
 
   it('shows the empty state, with no checkboxes, when there is no plan', () => {
     const html = render(
