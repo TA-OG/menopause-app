@@ -190,7 +190,7 @@ Al crear una cuenta o usar nuestro servicio, aceptas estas condiciones. Si no la
 
 **Aunty Mel ofrece información general de bienestar, no consejo médico.**
 
-Los contenidos, recomendaciones y orientaciones de Aunty Mel tienen únicamente fines informativos y educativos. No sustituyen el consejo, el diagnóstico ni el tratamiento de un profesional médico. Consulta siempre a un profesional sanitario cualificado —tu médico de cabecera, un especialista en menopausia u otro profesional colegiado— ante cualquier duda médica.
+Los contenidos, recomendaciones y orientaciones de Aunty Mel tienen únicamente fines informativos y educativos. No sustituyen el consejo, el diagnóstico ni el tratamiento de un profesional médico. Consulta siempre a un profesional sanitario cualificado —tu médico de familia, un especialista en menopausia u otro profesional colegiado— ante cualquier duda médica.
 
 Si tienes una urgencia médica, llama al 999 (Reino Unido) o al 112 (Unión Europea), o acude al servicio de urgencias más cercano.
 

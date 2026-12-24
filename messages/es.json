@@ -102,11 +102,11 @@
     "upgradeCta": "Hazte Premium — 7,99 £/mes"
   },
   "Disclaimer": {
-    "full": "Esta aplicación ofrece únicamente información general de bienestar y orientación sobre el estilo de vida. No es un consejo médico ni sustituye la atención médica profesional. Este contenido está aquí para ayudarte a comprender mejor tu cuerpo y tener conversaciones más informadas con tu médico. Consulta siempre a tu médico de cabecera o a un profesional de la salud cualificado ante cualquier duda médica, diagnóstico o decisión de tratamiento.",
-    "short": "Orientación general de bienestar únicamente — no es un consejo médico. Consulta a tu médico de cabecera ante cualquier duda médica.",
-    "supplement": "Consulta siempre con tu médico de cabecera antes de empezar a tomar cualquier suplemento nuevo, especialmente si tomas medicamentos con receta o tienes alguna condición de salud subyacente.",
+    "full": "Esta aplicación ofrece únicamente información general de bienestar y orientación sobre el estilo de vida. No es un consejo médico ni sustituye la atención médica profesional. Este contenido está aquí para ayudarte a comprender mejor tu cuerpo y tener conversaciones más informadas con tu médico. Consulta siempre a tu médico de familia o a un profesional de la salud cualificado ante cualquier duda médica, diagnóstico o decisión de tratamiento.",
+    "short": "Orientación general de bienestar únicamente — no es un consejo médico. Consulta a tu médico de familia ante cualquier duda médica.",
+    "supplement": "Consulta siempre con tu médico de familia antes de empezar a tomar cualquier suplemento nuevo, especialmente si tomas medicamentos con receta o tienes alguna condición de salud subyacente.",
     "videoIntro": "Estamos aquí para darte información real sobre lo que le está pasando a tu cuerpo durante la perimenopausia y la menopausia. Como siempre, esto no es un consejo médico ni sustituye a tu médico — está aquí para ayudarte a entender mejor tu propio cuerpo, hacer mejores preguntas y obtener resultados reales con los cambios que estás haciendo.",
-    "gpSignpost": "Estas son sugerencias generales de bienestar. Para opciones de tratamiento médico — incluyendo la THS, medicamentos con receta o derivaciones a especialistas — por favor habla con tu médico de cabecera."
+    "gpSignpost": "Estas son sugerencias generales de bienestar. Para opciones de tratamiento médico — incluyendo la THM, medicamentos con receta o derivaciones a especialistas — por favor habla con tu médico de familia."
   },
   "Symptoms": {
     "hot_flashes": "Sofocos",
@@ -148,7 +148,7 @@
     "symptomDays": "{count, plural, one {# día} other {# días}}",
     "symptomSeverity": "intensidad media {value}/5",
     "noSymptoms": "No has valorado síntomas en los últimos 30 días.",
-    "gpNote": "Esto es un registro de lo que has anotado, no un diagnóstico. Si algo te preocupa o cambia de repente, habla con tu médico de cabecera.",
+    "gpNote": "Esto es un registro de lo que has anotado, no un diagnóstico. Si algo te preocupa o cambia de repente, habla con tu médico de familia.",
     "historyTitle": "Todos tus registros",
     "emptyTitle": "Aún no hay registros",
     "emptyBody": "Cuando hayas registrado unos días, tus patrones aparecerán aquí.",
@@ -257,7 +257,7 @@
       },
       "medical_flags": {
         "title": "¿Te afecta alguna de estas situaciones?",
-        "subtitle": "Esto mantiene tu plan seguro — lo usamos para señalar los suplementos o consejos que conviene consultar antes con tu médico de cabecera. Selecciona todas las que correspondan."
+        "subtitle": "Esto mantiene tu plan seguro — lo usamos para señalar los suplementos o consejos que conviene consultar antes con tu médico de familia. Selecciona todas las que correspondan."
       },
       "previously_tried": {
         "title": "¿Has probado algo para controlar tus síntomas?",
@@ -369,7 +369,7 @@
       },
       "medical_flags": {
         "none": "Ninguna de estas",
-        "on_hrt": "Actualmente sigo terapia hormonal sustitutiva (THS)",
+        "on_hrt": "Actualmente sigo terapia hormonal de la menopausia (THM)",
         "oestrogen_sensitive": "Antecedentes de cáncer de mama u ovario, o de una afección sensible a los estrógenos",
         "blood_thinners": "Tomo anticoagulantes (p. ej., warfarina)",
         "high_blood_pressure": "Tensión arterial alta",
@@ -382,7 +382,7 @@
         "Nothing_yet": "Nada todavía",
         "Diet_changes": "Cambios en la alimentación",
         "Exercise": "Ejercicio",
-        "HRT": "Terapia hormonal sustitutiva (THS)",
+        "HRT": "Terapia hormonal de la menopausia (THM)",
         "Natural_supplements": "Suplementos naturales",
         "Mindfulness_meditation": "Mindfulness / meditación",
         "Counselling_or_therapy": "Orientación psicológica o terapia",
@@ -633,13 +633,13 @@
     "safety": {
       "personal": "Te afecta",
       "ceiling": "Cantidad máxima diaria",
-      "gp_check": "Consúltalo con tu médico de cabecera"
+      "gp_check": "Consúltalo con tu médico de familia"
     },
     "alsoSuggestedFor": "También se sugiere para",
     "readMore": "Leer más",
     "showLess": "Ver menos",
     "note": {
-      "caution": "Nos dijiste que {because}. Esta sugerencia incluye una advertencia que te afecta — léela abajo y consulta con tu médico de cabecera o farmacéutico antes de empezar.",
+      "caution": "Nos dijiste que {because}. Esta sugerencia incluye una advertencia que te afecta — léela abajo y consulta con tu médico de familia o farmacéutico antes de empezar.",
       "adapt": "Nos dijiste que {because}. Esta sugerencia hay que comprobarla o adaptarla — lee la nota de abajo antes de comprar nada."
     },
     "circumstances": {
@@ -652,7 +652,7 @@
       "oestrogen_sensitive": "tienes antecedentes de una afección sensible a los estrógenos",
       "shellfish_allergy": "tienes alergia al marisco"
     },
-    "maxDaily": "Máximo {amount} {unit} al día en total ({basis}) — es el límite combinado de todo tu plan, no por sugerencia. Consúltalo con tu médico de cabecera o farmacéutico antes de acercarte a esa cantidad."
+    "maxDaily": "Máximo {amount} {unit} al día en total ({basis}) — es el límite combinado de todo tu plan, no por sugerencia. Consúltalo con tu médico de familia o farmacéutico antes de acercarte a esa cantidad."
   },
   "Checkin": {
     "title": "Registro diario",
@@ -799,7 +799,7 @@
         "desc": "Artículos de Pamela basados en la evidencia — sin rodeos, sin miedo"
       }
     },
-    "disclaimer": "Aunty Mel ofrece únicamente información general de bienestar. No es un consejo médico. Consulta siempre a tu médico de cabecera ante cualquier duda médica."
+    "disclaimer": "Aunty Mel ofrece únicamente información general de bienestar. No es un consejo médico. Consulta siempre a tu médico de familia ante cualquier duda médica."
   },
   "Notifications": {
     "title": "Notificaciones push",
@@ -880,7 +880,7 @@
       },
       "medical": {
         "q": "¿Aunty Mel da consejo médico?",
-        "a": "No. Aunty Mel ofrece únicamente información general de bienestar. No sustituye el consejo médico de un profesional sanitario cualificado. Consulta siempre a tu médico de cabecera o a un especialista en menopausia ante cualquier duda médica."
+        "a": "No. Aunty Mel ofrece únicamente información general de bienestar. No sustituye el consejo médico de un profesional sanitario cualificado. Consulta siempre a tu médico de familia o a un especialista en menopausia ante cualquier duda médica."
       },
       "login": {
         "q": "¿Cómo inicio sesión?",
@@ -960,7 +960,7 @@
     "emailSubject": "Necesitas a Aunty Mel en tu vida",
     "emailBody": "Me acabo de apuntar a la lista de espera de Aunty Mel, una app de bienestar para la menopausia que de verdad lo entiende. Usa mi enlace para tener acceso anticipado prioritario: {url}",
     "email": "Correo",
-    "disclaimerDone": "Orientación general de bienestar únicamente — no es un consejo médico. Consulta siempre a tu médico de cabecera ante cualquier duda médica.",
+    "disclaimerDone": "Orientación general de bienestar únicamente — no es un consejo médico. Consulta siempre a tu médico de familia ante cualquier duda médica.",
     "referredBadge": "✨ Te han invitado — tendrás acceso anticipado prioritario",
     "heroTitle": "Todas necesitamos una Aunty Mel",
     "hero1": "Desde siempre, los secretos de la menopausia han pasado de madre a hija, de tía a sobrina, de abuela a nieta — en la experiencia compartida, en las conversaciones en voz baja, en la sabiduría de las mujeres que ya lo habían vivido.",
@@ -999,7 +999,7 @@
       "guidance": "Orientación de Pamela sobre alimentación, estilo de vida y mentalidad",
       "journal": "Un diario para seguir lo que funciona y lo que no",
       "articles": "Artículos basados en la evidencia — información real, sin rodeos",
-      "gp": "Herramientas para tener mejores conversaciones con tu médico de cabecera"
+      "gp": "Herramientas para tener mejores conversaciones con tu médico de familia"
     },
     "referTitle": "Invita a una amiga y gana meses gratis",
     "referBody": "Cuando te apuntes, tendrás tu propio enlace de invitación. Cada mujer a la que invites tendrá acceso anticipado prioritario. Cuando estés dentro de la app, también podrás invitar a tus amigas: cuando una amiga se suscriba, las dos recibiréis un mes gratis, hasta 6 meses gratis.",

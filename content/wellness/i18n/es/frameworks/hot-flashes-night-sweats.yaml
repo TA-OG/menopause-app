@@ -38,7 +38,7 @@ mr_flush_not_just_supplements:
 mr_flush_normalise:
   title: Cambia tu forma de ver el sofoco — la ansiedad los empeora
   body: >-
-    La ansiedad ante un sofoco que se acerca es en sí misma un desencadenante: activa el sistema nervioso simpático, que sube la temperatura corporal. Las mujeres que aprenden a observar un sofoco sin dramatizar («esto pasará en 90 segundos») refieren con el tiempo una intensidad bastante menor. En el Reino Unido, el NICE reconoce la terapia cognitivo-conductual (TCC) para los síntomas de la menopausia como una opción para los síntomas vasomotores, junto con la THS o en su lugar. En Inglaterra puedes solicitar tú misma NHS Talking Therapies si cumples los requisitos, aunque ese servicio está orientado a la ansiedad y la depresión y la TCC específica para la menopausia no se ofrece en todas partes, así que merece la pena preguntar también a tu médico por una TCC específica para la menopausia o una derivación a una unidad de menopausia. Women’s Health Concern (la rama para pacientes de la British Menopause Society) publica una ficha gratuita (en inglés) sobre la TCC para los síntomas de la menopausia.
+    La ansiedad ante un sofoco que se acerca es en sí misma un desencadenante: activa el sistema nervioso simpático, que sube la temperatura corporal. Las mujeres que aprenden a observar un sofoco sin dramatizar («esto pasará en 90 segundos») refieren con el tiempo una intensidad bastante menor. En el Reino Unido, el NICE reconoce la terapia cognitivo-conductual (TCC) para los síntomas de la menopausia como una opción para los síntomas vasomotores, junto con la THM o en su lugar. En Inglaterra puedes solicitar tú misma NHS Talking Therapies si cumples los requisitos, aunque ese servicio está orientado a la ansiedad y la depresión y la TCC específica para la menopausia no se ofrece en todas partes, así que merece la pena preguntar también a tu médico por una TCC específica para la menopausia o una derivación a una unidad de menopausia. Women’s Health Concern (la rama para pacientes de la British Menopause Society) publica una ficha gratuita (en inglés) sobre la TCC para los síntomas de la menopausia.
 mr_sleep_hygiene:
   title: Protege tu sueño pese a los sudores nocturnos
   body: >-
@@ -52,25 +52,25 @@ ss_magnesium_glycinate:
   body: >-
     El glicinato de magnesio (200–400 mg antes de acostarte) se tolera bien y tiene evidencia inicial de que reduce la frecuencia de los sudores nocturnos y mejora la calidad del sueño en la perimenopausia. También calma el sistema nervioso. La forma glicinato es más suave para el sistema digestivo que el óxido de magnesio.
   disclaimer: >-
-    Los suplementos no son medicamentos regulados. Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón o de corazón.
+    Los suplementos no son medicamentos regulados. Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta o tienes problemas de riñón o de corazón.
 ss_sage_extract:
   title: Salvia — para los sofocos y los sudores nocturnos
   body: >-
-    El extracto estandarizado de salvia (Salvia officinalis) cuenta con un pequeño conjunto de evidencia clínica que muestra una reducción modesta de la frecuencia de los sofocos; los estudios solían usar 300–600 mg al día de un extracto estandarizado, que no es lo mismo que una taza de infusión de salvia, que no se ha estudiado a una dosis conocida y no tiene la misma evidencia. La infusión de salvia antes de dormir es un remedio tradicional para el exceso de sudor al que algunas mujeres siguen recurriendo; solo conviene saber que no tiene la misma base que la investigación sobre el extracto. Los efectos del extracto estandarizado tardan 4–8 semanas en notarse. No sustituye a la THS si los sofocos son intensos.
+    El extracto estandarizado de salvia (Salvia officinalis) cuenta con un pequeño conjunto de evidencia clínica que muestra una reducción modesta de la frecuencia de los sofocos; los estudios solían usar 300–600 mg al día de un extracto estandarizado, que no es lo mismo que una taza de infusión de salvia, que no se ha estudiado a una dosis conocida y no tiene la misma evidencia. La infusión de salvia antes de dormir es un remedio tradicional para el exceso de sudor al que algunas mujeres siguen recurriendo; solo conviene saber que no tiene la misma base que la investigación sobre el extracto. Los efectos del extracto estandarizado tardan 4–8 semanas en notarse. No sustituye a la THM si los sofocos son intensos.
   disclaimer: >-
-    Los suplementos de salvia pueden interactuar con algunos medicamentos, como los anticonvulsivos y los fármacos para la diabetes. No son adecuados durante el embarazo. Consulta con tu médico de cabecera antes de usarlos, sobre todo si tienes algún problema de salud en curso.
+    Los suplementos de salvia pueden interactuar con algunos medicamentos, como los anticonvulsivos y los fármacos para la diabetes. No son adecuados durante el embarazo. Consulta con tu médico de familia antes de usarlos, sobre todo si tienes algún problema de salud en curso.
 ss_omega3_vasomotor:
   title: Omega-3 (EPA/DHA) — para los sofocos y los sudores nocturnos
   body: >-
     Hay cierta evidencia de que reduce la frecuencia y la intensidad de los síntomas vasomotores — sofocos y sudores nocturnos —, además de sus otros beneficios generales para la salud.
   disclaimer: >-
-    El omega-3 en dosis altas puede hacer la sangre más fluida. Si tomas anticoagulantes (warfarina, aspirina, apixabán) o tienes una operación pendiente, consulta con tu médico de cabecera o farmacéutico antes de tomarlo.
+    El omega-3 en dosis altas puede hacer la sangre más fluida. Si tomas anticoagulantes (warfarina, aspirina, apixabán) o tienes una operación pendiente, consulta con tu médico de familia o farmacéutico antes de tomarlo.
 ss_vitamin_e_vasomotor:
   title: Vitamina E — para los síntomas vasomotores
   body: >-
     Algunas mujeres prueban la vitamina E, normalmente en torno a 400 UI/día, para reducir la frecuencia y la intensidad de los síntomas vasomotores, incluidos los sudores nocturnos; la evidencia de este efecto concreto es modesta. 400 UI es una dosis de suplemento alta, muy por encima de lo que aporta la alimentación.
   disclaimer: >-
-    La vitamina E en dosis altas puede aumentar el riesgo de sangrado, sobre todo junto con anticoagulantes o antiagregantes (warfarina, aspirina) o antes de una operación. Consúltalo siempre con tu médico de cabecera o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
+    La vitamina E en dosis altas puede aumentar el riesgo de sangrado, sobre todo junto con anticoagulantes o antiagregantes (warfarina, aspirina) o antes de una operación. Consúltalo siempre con tu médico de familia o farmacéutico antes de empezar, sobre todo si tomas algún medicamento con receta.
 ss_maca_hot_flushes:
   title: Maca — para el equilibrio hormonal, la energía, el ánimo y la libido
   body: >-
